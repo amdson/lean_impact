@@ -81,3 +81,7 @@ One line per session, appended.
 - L-175 added by the coordinator from the worker's flag: slats with a proved error bound (RP-1338 with V-794), not searched.
 - Remarks added on RP-1683, RP-1419, RP-1325 and L-171.
 - Totals after the hour: 175 links, of which 47 were added in this run (patches 18 to 31).
+
+## 28 November 2026: owner feedback on ranking
+
+- The owner rejected power-system links at the top of a shortlist: market size attached to a control guarantee is not impact in their sense. Recorded as a ROOT remark. No grades changed.
