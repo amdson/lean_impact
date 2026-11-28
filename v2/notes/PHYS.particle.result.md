@@ -222,7 +222,6 @@ What a page overturned: I believed the sign problem was the only unsolved obstac
 - Unfolding bias under misspecified simulator with V-488: a model that knows when it does not know applies equally to detector simulation mismatch.
 - Gluckstern resolution bound with V-123: state estimator with a guaranteed bound, here for tracks.
 - Trigger certificate with V-119: worst-case latency and efficiency guarantee for real-time classifiers.
-- Bayesian truncation error with V-004-style certified-error simulation: not a numbered link; skipped.
 - Uncertainty calibration for many-body methods with V-519: certified error in multiscale models.
 - Matching formula with V-494: bending and focusing design for compact proton gantries uses the same Courant-Snyder optics.
 
