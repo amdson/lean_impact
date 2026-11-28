@@ -512,10 +512,10 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: the founding paper lists error-robust staged assembly as open; later theory is error-free; no yield theorem found
   - From: patch 4, 28 November 2026
-- **L-086** (maybe; proposed by coordinator, patch 4): Molecular tiles that assemble themselves into a programmed pattern, as a route to building structures below the reach of lithography
+- **L-086** (strong; user, 28 November 2026): Molecular tiles that assemble themselves into a programmed pattern, as a route to building structures below the reach of lithography
   - Target (`RP-368`): Programmed assembly from parts that need only one bond to attach: computation by single-bond assembly with a stated error probability, or a proof it is impossible in two dimensions. RP-369 is the partial result.
   - Value leaf: `V-009`
-  - User's comment: 
+  - User's comment: mark as strong
   - Gates: search: open and famous, long record of attempts; universality proved only for variants (three dimensions, synchronous, shaped edges)
   - From: patch 4, 28 November 2026
 - **L-087** (maybe; proposed by coordinator, patch 4): Defect-free arrays of tens of thousands of trapped atoms, sorted from a random loading before atoms are lost
