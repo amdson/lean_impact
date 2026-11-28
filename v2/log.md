@@ -22,3 +22,7 @@ One line per session, appended.
 - **Result pass.** Twelve Sonnet workers under `v2/briefs/result_pass.md` (eight mathematics subfields, COMP.theory, COMP.formal, ENG.control, COMP.systems). 367 result leaves (RP-001 to RP-367: 223 proven, 111 partial, 33 open) loaded by `import_result_notes.py`; 265 link hints in `v2/link_hints.csv`.
 - **Link checks.** Twenty Sonnet workers under `v2/briefs/link_check.md`, one link each; notes in `v2/deep/L-xxx.check.md`. 1 fails, 2 hold narrowed, 17 weakened. All five links graded strong were lowered to maybe. Many checkers ran out of search budget and say so.
 - **Link pass 3.** Nine links (L-063 to L-071) from the hints, by `link_pass3.py`. The 367 new result leaves were not all read by the coordinator; a full pass over them is still owed.
+
+## 28 November 2026: patch 2
+
+- **Patch pass** under `v2/briefs/patch_pass.md` by the coordinating model, no workers. Read `CHEM.nano.value2.md` and `MATH.info.result.md` in full; five searches, summaries only. Four candidates in `v2/patches/patch_02_nano_x_information.md` (seeded assembly with a yield theorem modelled on spatially coupled codes; capacity of a shared pot of parts; tests per chip against area overhead on defective switch grids; self-configuring fabric with permanent defects). Awaiting the owner's grades; nothing added to the csv files.
