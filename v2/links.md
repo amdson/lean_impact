@@ -848,3 +848,87 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: partly done: a 2021 paper bases sensor placement on the metric dimension of the grid graph; faults inside edges, unknown time and timing error not seen | worker's rating: low-mid; partly done
   - From: patch 31 (F2), 28 November 2026
+- **L-142** (maybe; proposed by patch worker F (Opus), patch 23): Specify an object by what it should be (a hardness field, a colour field, a stiffness target) and have it realised on any printer, with a stated error
+  - Target (`RP-1506`): A dithering rule for two-material voxel printing that spreads error in the homogenised stiffness (not the material fraction), with a theorem bounding the homogenised stiffness error by C times (voxel size over feature size) to a power, including near free surfaces, and a statement of which stiffness fields are reachable.
+  - Value leaf: `V-646`
+  - User's comment: 
+  - Gates: search: voxel error diffusion exists for colour (2015) and a tensor-based mechanical version exists (2019); no error bound or use of homogenisation rates found | worker's rating: mid; real gap is the theorem, construction partly exists, elasticity model approximate for photopolymers
+  - From: patch 23 (F1), 28 November 2026
+- **L-143** (maybe; proposed by patch worker F (Opus), patch 23): Optical matrix computation that reaches high precision (beyond one part in 10,000) by combining low-precision analog optics with digital correction
+  - Target (`T-P55`): Element-rotation (mismatch-shaping) schedules for analog matrix multipliers so that static device mismatch cancels across repetitions at rate K^-r, with area overhead and drift tolerance stated; removes the precision ceiling set by device matching.
+  - Value leaf: `V-1008`
+  - User's comment: 
+  - Gates: search: chopper offset cancellation for in-memory computing exists (2023); element rotation for crossbar precision not found; standard in converters | worker's rating: mid; turns analog precision into a design problem, but inference already served by noise-aware training
+  - From: patch 23 (F2), 28 November 2026
+- **L-144** (maybe; proposed by patch worker F (Opus), patch 23): A tunable metasurface where each subwavelength pixel can be set separately, giving a spatial light modulator without unwanted diffraction orders
+  - Target (`T-P56`): One-bit metasurface pixels driven by a spatial noise-shaping rule that hides quantisation error in non-radiating fields, with a proved stray-lobe bound including pixel coupling.
+  - Value leaf: `V-989`
+  - User's comment: 
+  - Gates: search: binary surfaces use randomisation or dithering; a patent shapes error in coarse sensor arrays; no evanescent-band shaping for metasurfaces found | worker's rating: low; main obstacle of the value is per-pixel wiring, and L-028 covers coarse phased arrays
+  - From: patch 23 (F3), 28 November 2026
+- **L-145** (maybe; proposed by patch worker F (Opus), patch 24): Print-time repair: because every printed copy is made separately without a mask, inspect each printed chip as it is made and print different wiring to route around that copy's own defects
+  - Target (`T-P57`): A cell-and-spare layout plus a local repair rule for maskless processes: test after printing the active layer, then print a wiring layer chosen per copy, with a theorem that repair succeeds below a stated defect density and costs linear time; least spare fraction stated.
+  - Value leaf: `V-950`
+  - User's comment: 
+  - Gates: search: printed yield is low; redundancy and fault-aware training exist; no inspect-then-wire scheme or repairability guarantee found | worker's rating: mid; removes the switches that stalled defect-map compiling (L-037), but in-line testing of printed cells is a separate hardware problem
+  - From: patch 24 (G1), 28 November 2026
+- **L-146** (maybe; proposed by patch worker F (Opus), patch 24): Large crystals and devices built from many different self-assembling parts with high yield, by designing the assembly pathway rather than the bonds
+  - Target (`T-P58`): A theorem shape for the man-made chaperone (L-122): repair moves redraw only parts in a mismatch (bad events), so Moser-Tardos, flaws-framework and partial-rejection-sampling analyses bound total repair work and give unbiased final states.
+  - Value leaf: `V-189`
+  - User's comment: 
+  - Gates: search: many extensions of the algorithmic local lemma; none applied to self-assembly or physical repair found | worker's rating: mid; a proof route for patch 16 B1 rather than a new capability, and molecular mismatch sensing is laboratory-limited
+  - From: patch 24 (G2), 28 November 2026
+- **L-147** (maybe; proposed by patch worker F (Opus), patch 24): A superconducting chip design whose frequency plan works despite the unavoidable spread in qubit frequencies from fabrication, so that thousands of qubits can be built without sorting or after-the-fact trimming
+  - Target (`RP-1728`): A qubit lattice and frequency-class pattern whose collision events satisfy a one-sided local-lemma condition at the laser-trimming precision, so trim-until-clean ends after a number of trims linear in qubit count.
+  - Value leaf: `V-1010`
+  - User's comment: 
+  - Gates: search: largely answered by engineering: laser annealing raised zero-collision yield about fifteenfold and 4.7 MHz trimming is projected to suffice beyond 1000 qubits | worker's rating: low; trimming and tunable couplers already give most of the benefit
+  - From: patch 24 (G3), 28 November 2026
+- **L-148** (maybe; proposed by patch worker F (Opus), patch 25): Analog co-processors that solve linear systems and convex problems at a fraction of digital energy, with convergence time and accuracy certified for every chip within tolerance
+  - Target (`T-P59`): An analog Laplacian co-processor used as a preconditioner, with an iteration count proved independent of size and of device mismatch up to a stated level, because multiplicative conductance error is a quadratic-form approximation of the intended Laplacian.
+  - Value leaf: `V-563`
+  - User's comment: 
+  - Gates: search: analog crossbar solvers and 2026 analog-digital preconditioning (approximate inverse by crossbar products) exist; none uses the network itself as the Laplacian or gives a size-independent bound | worker's rating: mid-high; structural immunity to the device error that kills general analog computing, but close to active work and digital multigrid is already fast
+  - From: patch 25 (H1), 28 November 2026
+- **L-149** (maybe; proposed by patch worker F (Opus), patch 25): A general-purpose analog network chip onto which any sparse network of up to millions of nodes can be loaded, for physical Laplacian solves, resistive learning networks and analog samplers
+  - Target (`T-P60`): A fixed sparse programmable fabric that hosts a quadratic-form (spectral) approximation of any n-node network with about n polylog n devices and local wiring, or a proof that two dimensions need n^(1+c).
+  - Value leaf: `V-1022`
+  - User's comment: 
+  - Gates: search: not searched (budget); from memory vertex sparsifiers and universal graphs exist but not under a wiring constraint; unchecked | worker's rating: mid; pure graph theory with no laboratory dependence, removes the scaling wall of analog network computers if constants are small
+  - From: patch 25 (H2), 28 November 2026
+- **L-150** (maybe; proposed by patch worker F (Opus), patch 25): Analog co-processors that solve linear systems and convex problems at a fraction of digital energy, with convergence time and accuracy certified for every chip within tolerance
+  - Target (`RP-164`): An analog-digital loop computing approximate maximum flow through about m^(1/3) resistor-network settles with updated resistances, with approximation guarantee robust to multiplicative device mismatch.
+  - Value leaf: `V-563`
+  - User's comment: 
+  - Gates: search: not searched; digital maximum flow is already almost-linear time | worker's rating: low; little room for an analog gain
+  - From: patch 25 (H3), 28 November 2026
+- **L-151** (maybe; proposed by patch worker F (Opus), patch 26): Support-free multi-axis printing that takes any real-world model (open surfaces, shell-solid mixtures, non-manifold geometry) with a guarantee of collision-free motion and no change to the intended geometry
+  - Target (`RP-1508`): A checkable necessary and sufficient condition (first in 2D) for a solid, overhang limit and nozzle cone to admit support-free, collision-free curved layers, with a construction or an obstruction certificate; in 3D a complete algorithm for a useful class or a hardness proof.
+  - Value leaf: `V-644`
+  - User's comment: 
+  - Gates: search: only method papers (2018 to 2024), none with an existence theorem or characterisation of printable shapes | worker's rating: mid; existence-and-construction like hex meshing, but heuristics may already print most real parts
+  - From: patch 26 (I1), 28 November 2026
+- **L-152** (maybe; proposed by patch worker F (Opus), patch 26): Steered-fibre composite panels laid by automated fibre placement along load paths with a gap and overlap budget known before layup
+  - Target (`RP-1507`): A sharp lower bound on gap-plus-overlap area for a given orientation field and tow width, in terms of divergence and curl of the field, and a course and cut layout within a constant factor of it, including singular points.
+  - Value leaf: `V-1023`
+  - User's comment: 
+  - Gates: search: largely existing: a 2024 preprint bounds curl and divergence to limit gaps and overlaps; a patent controls path-field gradient | worker's rating: low; completion of known work
+  - From: patch 26 (I2), 28 November 2026
+- **L-153** (maybe; proposed by patch worker F (Opus), patch 26): Support-free multi-axis printing that takes any real-world model (open surfaces, shell-solid mixtures, non-manifold geometry) with a guarantee of collision-free motion and no change to the intended geometry
+  - Target (`RP-1505`): A complete (or resolution-complete) planner for a redundant robot depositing along a fixed toolpath that decides whether a collision-free joint trajectory exists as the part grows, with an infeasibility certificate naming the blocking region.
+  - Value leaf: `V-644`
+  - User's comment: 
+  - Gates: search: not searched; general motion planning is decidable, current printing planners are local | worker's rating: low; a guarantee added to a working research process
+  - From: patch 26 (I3), 28 November 2026
+- **L-154** (maybe; proposed by patch worker F (Opus), patch 27): An optical matrix-vector multiplier whose dimension is comparable to a real neural-network layer (thousands by thousands), so that no tiling is needed
+  - Target (`RP-1714`): An explicit, fast construction of any N-mode unitary from about N phase masks with fixed free propagation, with output error bounded in terms of pixel phase error and misalignment (ideally growing as the square root of plane count), extended to non-unitary maps.
+  - Value leaf: `V-999`
+  - User's comment: 
+  - Gates: search: a 2024 paper states no analytical N-plane design exists (6N-plane analytical design known); plane count scales linearly only numerically | worker's rating: mid; gives large free-space optical engines a construction, but numerical design works at today's sizes
+  - From: patch 27 (K1), 28 November 2026
+- **L-155** (maybe; proposed by patch worker F (Opus), patch 27): Multi-layer three-dimensional metaoptics made at wafer scale at visible wavelengths
+  - Target (`RP-1694`): An explicit lower bound on the size of any passive device of given index contrast realising a generic N-channel transformation to fidelity 1-epsilon, and an architecture within a constant factor of it.
+  - Value leaf: `V-998`
+  - User's comment: 
+  - Gates: search: not searched separately; the source lists scaling law and matching design as missing; related thickness and bandwidth bounds published (from memory, unchecked) | worker's rating: low-mid; mostly a bound unless the matching architecture is new
+  - From: patch 27 (K2), 28 November 2026

@@ -66,3 +66,10 @@ One line per session, appended.
 - Patch 30 (open result leaves paired with value leaves of the same topic, no search): L-134 to L-139.
 - Patch 31 (faults that announce themselves): L-140 (inverters programmed with fault signatures so protection is decodable), L-141 (partly done).
 - New leaves: V-1021, T-P50 to T-P54. All links graded maybe as proposals.
+
+## 28 November 2026: seeded patches 23 to 27 by Opus worker F
+
+- Territory: electronics, computing, optics, quantum. Five patches, 14 candidates, 13 web searches, summaries only.
+- Added as L-142 to L-155 with the worker's own ratings in `gates`: one mid-high (L-148, a resistor network as a Laplacian preconditioner insensitive to device mismatch; close 2026 work exists and must be re-checked), seven mid, six low or low-mid.
+- The worker's own verdict: nothing clearly bolder than the earlier mid-tier patches.
+- Remarks added on L-015 and L-037.

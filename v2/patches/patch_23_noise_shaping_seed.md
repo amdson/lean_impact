@@ -1,0 +1,67 @@
+# Patch 23 (seeded wide patch): noise shaping, or precision from many coarse and mismatched parts, against printing, analog computing and metasurfaces
+
+Written 28 November 2026 by patch worker F (Opus), in the form of patch 5.
+
+**Seed:** one result type from the new analog and mixed-signal result note: *coarse parts plus feedback can give precision far beyond the parts.* Instances: one-bit sigma-delta conversion, whose error falls exponentially with oversampling (RP-1628, with the lower bound RP-1629 and the open optimum); and mismatch shaping (RP-1643), where unit elements with random errors are chosen in a rotating order so that their mismatch turns into noise pushed out of the band that matters. Carried in from mathematics: quantitative homogenisation (RP-223, RP-1705), which bounds how far a finely patterned material is from the uniform material it imitates.
+
+**What was read, in full:** the "Result leaves" section of `ENG.electronics.analog-and-mixed-signal-design.result.md` (all 16 leaves, with impressions and link hints); the homogenisation leaves of `MATH.mathphys.result.md` and `PHYS.optics.metamaterials-and-inverse-design.result.md`; the open leaf on property-field compilers in `COMP.graphics.computational-fabrication.result.md`; and these value sections: property-field printing (V-646), optical precision beyond one part in 10,000 (V-1008), analog in-memory inference (V-220), the tunable metasurface (V-989), phased arrays from imperfect optical pixels (V-984), MEMS loudspeakers, printed sensor-to-classifier chains, printed circuits that age, data converters made by digital flow, and calibration of analog blocks. Value titles of all territory notes were scanned.
+
+**Method:** four web searches and four arXiv queries (two returned nothing useful). Summaries only; no page opened. Nothing is verified. Worth statements are guesses.
+
+## Candidates, in my order
+
+### F1. A compiler from a property field to printer voxels with a proved error, by noise shaping in the homogenised property, not in the material fraction
+
+- **Where it came from:** the open leaf RP-1506 says no compiler from a specified hardness, stiffness or colour field to printer instructions has a proved bound between what is asked and what is made, and the worker's own note on what is missing says "for example Lipschitz in the dither pattern". A multi-material inkjet printer puts exactly one of two or three materials in each voxel: it is a one-bit quantiser in three dimensions. Sigma-delta theory says how fast the error of such a quantiser can fall with oversampling; homogenisation theory says how far a fine pattern is from its effective medium, with explicit constants and boundary-layer terms.
+- **Capability:** custom insoles, prosthetic sockets, soft robots, damping pads and medical models printed with a stiffness field that varies continuously, delivered as specified on any voxel printer with a stated error, without calibration prints for each part.
+- **Model:** designed. The voxel grid, the materials and the dithering rule are chosen; the mechanics of a voxel composite obeys linear elasticity at small strain, a model with real theorems behind it.
+- **Failure inside the model:** stiffness does not average linearly. The effective stiffness of a mixture lies between the Hashin-Shtrikman bounds and depends on the pattern's geometry (a connected stiff phase is much stiffer than isolated stiff islands at the same fraction). Error diffusion that spreads the error in material fraction, as in image halftoning, therefore makes errors that depend on the pattern. It also makes stiff and soft streaks and weak interfaces, which the PolyJet dithering study found.
+- **Target:** a dithering rule for two-phase voxel printing with a theorem: for a target stiffness tensor field with bounded gradient, the homogenised stiffness of the printed pattern differs from the target by at most C times (voxel size over feature size) to some power, in a stated norm, including near free surfaces. The constant should be explicit, and the theorem should say which tensor fields are reachable with two given materials. A side result would be the analogue of the sigma-delta lower bound: no voxel rule can beat a stated rate.
+- **Search result:** error diffusion on voxels is established for colour (Brunton, Arikan and Urban 2015). A 2019 Computer-Aided Design paper (Yong Chen's group) proposes tensor-based error diffusion for mechanical properties, which spreads stiffness error rather than fraction error. A patent covers material halftoning for printed optics. I found no error bound for mechanics, and no use of homogenisation rates in this setting.
+- **Worth:** a guess, moderate. A rule like this would make continuously graded printed parts something that can be specified, and so certifiable. The value note gives no market figure.
+- **Weak point:** printed photopolymers are viscoelastic, and the interfaces between voxels are not perfect bonds, so the clean elasticity model is approximate. The tensor-based paper means the idea is not untouched: what is missing is the theorem, and finding a construction that the theorem demands.
+- **Kin:** L-075 (catalogue of printable stiffness behaviours), L-093, L-096; V-227 (predicted stiffness matches measured).
+
+### F2. Analog matrix multipliers that reach high precision by rotating which physical elements carry which weight (mismatch shaping in time)
+
+- **Where it came from:** V-1008 asks for optical matrix computation beyond one part in 10,000, and V-220 asks for analog in-memory inference with accuracy predicted before fabrication. The tree's answer so far is iterative refinement (RP-1717). That repairs a linear solve, but not a single matrix-vector product, because the residual must be computed digitally at full cost. The static error of a fabricated weight does not average out when you repeat a computation. Mismatch shaping in converters solves exactly this problem: each value is represented by many nominally equal unit elements, and which elements are used is rotated from one sample to the next. Then the static mismatch becomes high-pass noise, and averaging over K repetitions removes it at rate 1/K or faster, instead of not at all.
+- **Capability:** analog optical or resistive matrix engines whose precision is set by the number of repetitions and the order of the shaping, not by how well devices match. This would make 12 to 16 effective bits possible from 4-bit, 10 percent-mismatched devices, for scientific computing and for training, where analog engines are now useless.
+- **Model:** designed: the encoding of a weight as a sum of unit devices (or unit wavelengths or time slots), the rotation schedule and the accumulation.
+- **Failure inside the model:** a crossbar is two-dimensional, and the error that matters is the error of each output, which sums across a row. Rotating elements within one weight costs a factor of N in area. Rotating which physical row or column carries which logical index is cheaper, but it couples the errors of different weights. Drift between repetitions also breaks the cancellation.
+- **Target:** for a crossbar or optical mesh with independent static element errors of standard deviation sigma, a rotation schedule (a sequence of permutations of rows, columns and unit elements) such that the error of the averaged output after K passes is at most sigma times K to the minus r, with the area overhead and r stated. Also a lower bound on the overhead needed for order r, and the trade-off with slow drift.
+- **Search result:** no use of element rotation for crossbar precision turned up. Chopper-based offset cancellation for in-memory computing exists (2023 preprint), which is the first-order relative of the idea for offsets only. Noise analyses of crossbars list device-conductance mismatch among the limits. Dynamic element matching is standard in converters, with second-order rotation patents.
+- **Worth:** a guess, possibly large if it works: it would change analog computing's precision ceiling from a device problem into a design problem. The thermal-noise energy bound (RP-1640) still limits the gain per joule: each repetition costs energy, so the win is against mismatch, not against noise.
+- **Weak point:** for inference at 4 to 8 bits, noise-aware training already gets most of the benefit. The capability matters only where precision beyond the devices is the wall (scientific computing, training). Conductance drift in phase-change devices may be faster than K passes.
+- **Kin:** L-107 (analog co-processors certified across tolerances), L-015 (graded no: optical mesh error bounded with growth), L-014.
+
+### F3. A metasurface of one-bit pixels that steers light with no quantisation lobes, by shaping the error into the evanescent band
+
+- **Where it came from:** V-989 (a metasurface whose subwavelength pixels are set separately, "without unwanted diffraction orders") and V-984 (beam steering from imperfect optical pixels). Practical tunable pixels (phase-change, liquid crystal, MEMS) are often two-state. With pixels smaller than half a wavelength, spatial frequencies above the light cone do not radiate. So a spatial sigma-delta rule that pushes the quantisation error to high spatial frequency would hide it in evanescent fields, which carry no energy to the far field. This is the optical form of oversampling.
+- **Capability:** flat beam-steering and holographic surfaces for LiDAR and displays built from cheap binary pixels, with stray lobes below a stated level.
+- **Model:** designed (pixel states, pitch, modulation rule).
+- **Failure inside the model:** the oversampling ratio is small (pitch about a quarter to a third of the wavelength), so exponential sigma-delta rates give little. Neighbouring pixels couple, so the radiated field is not a linear sum of pixel states. Today's fix is randomised phase coding, which converts lobes into a raised noise floor.
+- **Target:** a one-bit spatial modulation rule for a pixel lattice of pitch p, with a bound on the radiated error power, valid when the coupling between neighbouring pixels is included (as a bounded linear or Lipschitz perturbation). Or a lower bound showing what fraction of power a binary surface must waste at a given pitch.
+- **Search result:** binary reconfigurable surfaces use randomisation against quantisation lobes, and dithering dominates wavefront control in reverberant settings. A patent describes space-time error shaping for coarsely quantised sensor arrays. I found no metasurface work that places the error in the evanescent band.
+- **Worth:** a guess, modest. Weak point: the main obstacle named in V-989 is wiring each pixel, not quantisation; and L-028 already covers phased arrays from coarse parts, so this is a narrowing of it.
+- **Kin:** L-028, L-076, L-083.
+
+## Considered and not written up
+
+- **Digital MEMS loudspeakers from arrays of binary micro-membranes ("digital sound reconstruction"):** the search shows the limit is physical: low frequencies need ever more pulses while each pulse's pressure is fixed. Mismatch shaping would fix linearity, not the bass.
+- **One-bit massive antenna arrays meeting the spectral mask:** spatial sigma-delta for one-bit arrays is an existing line of work (from memory); the noise-shaping seed is already in use there.
+- **Printed sensor-to-classifier chains in which all precision is a count in time:** same idea as patch 6, A2 (printed logic made to work by timing-free design), so not repeated.
+- **Data converters by digital synthesis flow:** this is the seed's home field; the remaining gap is tool engineering.
+- **The open optimal rate of one-bit conversion (the 0.102 against 1 gap):** a fine mathematical problem, but practice uses low-order loops, so settling it would change little.
+
+## What I noticed
+
+- The seed travels best where a manufacturing process is *already* one-bit: voxel printers and binary pixels. There the sigma-delta question is direct, and a homogenisation theorem is the missing half that ties a one-bit pattern to a continuous property.
+- F2 came from noticing a gap in the tree's own answer: iterative refinement, the remedy recorded for analog precision, does not apply to a single matrix-vector product.
+- Two arXiv queries returned nothing, and metasurface work names the same trick differently, so "not found" here is weak evidence.
+
+## Sources for the searches
+
+- https://arxiv.org/abs/1506.02400 (error diffusion on voxels, colour); https://irep.ntu.ac.uk/id/eprint/50117/1/1824448_Bibb.pdf (3D dithering and interface strength); https://yongchen.people.ust.hk/Papers/2019/1-s2.0-S0010448519302155-main.pdf (tensor-based error diffusion, 2019); https://patents.google.com/patent/US12397519 (material halftoning for optics)
+- https://arxiv.org/pdf/2303.04721.pdf (chopper-based offset correction, in-memory computing); https://shanbhag.ece.illinois.edu/publications/ISCAS-2022-Crossbar-Limits.pdf (crossbar accuracy limits); https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8149151 (second-order element rotation)
+- https://link.springer.com/content/pdf/10.1007/s00502-021-00876-3.pdf and https://www.wikipedia.org/wiki/Digital_speaker (digital sound reconstruction)
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4204066/ (binary tunable metasurfaces, dithering); https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10623212 (space-time error shaping for coarse arrays)

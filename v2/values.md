@@ -4922,3 +4922,13 @@ Generated from `values.csv`.
   - Obstacles: selective assembly is done by binning and heuristics; no rule relates buffer size to achievable precision
   - Practice today: 
   - From: prior (own)
+- **V-1022. A general-purpose analog network chip onto which any sparse network of up to millions of nodes can be loaded, for physical Laplacian solves, resistive learning networks and analog samplers** (`ENG.electronics.analog-and-mixed-signal-design`, Analog and mixed-signal design)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: crossbars need n squared devices; planar chips cannot wire arbitrary graphs; switches add error
+  - Practice today: 
+  - From: prior (own)
+- **V-1023. Steered-fibre composite panels laid by automated fibre placement along load paths with a gap and overlap budget known before layup** (`CHEM.materials.composites-and-structural-materials`, Composites and structural materials)
+  - State: works at cost. Model: designed. Worth: speculative
+  - Obstacles: fixed tow width forces gaps and overlaps when paths follow a general stress field; thickness build-ups and resin-rich gaps
+  - Practice today: 
+  - From: prior (own)
