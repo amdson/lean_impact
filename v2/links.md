@@ -1706,3 +1706,105 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: No search run. | worker's rating: low; standard machinery on a fitted model, source names data and cost as the limit
   - From: patch 66 (O-15), 28 November 2026
+- **L-285** (maybe; proposed by patch worker R (Opus), patch 67): Optical networks of strongly nonlinear resonators that can be coupled despite fabrication drift
+  - Target (`T-P154`): Characterise what cascades of complete (adiabatic) three-wave conversions compute independent of fabrication, give a compiler from a target piecewise-linear function (rectifier, max, comparator) to frequency channels and stages, and bound the error from incomplete conversion and depth.
+  - Value leaf: `V-1007`
+  - User's comment: 
+  - Gates: search: SHG-based all-optical rectifiers exist (Nanophotonics 2022; arXiv 2504.18145) but are tuned by bias and length and limited by back-conversion; no stoichiometric design theory or compiler found. | worker's rating: mid-high; new object that removes the stated cascading obstacle, but energy per operation may be set by physics
+  - From: patch 67 (R-1), 28 November 2026
+- **L-286** (maybe; proposed by patch worker R (Opus), patch 67): Swarm programs written once without fixing the number of robots, with the group size chosen at deployment time and the performance for that size computed beforehand
+  - Target (`T-P155`): A compiler from wanted role distributions to complex-balanced or concentration-robust encounter rules, with exact finite-size performance for every swarm size, a stochastic absolute-count rule that avoids absorption, and permanence under drifting encounter rates.
+  - Value leaf: `V-894`
+  - User's comment: 
+  - Gates: search: Swarm allocation as a reaction network exists (Berman 2009, Pavlic 2013-14); no use of complex balance, absolute concentration robustness or permanence for swarms found. | worker's rating: mid; new kind of size-independent rule, but well-mixed assumption is narrow
+  - From: patch 67 (R-2), 28 November 2026
+- **L-287** (maybe; proposed by patch worker R (Opus), patch 67): Field-programmable analog arrays that can be configured from a compiler as easily as field-programmable gate arrays, with specified accuracy
+  - Target (`RP-1974`): A compiler for log-domain reaction-cell analog arrays that chooses among dynamically equivalent realisations the one whose stated property is certified over the largest mismatch range, with a proof of which behaviours admit rate-robust realisations.
+  - Value leaf: `V-914`
+  - User's comment: 
+  - Gates: search: Largely existing: log-domain circuits equivalent to reaction networks and a compiler for them (Sarpeshkar group; 2020 compiler); robustness-aware realisation not found. | worker's rating: low; a guarantee added to a working compiler, and the arrays' failure is physical
+  - From: patch 67 (R-3), 28 November 2026
+- **L-288** (maybe; proposed by patch worker R (Opus), patch 68): Folded structures at metre scale that deploy by one controlled motion and then carry real structural loads (a bridge, shelter or space boom), reconfigurable between several shapes
+  - Target (`T-P156`): Design multistable structures (several prescribed stable shapes) by a semidefinite programme over member stiffnesses and prestress that returns a design or proves none exists, with a capacity law in joints and members and a global check against unwanted stable shapes.
+  - Value leaf: `V-865`
+  - User's comment: 
+  - Gates: search: Multistable structures designed by non-convex gradient methods (2023-2024); no convex formulation or capacity result found; stress-matrix SDP tools exist in rigidity theory (from memory). | worker's rating: mid-high; a new design object with an impossibility certificate, but barriers and unwanted shapes need the nonlinear model
+  - From: patch 68 (R-4), 28 November 2026
+- **L-289** (maybe; proposed by patch worker R (Opus), patch 68): Self-assembled quantum-dot islands and nanowire catalyst droplets uniform enough that dots emit identical photons and wires share one diameter without per-device tuning
+  - Target (`RP-2332`): A lock-in theorem for a continuous island-size distribution under a surface-diffusion exchange law with elastic energy, with the final size spread bounded in terms of the spread of trapped dose per seed, and a dosing protocol that locks before ripening spreads sizes.
+  - Value leaf: `V-1379`
+  - User's comment: 
+  - Gates: search: Trapped-species stabilisation standard for emulsions and patented for drug nanoparticles; nothing found for quantum-dot islands or nanowire droplets; strain-stabilised island arrays not checked. | worker's rating: mid-low; fitted growth physics and unclear that ripening dominates emitter spread
+  - From: patch 68 (R-5), 28 November 2026
+- **L-290** (maybe; proposed by patch worker R (Opus), patch 68): A quantitative model of ultrafast sintering that predicts density and grain size from the heating profile, particle size and composition, so a profile can be designed instead of searched
+  - Target (`RP-2335`): For a mean-field grain-growth equation, the map from the tail exponent of the initial size distribution at its maximum to the late scaled distribution, the tail giving the narrowest late distribution, and exclusion of abnormal growth for tails in a stated class, used to specify the top cut of a powder.
+  - Value leaf: `V-1253`
+  - User's comment: 
+  - Gates: search: Free arXiv query only: mean-field grain-growth model comparisons and two-step sintering exist; no use of non-universality as a design rule found. | worker's rating: low; fitted mean-field model and a guideline rather than a new object
+  - From: patch 68 (R-6), 28 November 2026
+- **L-291** (maybe; proposed by patch worker R (Opus), patch 69): Skilled hand-forming trades (English wheel, hammering, spinning) replaced by robots that plan and adapt their own toolpaths to reach a target shape
+  - Target (`T-P157`): For English-wheel, hammer and peen forming, a reachability test for target panels via bounded-distortion flattening, a certified convex computation of the stretch field, and a pass order that selects the target among isometric embeddings.
+  - Value leaf: `V-439`
+  - User's comment: 
+  - Gates: search: Peen-forming inverse design by non-Euclidean plate theory exists (Sushitskii et al. 2022); no reachability characterisation, convex certificate or isometric-shape selection found. | worker's rating: mid-high; exact geometry turns a skilled trade into a computable design, but the per-pass stretch law is fitted
+  - From: patch 69 (R-7), 28 November 2026
+- **L-292** (maybe; proposed by patch worker R (Opus), patch 69): Support-free multi-axis printing that takes any real-world model (open surfaces, shell-solid mixtures, non-manifold geometry) with a guarantee of collision-free motion and no change to the intended geometry
+  - Target (`T-P158`): Use the geometry of parallel surfaces (eikonal slicing, focal sets, focal conic domains) to bound how non-uniform support-free curved layers must be for a given part, and to construct near-equidistant layer families with small, placed singular sets.
+  - Value leaf: `V-644`
+  - User's comment: 
+  - Gates: search: Geodesic and neural curved-layer slicers exist and accept non-uniform thickness; no use of parallel-surface or smectic geometry and no bound found. | worker's rating: mid; exact geometric design object close to L-151/L-152, but thickness variation is partly tolerable in practice
+  - From: patch 69 (R-8), 28 November 2026
+- **L-293** (maybe; proposed by patch worker R (Opus), patch 69): Machines made of one flexing piece (no hinges, bearings or lubricant) that are proved to last a stated number of cycles
+  - Target (`RP-2368`): The set of effective force-stroke laws reachable from cells with given non-convex energies by relaxation, the envelope maximising dissipated energy per volume at fixed peak force, and a finite-cell correction, for one-piece constant-force and reusable impact elements.
+  - Value leaf: `V-431`
+  - User's comment: 
+  - Gates: search: Largely done: reusable bistable energy-trapping architected materials, near-maximal dissipation hybrid cells and LCE cells exist; relaxation theory not used explicitly. | worker's rating: low; design space already well covered by other means
+  - From: patch 69 (R-9), 28 November 2026
+- **L-294** (maybe; proposed by patch worker R (Opus), patch 70): Navigation in places without satellite signals (mines, tunnels, warehouses, lunar surface) from ranges to identical unpowered passive reflectors placed by a computed layout
+  - Target (`T-P159`): Design passive reflector layouts whose unlabeled range multisets are uniquely and stably decodable everywhere in a region, with a density lower bound, an efficient decoder and robustness to missing and spurious returns.
+  - Value leaf: `V-1380`
+  - User's comment: 
+  - Gates: search: Random (Poisson) indistinguishable-landmark fields analysed statistically (2025) and an impossibility for three identical vehicles exists; no layout design for unique decoding with margin found. | worker's rating: mid-high; a new construction for cheap infrastructure, with multipath as the main risk
+  - From: patch 70 (R-10), 28 November 2026
+- **L-295** (maybe; proposed by patch worker R (Opus), patch 70): Optical measurement of sub-wavelength feature separations, overlay and small defects on patterned wafers at optical throughput
+  - Target (`RP-2036`): Fisher-information limits for estimating a few geometric parameters of a known pattern under partly coherent illumination, a mode-sorting measurement attaining them, and a misalignment robustness bound.
+  - Value leaf: `V-1381`
+  - User's comment: 
+  - Gates: search: Mode-sorting superresolution active for astronomy, microscopy, spectroscopy; nothing for semiconductor metrology; gains proved only for incoherent sources. | worker's rating: low-mid; the coherent-illumination case may lose the gain
+  - From: patch 70 (R-11), 28 November 2026
+- **L-296** (maybe; proposed by patch worker R (Opus), patch 70): Absolute linear and rotary position scales read by one or two integrating analog elements instead of a detector array
+  - Target (`RP-1866`): Codes on a track such that mark counts under windows of a few chosen lengths determine absolute position, the longest such code for given windows, and an error-correcting version.
+  - Value leaf: `V-1382`
+  - User's comment: 
+  - Gates: search: No web search; related combinatorial objects (sequences with distinct window weights) likely exist, so novelty doubtful. | worker's rating: low; a cost reduction for an existing product
+  - From: patch 70 (R-12), 28 November 2026
+- **L-297** (maybe; proposed by patch worker R (Opus), patch 71): Pulsed polarization transfer that works at the magnetic fields of research NMR, with the microwave power that exists there
+  - Target (`RP-1900`): A speed-limit bound on pulsed electron-to-nucleus polarisation transfer bandwidth for given electron line width, peak microwave amplitude and duration, with sequences attaining it up to a constant, and its scaling to 9-30 tesla.
+  - Value leaf: `V-1078`
+  - User's comment: 
+  - Gates: search: Optimal-control sequences reach ~100 MHz at 25-32 MHz amplitude at 0.35 T (2025-26 preprints); only a swept-frequency enhancement bound exists; no bandwidth ceiling found. | worker's rating: mid-high; the bound decides whether high-field pulsed transfer is possible, in an exactly known spin model
+  - From: patch 71 (R-13), 28 November 2026
+- **L-298** (maybe; proposed by patch worker R (Opus), patch 71): Full-chip curved-mask design that returns masks a mask shop can actually write, checked against mask rules before writing
+  - Target (`RP-1406`): A characterisation of targets printable with (r0, r1)-regular masks under a stated optical model, a relaxation with a gap bound, and an algorithm that outputs rule-correct curvilinear masks.
+  - Value leaf: `V-810`
+  - User's comment: 
+  - Gates: search: Inverse lithography solved locally; printability checked by inequality feasibility (patent); rule-checking inside the loop named as future work (2026); no characterisation or bound found. | worker's rating: mid; rule-correct construction is what the capability lacks, but OPC already partly works
+  - From: patch 71 (R-14), 28 November 2026
+- **L-299** (maybe; proposed by patch worker R (Opus), patch 71): Specifying a porous crystal and getting back the particle interactions that self-assemble it, without a seed crystal and without hand tuning
+  - Target (`RP-2130`): Within a rigid-block model with edge and angle penalties, compute the energy-minimising net with a margin over competing nets, and invert it: interactions making a given open net the unique minimiser, or a certificate that none exist.
+  - Value leaf: `V-1294`
+  - User's comment: 
+  - Gates: search: Seeded evolutionary inverse design for zeolites (2024) and 2D ground-state design (2017) exist; no 3D certificate over competing nets found. | worker's rating: mid; close to L-004/L-030, net-selection model is the distinct part
+  - From: patch 71 (R-15), 28 November 2026
+- **L-300** (maybe; proposed by patch worker R (Opus), patch 71): A proved ceiling on the signal any pulse sequence can obtain for a given spin system and relaxation, so a designed sequence is known to be optimal or how far from optimal it is
+  - Target (`RP-1883`): An upper bound on multi-spin transfer efficiency under general relaxation as a convex optimisation over reachable completely positive maps, with attaining controls for chains and small clusters, or a hardness result.
+  - Value leaf: `V-1079`
+  - User's comment: 
+  - Gates: search: Free arXiv query only: two-spin optimum (2002) extended to Ising chains (2005); general case not found. | worker's rating: low-mid; a guarantee on design that already works numerically
+  - From: patch 71 (R-16), 28 November 2026
+- **L-301** (maybe; proposed by patch worker R (Opus), patch 71): Sequence-controlled copolymers made with a proved bound on sequence drift in one-pot reactions
+  - Target (`RP-2390`): Necessary and sufficient conditions for a target sequence law to be reachable by a programmed monomer feed in one-pot living copolymerisation, the feed, and the irreducible spread from different chain start times.
+  - Value leaf: `V-047`
+  - User's comment: 
+  - Gates: search: Free arXiv query found nothing; no web search; chain-length version held as L-167 and L-201. | worker's rating: low-mid; one statistic along from existing links, fitted reactivity ratios
+  - From: patch 71 (R-17), 28 November 2026

@@ -6707,3 +6707,23 @@ Generated from `values.csv`.
   - Obstacles: the phase choice happens at a tie when the pump crosses threshold, where noise and frequency scatter compete with the input; no design law for ramp schedule, coupling and tolerance
   - Practice today: 
   - From: prior (own)
+- **V-1379. Self-assembled quantum-dot islands and nanowire catalyst droplets uniform enough that dots emit identical photons and wires share one diameter without per-device tuning** (`PHYS.optics.quantum-optics`, Quantum optics)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: ripening through a shared surface or vapour reservoir spreads island sizes; composition and strain disorder add spread; per-dot tuning used instead
+  - Practice today: 
+  - From: prior (own)
+- **V-1380. Navigation in places without satellite signals (mines, tunnels, warehouses, lunar surface) from ranges to identical unpowered passive reflectors placed by a computed layout** (`ENG.comms.satellite-communications-and-navigation`, Satellite communications and navigation)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: unlabeled ranges to identical markers are ambiguous; practice uses powered coded beacons or heuristic map matching
+  - Practice today: 
+  - From: prior (own)
+- **V-1381. Optical measurement of sub-wavelength feature separations, overlay and small defects on patterned wafers at optical throughput** (`PHYS.optics.computational-imaging-and-microscopy`, Computational imaging and microscopy)
+  - State: works at cost. Model: designed. Worth: speculative
+  - Obstacles: diffraction limit for non-periodic features; electron microscopy is slow; scatterometry needs periodic targets
+  - Practice today: 
+  - From: prior (own)
+- **V-1382. Absolute linear and rotary position scales read by one or two integrating analog elements instead of a detector array** (`ENG.electronics.sensors-and-micro-electromechanical-syst`, Sensors and micro-electromechanical systems)
+  - State: works at cost. Model: designed. Worth: speculative
+  - Obstacles: absolute codes are order-sensitive and need an array of detectors to read the window
+  - Practice today: 
+  - From: prior (own)

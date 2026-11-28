@@ -199,3 +199,9 @@ One line per session, appended.
 - Worker O: 15 candidates added as L-270 to L-284. 15 searches, summaries only. None rated high; mid-high: L-276 (proofs that no synthesis route exists, step-count lower bounds, and the fewest new reactions that open a route), L-279 (a graph rule for light emitters whose lowest excited state is a singlet), L-282 (two-sided certified bounds on the rate of crowded catalyst surfaces, rated mid to mid-high).
 - Yield: seeded wide, three patches, nine candidates, one mid-high; two-note, two patches, six candidates, two mid-high.
 - Measurement design mostly ran into existing practice and recent papers. Remarks added on V-610 and L-063.
+
+## 28 November 2026: patch run complete (patches 67 to 71; totals)
+
+- Worker R carried chemistry results out to other fields: 17 candidates added as L-285 to L-301. 14 searches, summaries only. None rated high; mid-high: L-285, L-288, L-291, L-294, L-297.
+- Patch run totals: 40 patches (32 to 71), 126 proposed links (L-176 to L-301); 8 rated high and 24 mid-high by their workers. Yield by form is recorded as a ROOT remark. About three hours, two Opus workers at a time, two container restarts.
+- The tree: 1,381 value leaves, 2,818 result leaves plus the T-P series to T-P159, 301 links.
