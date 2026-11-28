@@ -1,0 +1,46 @@
+code,parent,name,theorem_shape
+1,,Reliability from unreliable parts,"A construction whose error rate is proved to fall as some overhead grows, usually with a lower bound on that overhead."
+1a,1,Redundancy in space,Error falls exponentially in extra parts or stages. Von Neumann's theorem for circuits is the model; a matching lower bound on overhead completes it.
+1b,1,Proofreading: accuracy bought with energy or time,"Error below the equilibrium value, typically the single-step error to a power n for n driven checking stages, with a bound on fuel or time per unit of accuracy."
+1c,1,Repair by a local rule,"A local rule that removes errors faster than they arrive: self-stabilisation, self-correcting memory, resampling analyses of the local-lemma kind."
+1d,1,Random permanent defects,"A threshold defect density below which a working system can still be configured, with the layout algorithm and the test cost. Percolation-type theorems."
+2,,The target is the only outcome,"A proof that the designed structure is the unique product or the global minimum, against all competitors rather than a list."
+2a,2,Certified global minimiser with a margin,"A rigorous floor under every competitor: enclosures, convex relaxations or computer-assisted proof that nothing beats the target by more than a stated amount."
+2b,2,Fewest part types for uniqueness,"Combinatorial: the smallest set of parts, bonds or stages that makes the target unique, with a lower bound."
+2c,2,"Reached in bounded time, with no traps","Kinetic: the dynamics reaches the target quickly, or selects it among tied outcomes. Mixing-time and nucleation theorems."
+3,,Local condition implies global property,"A check or rule at each component that guarantees a property of any system built from such components, at any size."
+3a,3,Port conditions for stability of an interconnection,A condition testable at one device's terminals such that any network of complying devices is stable. Passivity theorems are the model.
+3b,3,Contracts that compose,A certificate per component and a proved rule for combining certificates.
+3c,3,Rules for many moving agents,"Each agent follows a local rule; the theorem gives no collision, no deadlock and a throughput or arrival bound together."
+3d,3,Distributed algorithms run by matter,"Synchronisation, leader election, majority and symmetry breaking for identical molecules, compartments or devices, with proved time and error."
+4,,What a few global knobs can reach,"A characterisation of the set of outcomes reachable by a time programme of one or a few shared inputs, the programme reaching each, and an impossibility statement for the rest."
+4a,4,Reachable distributions and states,"Which product distributions or states a feed, temperature or field programme can reach; inversion from target to programme."
+4b,4,Independent addressing with shared signals,"How many distinct species or units one global signal can set independently, given designed differences between them."
+4c,4,Driven networks: what driving can pump,"For a network under periodic or steady drive: the reachable currents or states, the least work, and whether any programme pumps at all."
+4d,4,A front or layered process that stays stable,"A stability threshold for a growing front or a layer-by-layer process, and a schedule that stays inside it."
+5,,Identifiability by design,"Design the measurement, labels or code so the unknown is determined uniquely, with a stability constant."
+5a,5,Combinatorial codes and designs,"Golomb rulers, sum-distinct label sets, group testing, position and storage codes: a discrete design with a uniqueness property and a size bound."
+5b,5,Uniqueness and stable recovery,"An inverse problem: fewest measurements for a unique answer, with a bound on error amplification. Sampling geometry and super-resolution theorems."
+5c,5,Information limits with an attaining measurement,"A Fisher-information or hypothesis-testing bound on what any measurement can resolve, and one that attains it."
+6,,Correct whatever the part values,"The function holds over a whole tolerance set of component values, with no tuning per unit."
+6a,6,Errors cancelled by arrangement or schedule,"Placement, rotation or noise-shaping rules under which component errors cancel, with a rate. Discrepancy-type theorems."
+6b,6,Exact by structure,"The output depends only on structure (stoichiometry, topology, ordering) and not on rates, speeds or component values. Delay-insensitive circuits and rate-independent reaction networks are the models."
+6c,6,Worst-case bound over a tolerance set,"A certified bound on the worst device in the tolerance set, and a design that meets it."
+6d,6,Algorithms that tolerate multiplicative error,Linear-algebra and flow algorithms whose guarantees survive a stated relative error in every analogue element.
+7,,Geometry of mechanisms,"Theorems about the configuration space of a linkage, fold pattern or framework."
+7a,7,"One motion, no branching",The configuration space is a single path from start to target with no bifurcation and no self-collision.
+7b,7,Shape to design,"Inverse problems: a sheet, linkage or forming sequence that takes a prescribed shape or motion, or a proof that none exists."
+7c,7,Rigidity counting,"Which frameworks are rigid, flexible in exactly the wanted way, buildable in a standing order, or locatable from local measurements."
+7d,7,Insensitivity to imperfection,Structures whose strength or failure location provably does not depend on small defects.
+8,,A geometric decomposition or path always exists,"An algorithm that always returns a valid mesh, slicing, toolpath, mask or build order for a stated class, or a certificate that none exists."
+8a,8,Complete geometric algorithms,
+9,,A physical limit with a design that attains it,"An upper or lower bound over all designs of a class, and a construction within a constant factor. Not tied to errors or tolerances."
+9a,9,Frontier theorems,
+10,,Topology used as the design invariant,"Knots, links, braids and defect charges: the property wanted is a topological invariant, so it survives deformation."
+10a,10,"Knots, braids and defects",
+11,,"Compilers, fabrics and planners",From a specification to an implementation with a proved property and a resource bound.
+11a,11,Compiler to a physical substrate,"Any program or machine of a class is translated to the substrate, with correctness and size proved."
+11b,11,Switching fabrics and schedules,"Fixed networks or timetables that serve any demand in a class: rearrangeable networks, oblivious routing, checkpoint and sorting schedules."
+11c,11,Synthesis planning,"Exact combinatorial planning of chemical routes: minimal libraries, protections, failure certificates."
+12,,Certified computation,"Numerical and optimisation results: enclosures, relaxations with a proved gap, solver time bounds, exact sampling, reproducible arithmetic."
+12a,12,Certified numerics and optimisation,

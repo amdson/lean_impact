@@ -30,6 +30,7 @@ Every candidate written up in a patch goes into the tree as a link straight away
   - `notes/`: what workers wrote, one file per subfield per pass (`*.value.md`, `*.value2.md`, `*.result.md`). These are the raw material for patches.
   - `patches/`: patch pass write-ups. `deep/`: checks of individual links. `briefs/`: instructions given to workers.
   - `links_article.md`: every link with its context, grouped by field, for the owner to grade in one read. Generated; never edit by hand.
+  - `links_by_type.md`: every link under the kind of theorem it needs (12 types, 33 subtypes). The type is the `result_type` column of `links.csv`; names and theorem shapes are in `result_types.csv`. Give every new link a `result_type`. Generated.
   - `links_top.md`: the short read: links graded strong, then proposals rated high or mid-high by their proposer, each with a pointer to its patch file. Generated.
   - `viewer.html`: the whole tree as one page, built by `build_viewer.py`.
 - `derived/second_track.md` and `derived/second_track_part2.md`: the candidates the owner graded strongest, and the four tests behind them.
@@ -40,7 +41,7 @@ Every candidate written up in a patch goes into the tree as a link straight away
 
 ```
 python3 v2/check.py           # invariants; must print "all invariants hold"
-python3 v2/make_views.py      # rebuilds topics.md, results.md, values.md, links.md, links_article.md, links_top.md
+python3 v2/make_views.py      # rebuilds topics.md, results.md, values.md, links.md, links_article.md, links_top.md, links_by_type.md
 python3 v2/build_viewer.py    # rebuilds viewer.html
 python3 v2/import_value_notes.py    # loads any new notes/*.value*.md into values.csv (safe to rerun)
 python3 v2/import_result_notes.py   # loads any new notes/*.result.md into results.csv (safe to rerun)

@@ -209,3 +209,9 @@ One line per session, appended.
 ## 28 November 2026: short view added
 
 - `make_views.py` now also writes `v2/links_top.md`: the 7 links graded strong, then 22 proposals rated high and 33 rated mid-high by their proposer, each with its screen line and a pointer to the patch file. About 68,000 characters against 370,000 for the full article.
+
+## 2026-11-28: links classified by kind of theorem
+
+The owner asked for the links organised by the type of mathematical result each needs. Added a `result_type` column to `links.csv` (backup taken) and `result_types.csv` with 12 types and 33 subtypes, each with the shape of its theorem. `make_views.py` now writes `links_by_type.md`. The coordinator assigned all 301 links from their target text, one type each; nothing was re-read in the patch files and no searches were run.
+
+Counts: reliability from unreliable parts holds 45 links, 3 of the 7 strong grades and 11 of the 22 proposals rated high. Certified computation holds 22 links and 9 of the 15 graded no. All seven strong grades fall in four subtypes: redundancy in space (3), port conditions (1), rules for many agents (1), complete geometric algorithms (2). The last has only 10 links in total. The high count under proofreading (6 of 14) is partly an effect of seeding several patches on that idea.
