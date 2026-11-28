@@ -131,3 +131,9 @@ One line per session, appended.
 
 - Imported the materials result pass (101 leaves over six topics). Remarks added on the crystal-structure-prediction topic, V-026 and ROOT.
 - Worker's strongest hints, unchecked: a complete, continuous, polynomial-time invariant of crystals is a precisely stated open construction with a list of counterexamples; programmed catalysis has exact two-state solutions and an open conjecture on the best waveform; a feedback condition for a stable lithium interface; exact redundancy-against-wiring regions for defective circuits, open beyond two defects.
+
+## 28 November 2026: chemistry sweep, wave 4 (mixed-topic values)
+
+- Imported the value pass on alloys, ceramics, composites, green chemistry, calibration and gels (63 leaves). The worker rates most of this lane weaker: obstacles are largely experiment, data or physics, and several leaves are from memory.
+- Design-type leaves it singles out: a control law holding uniform temperature in fast sintering (runaway is thermal, not electrical); mixture decomposition with proved uniqueness under realistic shifts; instrument data designed to stay trilinear so unknown interferents do not matter; a route planner scoring life-cycle footprint during search.
+- Last lane started: results for polymer physics, recycling, nanoparticle synthesis, two-dimensional materials, polymer sequence control and liquid crystals.

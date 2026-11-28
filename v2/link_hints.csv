@@ -98,6 +98,20 @@ CHEM.analytical,"Triangle theory with V-088: exact design region for provably co
 CHEM.analytical,Second-order advantage with V-274: damage identification in the presence of unmodelled disturbances.
 CHEM.analytical,Fragmentation tree hardness with V-210: planning that matches what instruments can identify.
 CHEM.analytical,Method of moments for cryo-EM with V-563: analog or streaming computation of the third moment with certified accuracy is a hardware-friendly route.
+CHEM.materials.alloys-and-metallurgy,"Cofactor and extreme compatibility conditions with V-1235: the conditions are the ""closed-form theory"" for reversible shape memory; the missing step is a hysteresis and fatigue law."
+CHEM.materials.alloys-and-metallurgy,Closed stress-free martensite nuclei with V-1236: elastocaloric alloys designed by microstructure; zero-energy islands are the geometry behind low hysteresis.
+CHEM.materials.alloys-and-metallurgy,No theory predicts hysteresis width with V-1235: the capability needs this open leaf.
+CHEM.materials.alloys-and-metallurgy,Computing equilibria with a guarantee with V-1240 (and V-1190): a database that returns error bars needs a certified global minimiser underneath it.
+CHEM.materials.alloys-and-metallurgy,Computing equilibria with a guarantee with V-029: schedules with a proved phase mix rest on a certified equilibrium and kinetic model (with T-P72).
+CHEM.materials.alloys-and-metallurgy,Solidification-cracking criteria with V-1232 and V-581: composition and process windows for printing hinge on a proved cracking threshold.
+CHEM.materials.alloys-and-metallurgy,Rosenthal solution with V-581: fast analytic melt-pool baseline from which a window could be certified.
+CHEM.materials.alloys-and-metallurgy,Dendrite tip selection with V-1234: single-crystal printing needs a competing-grain-growth law that includes spacing and selection.
+CHEM.materials.alloys-and-metallurgy,Read-Shockley law and misorientation statistics with V-1243: hydrogen traps and cracks sit on grain boundaries; boundary energy as a function of character would feed immunity prediction.
+CHEM.materials.alloys-and-metallurgy,Frank-Kasper classification with V-1242: glass-forming rules need frustration and local-order theory; Frank-Kasper is the proven part.
+CHEM.materials.alloys-and-metallurgy,Ellingham limit on refining scrap with V-1238: an alloy tolerant of tramp copper has to be designed inside the proven limit.
+CHEM.materials.alloys-and-metallurgy,Special quasirandom structures with V-1240 and V-200: finite cells with proved match to random correlations would give error control to computed phase diagrams of alloys.
+CHEM.materials.alloys-and-metallurgy,Zener pinning limit with V-029: schedules that reach a target grain size need a proved pinning law.
+CHEM.materials.alloys-and-metallurgy,Stable quasiperiodic ground states with V-051: programmed assembly of particles into prescribed (including aperiodic) structures needs interaction rules whose only ground state is the target; the lattice-gas result is the existence case.
 CHEM.materials.battery-and-energy-materials,Interface instability and long-range feedback condition with V-577 and V-026: a lithium-metal solid-state cell whose interface regulates itself needs an interlayer that supplies the diffusing-signal feedback; the model gives the exponents required.
 CHEM.materials.battery-and-energy-materials,"Local stabilisers cannot restore stability, pressure drops out at linear order, with V-026: contact kept intact at low pressure cannot rely on pressure and rigid coatings alone."
 CHEM.materials.battery-and-energy-materials,"Current constriction at a void edge with V-577 and V-026: cell cycle life limited by void growth, where a bounded edge model is missing."
@@ -119,6 +133,21 @@ CHEM.materials.catalysts-and-surfaces,"Degree-of-rate-control sum rule with V-19
 CHEM.materials.catalysts-and-surfaces,Degree of rate control from kinetic Monte Carlo with V-519 and V-515: error propagation from atomic energies to the process outcome in plasma-surface models.
 CHEM.materials.catalysts-and-surfaces,Reactive lattice-gas closure (open) with V-631 and V-584: crowded surfaces in plastics-conversion catalysts or humid framework materials behave outside mean-field laws.
 CHEM.materials.catalysts-and-surfaces,"Photon-promoted resonance with V-532 and V-598: light-driven systems have an exact rule linking photon arrival rate to the surface rate constant, which sets the useful light intensity."
+CHEM.materials.ceramics-and-glasses,Flash sintering as thermal runaway with V-1252: the runaway criterion is the base; the missing control law for uniform heating of a thick part is the capability.
+CHEM.materials.ceramics-and-glasses,Mechanism of ultrafast sintering is not settled with V-1253: the capability needs the missing kinetic law.
+CHEM.materials.ceramics-and-glasses,Master sintering curve with V-1253: history-collapse law gives a designed profile if its validity condition can be proved for fast heating.
+CHEM.materials.ceramics-and-glasses,Master sintering curve with V-1260: a proved shape-evolution law including shrinkage is what compensation needs.
+CHEM.materials.ceramics-and-glasses,Exact coalescence of viscous cylinders and the reachability of shapes with V-1260 and V-1259: pre-deformed printing needs a characterisation of reachable shapes.
+CHEM.materials.ceramics-and-glasses,Channel cracking of a film with V-232: critical crack-free thickness gives the drying and layer-thickness limits in clay and ceramic printing.
+CHEM.materials.ceramics-and-glasses,"Griffith strength and flaw tolerance with V-030: strength from the worst flaw, with the small-size limit where flaws do not matter (use with the held weakest-link leaf)."
+CHEM.materials.ceramics-and-glasses,Thermal shock parameter with V-1259: hypersonic ceramic parts face thermal shock; the parameter bounds design.
+CHEM.materials.ceramics-and-glasses,Ion-exchange stress profile with V-1256: the profile and the unexplained dilation coefficient are the chemical-strengthening part of computer-designed glass.
+CHEM.materials.ceramics-and-glasses,Constraint theory and viscosity with V-1257: glass that does not age rests on the isostatic point and the ideal-glass question.
+CHEM.materials.ceramics-and-glasses,Ideal glass question with V-1257: a proved floor on stability would settle whether ageing-free glass exists.
+CHEM.materials.ceramics-and-glasses,Onset of fast dissolution of waste glass with V-1258: the capability is exactly an onset rule with proof.
+CHEM.materials.ceramics-and-glasses,Regular-solution threshold for entropy-stabilised oxides with V-1255: certificate of single-phase stability.
+CHEM.materials.ceramics-and-glasses,"Nucleation and glass stability with V-1256 and V-1242 (bulk metallic glass, from the alloys note): glass-forming ability as a computed bound."
+CHEM.materials.ceramics-and-glasses,"Rigorous glassy dynamics (East model) with V-333: a rigorously analysed slow-dynamics model for disordered magnet-like problems; transfer is of method, not result."
 CHEM.materials.crystal-structure-prediction,"Integer programming on a grid, with the grid-to-continuum transfer bound, with V-005: a certificate that no more stable form was missed, for a stated energy model and cell."
 CHEM.materials.crystal-structure-prediction,Hardness of the removal problem and open full-hardness question with V-005 and V-028: tells how much any prediction-then-synthesis rule can promise on the search side.
 CHEM.materials.crystal-structure-prediction,"Universal optimality of E8, Leech, hexagonal lattices with V-037 and V-342: photonic and structured crystals designed as minimisers of a family of potentials, with a proof of which arrangement is best for all widths at once."
