@@ -1,0 +1,142 @@
+# PHYS.plasma: Plasma physics (value pass)
+
+## Before reading
+This subfield designs and runs hot ionised gases for four purposes. (1) Magnetic confinement fusion: doughnut-shaped machines (tokamaks) and twisted-coil machines (stellarators) that hold plasma at over 100 million degrees with magnetic fields; the money is clean electricity, a market of trillions of dollars if it ever works, plus the public spending on ITER (about 20 billion euros or more). (2) Inertial fusion: lasers or pulsed power crush a fuel capsule; the National Ignition Facility got gain above one in 2024, but a power plant needs a hundred-fold more gain and several shots per second. (3) Plasma accelerators: particle accelerators a thousand times shorter than today's, for colliders, cancer therapy and light sources. (4) Low-temperature plasmas: the cold plasmas used for chip etching and deposition (a chip equipment market of about 100 billion dollars a year), surface treatment, medicine, and space plasmas (forecasting solar storms that threaten satellites and grids). Stalled or laboratory-only capabilities I can think of, by topic. Magnetic confinement: stellarators whose coils are simple enough to build (NCSX was cancelled over coil cost); a tokamak that never suffers a sudden loss of confinement (disruption); runaway-electron beams that can be stopped; a plasma control law proven stable across the whole operating range; first-wall and divertor heat handling by design; burning-plasma operating scenarios found by computation rather than by experiment. Inertial: implosions that stay symmetric and stable at high gain; a repeatable, cheap target factory. Accelerators: staging of many plasma stages with the beam quality preserved; positron acceleration; a plasma that recovers fast enough for kilohertz to megahertz repetition. Low-temperature: etch reactors designed from first principles rather than recipe tuning; atomic-layer-precise etching. Space plasmas: global simulations that include the small-scale physics of magnetic reconnection.
+
+## Sources
+Network note: in this session only web search worked. Page fetching failed for every host tried (arxiv.org, ar5iv, lle.rochester.edu, osti.gov, iop, nature, wikipedia and others): WebFetch could not resolve the hosts and curl through the proxy returned 403 on CONNECT. Only raw.githubusercontent.com was reachable. So no page was read in full; everything below is from search result summaries (like the first round, against the brief). Please treat the "what is stopping it" lines as second-hand.
+- S1 | https://arxiv.org/html/2507.12681v1 (augmented Lagrangian methods for stellarator coils) and https://arxiv.org/pdf/2302.10622 and the PRL paper https://journals.aps.org/prl/pdf/10.1103/n7gk-922h, from search summary | read in full: no | coil design is an ill-posed inverse problem (one plasma shape fits infinitely many coil sets, most unbuildable); the landscape is highly nonconvex and results may be suboptimal; coil complexity and tolerances delayed Wendelstein 7-X and contributed to cancelling NCSX (one analysis puts 66 percent of its cost growth on coils); reactor-scale coil forces need steel between coils. Design questions | new leaves: 2
+- S2 | https://arxiv.org/pdf/2101.10138 (Boozer, plasma steering to avoid disruptions), https://conferences.iaea.org/event/151/contributions/5670/attachments/7632/9452/Strait_OV4-5.pdf, https://fire.pppl.gov/FESAC_2014_disruptions_Sabbagh_talk.pdf, from search summary | read in full: no | ITER needs at most 1 disruption per 100 pulses and 95 to 100 percent mitigation success; a 15 megaampere current takes at least 60 seconds to ramp down gently and emergency action has about 30 milliseconds; prediction has improved but predictors are not yet integrated with actuators; 2014 slides called near-100 percent avoidance an urgent need. Mix of control design and physics | new leaves: 2
+- S3 | https://arxiv.org/pdf/2401.14167 and https://arxiv.org/html/2602.22177v1 (runaway electrons in ITER with shattered pellet injection), from search summary | read in full: no | simulations find megaampere runaway currents in every tried 15 megaampere deuterium-tritium case; authors blame the mitigation design (pellet sizes, timing, staging) and incomplete models (ion transport after ablation neglected). Design plus physics | new leaves: 1
+- S4 | https://www.lle.rochester.edu/media/publications/lle_review/documents/v106/106_03Basic.pdf and the IOP review https://iopscience.iop.org/article/10.1088/1741-4326/ab1ecf, from search summary | read in full: no | lower fuel entropy gives better compression in one dimension but more Rayleigh-Taylor instability growth; stability judged by an empirical rule (6 alpha^1.1 / IFAR above 1); laser speckle imprint, two-plasmon decay electrons, symmetry and pulse shape all coupled. Mostly physics inside a design space | new leaves: 1
+- S5 | https://www.osti.gov/biblio/3028327, https://www.nap.edu/read/18289/chapter/6, https://doi.org/10.1017/hpl.2023.80, from search summary | read in full: no | inertial energy needs driver efficiency, repetition rate to about 10 hertz, durable optics, and cheap targets made fast with tight tolerances and layer quality; the authors frame it as a milestone roadmap because schedule risk is high. Engineering design questions | new leaves: 1
+- S6 | https://arxiv.org/html/2504.05558 (beam-driven plasma wakefield review), https://arxiv.org/pdf/2403.17855, https://arxiv.org/pdf/1904.09205, from search summary | read in full: no | collider needs sub-micron emittance and percent energy spread preserved, high wall-plug efficiency, many stages, high repetition rate (plasma recovery time and gas motion may cap near 1 megahertz), final focus. Mixed physics and design | new leaves: 2
+- S7 | https://arxiv.org/pdf/2307.00131 (machine learning for low-temperature plasma modelling), https://www.nap.edu/catalog/5434, https://www.osti.gov/servlets/purl/1574409 (Sandia report), from search summary | read in full: no | etch tools are designed and optimised empirically; predictive models usually need calibration and look predictive only in narrow ranges; diagnostics of radical density and gas temperature during processing remain difficult. Mostly physics and chemistry data plus design | new leaves: 1
+- S8 | https://arxiv.org/pdf/2012.06669 (kinetic modelling of magnetospheres) and https://arxiv.org/pdf/2209.03611, from search summary | read in full: no | kinetic scales are at least ten orders of magnitude below global scales; operating forecast tools are fluid models with a crude stand-in for reconnection; the ionospheric plasma source is not understood. Computational design plus physics | new leaves: 1
+
+## Value leaves
+### V: A twisted-coil fusion reactor (stellarator) whose magnet coils are simple, strong and buildable by design, with the plasma performance kept
+- topic: PHYS.plasma.magnetic-confinement-fusion
+- wants: fusion developers (Wendelstein 7-X successors, private stellarator companies); electricity buyers
+- state: stalled (NCSX in the United States cancelled in 2008; Wendelstein 7-X delayed by coil complexity; reactor designs still unbuilt)
+- worth: speculative: a stellarator has no disruptions and runs steadily, so a working design would open a fusion plant class worth part of a multi-trillion-dollar energy market; coil cost is the part that has killed projects
+- model: designed (the plasma shape and coil currents are computed from the equations of magnetic equilibrium)
+- obstacles: coil design from a target plasma is ill-posed and nonconvex, so searches return unbuildable or suboptimal sets (design question, S1); build tolerances and cost growth from coil complexity (S1, attributed by an analysis to 66 percent of NCSX overrun); electromagnetic forces at reactor scale (design); whether the plasma turbulence is as low as the optimiser predicts (physics)
+- practice: two-stage optimisation by supercomputer search and expert hand-tuning of coil shapes, then a rebuild when tolerances fail
+- math: an existence-and-construction result, such as a certified family of plasma shapes admitting simple coils with a proved bound on field error per coil complexity, or a convex formulation of the coil problem
+- mark: in source
+- source: S1
+
+### V: A tokamak that cannot suffer a sudden full loss of confinement, because the control law steers the plasma away from every unstable region in time
+- topic: PHYS.plasma.magnetic-confinement-fusion
+- wants: ITER and tokamak power plant operators; insurers and funders
+- state: stalled (ITER's required rate of at most one disruption per hundred pulses has not been shown; prediction by machine learning is good but avoidance is not)
+- worth: speculative: a power plant tokamak that melts or cracks its wall in one disruption cannot be operated; avoidance is a gate for a whole plant class, within a multi-trillion-dollar market
+- model: fitted (disruption predictors are trained on past shots) with a designed control layer
+- obstacles: predictors are not integrated with actuators (Boozer, S2, a design question); a stable region of operation is not mapped before the machine runs (design plus physics); emergency ramp-down needs 60 seconds or more while action windows are about 30 milliseconds (S2)
+- practice: machine-learning alarms on existing tokamaks, then mitigation by injecting pellets; a 2014 US talk called near-100 percent avoidance urgent and profile control "untapped" (S2)
+- math: a verified stability margin for a reduced plasma model with actuator limits, so the control law has a proved safe operating region and a computable warning time
+- mark: in source
+- source: S2
+
+### V: A mitigation system that provably stops runaway electron beams in a full-current deuterium-tritium burning plasma
+- topic: PHYS.plasma.magnetic-confinement-fusion
+- wants: ITER; any tokamak power plant
+- state: stalled (simulations of every tried shattered-pellet scheme leave megaampere runaway currents at 15 megaampere)
+- worth: speculative: the best known single unsolved machine-protection problem for full-power tokamaks
+- model: fitted (the physics models are approximate and have shown gaps) around a designed injection scheme
+- obstacles: pellet fragment size distribution, timing, staging and jitter must be designed (IAEA 2018 talk and the 2024 and 2026 simulation papers, S3, call these design choices); neglected effects in models such as ion transport after ablation (S3, model question); the real seed of runaway electrons from tritium decay and the avalanche gain (physics)
+- practice: simulation scans of two-stage injection; experiments only at lower current in smaller tokamaks
+- math: a reduced model with a proved bound on the runaway seed and avalanche as a function of the injected material schedule, plus an optimal injection schedule found by optimal control
+- mark: in source
+- source: S3
+
+### V: A plan for operating a burning fusion plasma found entirely by computation, rather than through years of shots and expert tuning
+- topic: PHYS.plasma.magnetic-confinement-fusion
+- wants: fusion operators; ITER's schedule
+- state: works at toy scale (reduced-model scenario design exists; the full-physics version is far too slow)
+- worth: speculative: each ITER-class machine year costs on the order of a billion dollars; one saved experimental campaign is worth hundreds of millions
+- model: fitted (turbulent transport models are fitted to experiments)
+- obstacles: turbulent transport is not predicted from first principles (physics); a fast, accurate surrogate that is trustworthy outside the training range (design question); optimisation across control actuators at once
+- practice: operators tune ramp-up and heating by hand over many shots; scenario simulators fitted per machine
+- math: none seen in a clean form; perhaps error certificates for reduced transport models
+- mark: own
+- source: prior
+
+### V: An implosion design that stays symmetric and stable at high gain, with the stability checked by design before any shot
+- topic: PHYS.plasma.inertial-fusion-and-high-energy-density
+- wants: inertial fusion energy developers; national laboratories
+- state: works at toy scale (gain above one in 2024 at the National Ignition Facility; a power plant needs gain of about 50 to 100)
+- worth: speculative: the only fusion route that has yet shown more energy out than laser energy in; a plant class worth part of the energy market
+- model: fitted (radiation-hydrodynamics codes are calibrated against shots) around a designed target
+- obstacles: reducing fuel entropy improves compression but raises Rayleigh-Taylor growth; stability is judged by an empirical rule (S4); laser speckle imprint and two-plasmon decay electrons seed or damage the target (S4, physics); symmetry and pulse shape are coupled (design)
+- practice: many shots with hand adjustments of pulse shape and capsule design; codes retuned after surprises
+- math: a design-space description in which a proved stability margin is computed for a family of pulse shapes and capsules, or optimisation under uncertainty with a certified worst case
+- mark: in source
+- source: S4
+
+### V: A target factory and launcher that supplies fusion fuel capsules at about 10 per second at a cost of cents to a dollar each
+- topic: PHYS.plasma.inertial-fusion-and-high-energy-density
+- wants: inertial fusion plant developers
+- state: stalled (targets today are made slowly and cost thousands of dollars each; high-repetition laser rigs reach about 10 hertz at small energy)
+- worth: speculative: about 1 billion capsules a year per plant, so cost per capsule is the key economic variable; a plant cannot pay more than about a dollar each
+- model: designed (a manufacturing process with tolerances) but target performance is fitted
+- obstacles: dimensional tolerance, fuel-layer quality, fabrication rate, tracking and injection into a hot chamber (S5, engineering design questions); no proof that a cheap-to-make target keeps enough gain (physics plus design)
+- practice: hand-made targets; nanoscale additive manufacturing proposed (a Georgia Tech roadmap, S5)
+- math: a tolerance theory linking allowed shape errors to gain loss, so manufacturing specs follow from a design rather than from trial shots
+- mark: in source
+- source: S5
+
+### V: Chained plasma-wakefield stages that add energy without spoiling the beam, to build a collider or compact accelerator hundreds of times shorter than present ones
+- topic: PHYS.plasma.plasma-accelerators-and-beams
+- wants: particle physics laboratories; medical and light-source users
+- state: works at toy scale (single stages with good energy gain; no multi-stage chain with preserved emittance at collider quality)
+- worth: speculative: a linear collider costs on the order of 10 billion dollars; a hundred-fold shorter machine might cut that by a large factor
+- model: designed (plasma density profiles, matching sections and beam optics are computed) with fitted instability parameters
+- obstacles: preserving sub-micron emittance and percent-level energy spread through every stage (S6, the review lists it first); beam-loading to get high drive-to-witness efficiency; stage coupling and final focus (S6, design); ion motion and hosing instabilities (physics)
+- practice: single-stage experiments at DESY (FLASHForward) and SLAC (FACET-II), tuned by hand and with simulation
+- math: matched-beam and transport theory giving conditions under which emittance growth stays bounded across any number of stages, plus a design rule for the matching sections
+- mark: in source
+- source: S6
+
+### V: Plasma accelerator stages that recover quickly enough to fire at kilohertz to megahertz rates
+- topic: PHYS.plasma.plasma-accelerators-and-beams
+- wants: collider designers; free-electron laser operators; medical beam users
+- state: stalled (today's repetition rates are far below collider needs; gas motion and plasma recovery time may cap near 1 megahertz)
+- worth: speculative: collider luminosity is repetition rate times bunch charge; without the rate the compact size has no use
+- model: designed
+- obstacles: plasma recovery time and heat deposited per shot (physics); the plasma-source design to remove heat and refill (design, S6, Hooker and D'Arcy estimate a megahertz cap under assumptions)
+- practice: slow shots tuned by hand; gas jets and capillaries tested at hertz to kilohertz
+- math: none seen; perhaps a design rule for heat flow and refill schedule
+- mark: in source
+- source: S6
+
+### V: Global forecasts of solar storms and the Earth's magnetic environment that include the small-scale reconnection physics that sets them off
+- topic: PHYS.plasma.space-and-astrophysical-plasmas
+- wants: power grid operators, satellite operators, airlines; the space weather forecasting agencies
+- state: works at toy scale (operational fluid-based models exist; fully kinetic global models do not)
+- worth: a single severe geomagnetic storm could cost the United States on the order of tens to hundreds of billions of dollars (commonly cited estimates, not verified here); better lead time is worth a fraction of that
+- model: fitted (the fluid models use resistivity or viscosity tuned to stand in for reconnection)
+- obstacles: kinetic scales are at least ten orders of magnitude below global scales (S8, computational design question); no accepted account of ionospheric plasma sources (S8, physics); models not checked against expected system behaviour (S8)
+- practice: magnetohydrodynamic models run at NOAA's Space Weather Prediction Center; validation scoring against past events
+- math: a multi-scale coupling scheme with an error bound, for example adaptive kinetic-fluid coupling that adds kinetic terms only where needed (a proposal quoted in S8)
+- mark: in source
+- source: S8
+
+### V: A chip-etch plasma reactor and recipe designed from a model that predicts the result without per-tool calibration
+- topic: PHYS.plasma.low-temperature-plasmas-and-processing
+- wants: chip makers and equipment makers
+- state: stalled (the Sandia report defines predictive understanding as prediction without model calibration; practice is still empirical)
+- worth: the chip equipment market is about 100 billion dollars a year; etch and deposition steps are the largest cost centre of each new node; cutting recipe development time by even a few percent is billions of dollars (order of magnitude, own estimate)
+- model: fitted (reaction rates and surface chemistry fitted to experiments)
+- obstacles: sparse reaction data and surface chemistry (physics and experiment); diagnostics of radicals and gas temperature during processing are weak (S7); models look predictive only in a narrow range (S7); recipe space is large (design)
+- practice: recipe tuning by trial and error by process engineers, with some Bayesian optimisation and neural-network surrogates
+- math: a verified reduction of the reaction network with error bounds, so the model remains valid across the recipe space
+- mark: in source
+- source: S7
+
+## Impressions
+Four of the strongest leaves cluster around the same shape: a design space too large for experiment (stellarator coils, disruption-free operating regions, runaway-electron mitigation schedules, target tolerances), where the field names design as the blocker and the current method is search plus hand tuning. The molecular self-assembly pattern (a model the machine must obey, with an exact guarantee) fits the plasma control leaves best: if the plasma behaves as the reduced model says, a proved safe operating region carries over. The weak point is that fusion models are often fitted, not designed, and the physics of turbulence is outside any exact model, so I marked them accordingly. Stellarator coil design looks the most promising for a mathematical result because the equations (magnetic fields from currents) are exact and the question is existence and construction. Wakefield staging also has a clean beam-transport core. Space plasma and etch leaves are weaker for this project because of fitted models. A surprise was the weight on integration (predictors with actuators) rather than prediction itself.
+
+## Not covered
+No page was read in full because web page fetching was blocked (see Sources); the "what is stopping it" lines rest on search summaries only, which is below what the brief asks. Eight searches were run, all aimed at what has not worked or roadmaps; none was a grand-challenge list. Not covered: plasma-based quantum and nuclear thruster plasmas, plasma medicine, plasma-wall interaction and divertor design as its own topic, plasma-based waste treatment, pulsed-power (Z-pinch) approaches, and magnetised target fusion. The cost figures are from memory except where a source is named; no spending figure here was verified.
