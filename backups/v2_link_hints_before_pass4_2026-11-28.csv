@@ -1,0 +1,476 @@
+from,hint
+CHEM.nano,Staged assembly with constant glue types with V-189: building large crystals from many parts by designing the pathway.
+CHEM.nano,Error-correcting tile sets with V-009: molecular tiles into programmed patterns below lithography reach.
+CHEM.nano,Scaffold routing for origami with V-033: low-cost mass production of DNA structures.
+CHEM.nano,Scaffold routing / RNA design hardness with V-044: folding to a proved single stable target.
+CHEM.nano,Local rules for assembly with V-050: single target crystal with proved polymorph selection.
+CHEM.nano,Patchy particle satisfiability design with V-012: particles that assemble one chosen shell.
+CHEM.nano,Stably computable functions with V-035: classifiers with a stated error bound.
+CHEM.nano,Leak and modular verification with V-034: compile any reaction network into real molecules.
+CHEM.nano,Leak bound with V-011: DNA logic circuits limited to tens of gates by spurious firing.
+CHEM.nano,Thermodynamic binding networks with V-051: multi-step assembly with provable yield.
+CHEM.nano,Imperfection-immune nanotube layouts with V-287 and V-186: nanotube logic surviving wrong tubes.
+CHEM.nano,Crossbar defect result with V-185 and V-288: computer built from flawed switches.
+CHEM.nano,Motor efficiency bound with V-040: motors following a designed cycle without stalling.
+CHEM.nano,Magic angle results with V-326: prediction from structure (loosely; flat bands to superconductivity).
+CHEM.nano,Wulff and size-distribution leaves with V-039: nanoparticle recipes with guaranteed narrow distribution.
+CHEM.nano,Cheapest-route hypergraph result with V-028: deciding which predicted materials can be made.
+CHEM.soft,Markov chain copolymerisation with V-047: bound on sequence drift in one-pot copolymerisation.
+CHEM.soft,Truncation closure with V-046: sequence-exact polymers with a sequence-to-property map.
+CHEM.soft,Batch drift leaf with V-047: feed schedule with proved sequence control.
+CHEM.soft,Ohta-Kawasaki computer-assisted minimisers with V-049: block copolymer architecture design without trial.
+CHEM.soft,Ohta-Kawasaki and defect-free tolerance leaf with V-032 and V-048: directed self-assembly with provable defect rate.
+CHEM.soft,Landau-de Gennes limits with V-054: defect layouts in liquid crystals that trap or route particles.
+CHEM.soft,Elastomer sheet theorem with V-053: exact inverse design of liquid crystal elastomer shape change.
+CHEM.soft,Jamming certificate with V-050 and V-012: packings and assembly with proved structure (loosely).
+CHEM.soft,"Plateau, honeycomb and coarsening laws with V-055: foam stability and stiffness from structure."
+CHEM.soft,Pickering detachment energy with V-055: emulsion stability.
+CHEM.soft,Ceiling temperature with V-056: clean depolymerisation to monomer.
+CHEM.soft,Random scission distribution with V-058: recycling planning tracking chain-length distribution.
+CHEM.soft,Flory-Huggins and compatibilizer leaf with V-057: mixed plastic waste made uniform.
+CHEM.soft,Erosion kinetics with V-059: degradation lifetime to a specified curve.
+CHEM.soft,Free-energy-stable schemes with V-045: stable flow law for entangled melts in strong stretching.
+CHEM.soft,Einstein viscosity with V-095: polymer processing with guaranteed properties (loosely).
+CHEM.soft,Cascades with V-058 and V-057: staged purification of mixed waste.
+COMP.formal,Simplex architecture with V-117: verified runtime monitor with safe fallback is exactly the safety case structure asked for.
+COMP.formal,Simplex architecture with V-075: certified envelope around an adaptive flight controller.
+COMP.formal,Barrier certificates with V-118: speed-and-separation guarantee for robots near people.
+COMP.formal,"Barrier certificates with V-015: collision probability evidence for dense air traffic, by certificate instead of test."
+COMP.formal,Differential dynamic logic with V-125: deductive route to hybrid-system verification at vehicle scale.
+COMP.formal,Differential dynamic logic with V-085: proofs of collision-free sequencing.
+COMP.formal,Contract algebra with V-122: interface contracts for plug-and-play production modules.
+COMP.formal,Contract algebra with V-013: component contracts for inverter-only grid stability across makers.
+COMP.formal,Reactive synthesis (GR(1)) with V-121: controller programs generated from a specification.
+COMP.formal,Certified synthesis of control programs with V-121: proof that generated logic meets spec.
+COMP.formal,Controller implementation certificate with V-128: carry a stability proof into code.
+COMP.formal,Controller implementation certificate with V-119: certified solve time and feasibility on cheap chips.
+COMP.formal,Proof-producing SAT with V-006: whole-chip proof relies on checkable solver evidence.
+COMP.formal,Proof logging for solvers with V-006: unpredictable proof methods get independent checkers.
+COMP.formal,Parameterised verification cutoffs with V-071: coherence protocols for all core counts.
+COMP.formal,Separation logic with V-061: verified kernel adopted step by step.
+COMP.formal,Concurrent verification on weak memory with V-066: lock-free structures on weak hardware.
+COMP.formal,Verified compilers with V-076: avionics software proved against specification.
+COMP.formal,Amortised resource type systems with V-127: proved timing bounds in embedded code.
+COMP.formal,Dimension types with V-092: units and constraints correctness in controller code.
+COMP.formal,Neural network verification with V-120: guarantees for learned controllers.
+COMP.formal,Barrier certificates with V-082: recovery from actuator failure.
+COMP.formal,Abstraction-based synthesis with V-124: decentralised robot rules with proved completion.
+COMP.graphics,"Unbiased differentiable rendering with V-236: this is the estimator class that V-236 needs, with the missing part being low variance."
+COMP.graphics,Unbiased differentiable rendering with V-250: second derivatives through a simulator are the same missing item.
+COMP.graphics,Incremental potential contact with V-250: gradients through contact simulation need the smooth barrier structure.
+COMP.graphics,Hexahedral meshing leaf with V-229: states the open problem directly.
+COMP.graphics,Walk on spheres with V-014: a mesh-free solver for simulation on a design model.
+COMP.graphics,Robust predicates with V-016: exact predicates are the missing kernel for moving models between tools without tolerances.
+COMP.graphics,Origamizer and thick-panel folding with V-019: no-jam fold-out structures; thick folding is the open part.
+COMP.graphics,Origamizer with V-233: flat pieces that fold to a specified target shape.
+COMP.graphics,Thrust network analysis with V-276: shapes that engineers can approve (a checkable equilibrium) and builders can make.
+COMP.graphics,Thrust network analysis with V-272: printed concrete shells that need only compression.
+COMP.graphics,Chinese postman and rural postman with V-031: short printing paths for lattices.
+COMP.graphics,Intrinsic Delaunay triangulation with V-229 and V-014: quality guarantees for the mesh that simulation runs on.
+COMP.graphics,Sound field control dimension bound with V-338: both are limits on how many independent wave patterns a finite aperture can control (weak fit).
+COMP.graphics,Rate-distortion-perception with V-219: bound on loss from compressing a model is stated for sources; the model-compression analogue is not proved.
+COMP.graphics,Conflict-free replicated data types with V-256: notebooks and workflows that rerun the same way need merge and replay rules.
+COMP.networks,"dispute wheel and Gao-Rexford results with V-240: the safety theorems are the base of ""routing policy that settles on the intended outcome""; the gap between sufficient and necessary conditions is the open piece."
+COMP.networks,algebraic routing with V-240: a compositional design rule with convergence proof for policy construction.
+COMP.networks,starvation theorem with V-241: multipath rate rules are subject to the same three-way trade-off.
+COMP.networks,starvation theorem and FRCC with V-241 and V-70: fair-by-construction rate rules would apply to AI training traffic.
+COMP.networks,Tagger deadlock freedom with V-242: gives the cyclic-dependency condition and a three-queue construction; the open piece is failures and rerouting.
+COMP.networks,oblivious reconfigurable networks with V-334 and V-243: the latency-throughput bound is the theory behind nanosecond optical switch fabrics scheduled to avoid congestion.
+COMP.networks,Clos non-blocking theorem with V-334: the optical analogue needs non-blocking schedule conditions.
+COMP.networks,expander throughput bound with V-70: topologies for AI clusters are chosen by exactly this throughput bound.
+COMP.networks,collective communication bounds with V-070: the lower bounds say when a schedule is already optimal.
+COMP.networks,Max-Weight stability with V-103: throughput-optimal scheduling and its constant-fraction distributed variants are the target for dense network power control.
+COMP.networks,cell-free rates with V-102: closed-form rates and a tractable power control problem are the base for scalable cell-free networks.
+COMP.networks,interference alignment with V-107: bounds on shared spectrum among constellations come from the degrees-of-freedom framework.
+COMP.networks,control-plane verification with V-237: the encoding and the failure-count limit describe what a pre-deployment checker can prove today.
+COMP.networks,data-plane verification complexity with V-238: stateless reachability is polynomial but latency and congestion for all demands are not covered.
+COMP.networks,contact graph routing with V-246: time-expanded optimal routing is the base of Moon and deep-space delivery with guarantees.
+COMP.networks,Walker-constellation routing with V-244: hop-optimal routing results exist but not a stable low-latency scheme under link outages.
+COMP.networks,fast reroute with minors with V-237: impossibility results bound what automatic repair can promise.
+COMP.systems,Two-step consensus bounds with V-062: fast-path bounds say what latency a strongly consistent geo-replicated store can reach.
+COMP.systems,Latency lower bounds for linearizable objects with V-062: shows the floor on cross-continent strong consistency.
+COMP.systems,Self-stabilising token ring and local checking with V-072: recovery from arbitrary corrupted state without operator action.
+COMP.systems,Vector bin packing with V-064: cluster scheduling with proved utilisation.
+COMP.systems,Gittins index and SRPT with V-064: scheduling with unknown job sizes.
+COMP.systems,Caching with predictions with V-068: policy with proved worst-case floor on real request streams.
+COMP.systems,Regenerating and locally repairable codes with V-067: repair-bandwidth tradeoff curve is the exact target.
+COMP.systems,Robson bound and compaction budgets with V-065: fragmentation bound for allocators.
+COMP.systems,Consensus-number hierarchy and weak-memory decidability with V-066: lock-free structures proved correct.
+COMP.systems,verified microkernel with V-061: seL4 as the starting point for a Linux-compatible verified kernel.
+COMP.systems,No-dispute-wheel routing convergence with V-240: policy with provably no oscillation.
+COMP.systems,Path-vector algebra with V-237: checking a configuration change before it goes live.
+COMP.systems,Oblivious routing with V-244: demand-independent routing for satellite constellations.
+COMP.systems,Maximum-weight switch scheduling with V-243: scheduling for optical packet switching.
+COMP.systems,Network utility maximisation with V-241: multipath transport with fairness proofs.
+COMP.systems,Dominant resource fairness and two random choices with V-070: placement for AI training clusters (only loosely).
+COMP.systems,CALM theorem with V-062: which parts of a storage system can skip coordination.
+COMP.systems,Clock synchronisation bounds with V-141: skew bounds for on-chip clock distribution.
+COMP.theory,"Fault-tolerant circuits (von Neumann, Evans-Pippenger thresholds) with V-010: the exact failure threshold and redundancy overhead are the guarantee that unreliable parts can compute correctly."
+COMP.theory,Fault-tolerant circuits with V-185: compiling circuit around random defective switches uses the same redundancy construction and threshold arguments.
+COMP.theory,Constant overhead fault-tolerant quantum computation with V-001: constant space overhead is exactly the claimed bound on physical bits per reliable bit.
+COMP.theory,Constant overhead fault-tolerant quantum computation with V-184: proof of fault tolerance and loss budget is the threshold statement.
+COMP.theory,Tile assembly complexity and error-resistant proofreading with V-009: the tile-complexity bounds and proofreading give programmed pattern assembly with provable error rate.
+COMP.theory,Tile assembly with V-051: programmable multi-step assembly of finite structures with provable yield uses tile-complexity and universality constructions.
+COMP.theory,Chemical reaction network compilation with V-034: the strand displacement compiler is the compile-any-network claim.
+COMP.theory,Chemical reaction network compilation with V-011: leak and spurious firing limit is the open gap.
+COMP.theory,Population protocols with V-041: molecular robots sorting cargo by rule need exactly the local-rule computability classification.
+COMP.theory,Population protocols with V-124: decentralised teams of simple agents with proved completion time.
+COMP.theory,Robot gathering and formation rules with V-124: decentralised rules with proved completion time.
+COMP.theory,Erasure codes with optimal repair with V-067: the cut-set bound and regenerating codes are the claimed repair-bandwidth tradeoff.
+COMP.theory,Online scheduling under size uncertainty with V-064: guaranteed near-optimal cluster utilisation with unknown job sizes.
+COMP.theory,Paging and learning-augmented caching with V-068: proved performance on non-uniform request streams.
+COMP.theory,Quorum and failure-set availability with V-072: correlated failure guarantee is the missing design rule leaf above.
+COMP.theory,Correlated failure guarantee with V-010: both ask for tolerance structure under dependent defects.
+COMP.theory,Combinatorial auctions with proved approximation with V-017: bidding on combinations with a public price per good.
+COMP.theory,Distributed colouring and local classification with V-102: scheduling and power control in dense wireless networks with provable processing locality.
+COMP.theory,Distributed approximate scheduling with V-103: guaranteed fraction of the optimum for power control.
+COMP.theory,Almost-linear max flow with V-070: congestion-avoiding schedules and placement by construction can use flow and routing algorithms.
+COMP.theory,Reversible computation with V-001: uncomputation space cost tradeoffs bear on logical-operation overhead.
+COMP.theory,Negative-weight shortest paths and flow with V-159: market clearing on networks reduces to flow subproblems.
+COMP.theory,Reaction network tiles with V-192: self-repair and addressing without reading every part relates to fault-tolerant cellular automata.
+COMP.theory,Fault-tolerant cellular automata with V-192: memory and logic that self-repair under local errors.
+ECON.operations,multi-agent path finding hardness with V-124: the results give hardness and special-case guarantees for robot teams and the open piece is deadlock-free bounded suboptimality.
+ECON.operations,feasibility of multi-agent path finding with V-124: the cubic-length completeness theorem is the base of a proved completion time.
+ECON.operations,multi-agent path finding with V-225: learning fleets that obey constraints need these deadlock-free routing results as the safe layer.
+ECON.operations,re-entrant line stability with V-140: stability and instability examples are the starting point for a proved cycle time bound for semiconductor factories.
+ECON.operations,job shop and parallel machine scheduling with V-093: certified optimality gaps need approximation and hardness results for scheduling with discrete decisions.
+ECON.operations,"job shop scheduling with V-064: scheduling jobs on a cluster with near-optimal utilisation uses the same theory (completion time rules, speed augmentation)."
+ECON.operations,dual balancing and capped base-stock results with V-093: gaps in the policy structure for plant-wide planning.
+ECON.operations,periodic timetabling hardness with V-244 and V-271: signal timing and timetable theory share the cycle-basis integer-programming methods.
+ECON.operations,max-plus stability criterion with V-271: stability of a periodic traffic-signal plan has the same linear criterion.
+ECON.operations,facility location and network design approximations with V-305: choosing positions and power levels of road chargers is a facility-location problem with network constraints.
+ECON.operations,capacitated routing approximation with V-124: team routing of simple robots with a completion time guarantee has this type of ratio.
+ECON.operations,c-mu rule and join-shortest-queue with V-064: dispatch to cluster nodes and job priorities.
+ECON.operations,square-root staffing with V-161: sizing flexible resources under uncertain demand follows the same safety-margin law.
+ECON.operations,power of two choices with V-070: load balancing of communication and compute with light information.
+ENG.civil,Max-pressure maximum stability with V-271: states the stability property V-271 wants; the open leaf is the part that is missing (finite storage).
+ENG.civil,Max-pressure under realistic limits with V-225: safe learning agents for traffic lights share the missing proof.
+ENG.civil,Scheduling hardness leaves with V-064 and V-140: the same inapproximability bears on job and factory scheduling.
+ENG.civil,Scheduling hardness with V-297: hard problems of this kind appear in planning with delays.
+ENG.civil,Quickest evacuation flows and facility location with V-279: proved properties of a city plan for evacuation time and access.
+ENG.civil,Equilibrium traffic and tolls with V-279 and V-271: price-of-anarchy bounds for plans.
+ENG.civil,Maxwell-Cremona correspondence with V-276: equilibrium certificates for shapes that engineers can approve and builders make.
+ENG.civil,Force-density method with V-276: form-finding made linear.
+ENG.civil,Capacity model for printed concrete with V-272: the missing design equation is the capability.
+ENG.civil,Prandtl bearing capacity and localisation leaf with V-273: soil failure prediction.
+ENG.civil,Narrow-band fatigue bound with V-278: bounds on expected fatigue from random wave loads.
+ENG.civil,Passivity of wave radiation with V-278 and V-310: guarantees for the floating-structure model.
+ENG.civil,Reliability by design point with V-077 and V-024: failure probability from stated requirements.
+ENG.civil,Monotone thermal dynamics with V-270 and V-129: comfort guarantees for building control from extreme-case runs.
+ENG.civil,"Aggregation of flexible loads with V-161: coordination of many devices as one plant, with bounds."
+ENG.civil,Generalised winding number and exact Booleans with V-016 and V-275: robust geometry for model exchange and code checking.
+ENG.civil,Medial axis stability with V-269: derivation of analysis models from design models.
+ENG.civil,"Contracts for buildings: the existing contract-algebra leaves (RP-005, RP-006) bear on V-269."
+ENG.comms,Interference alignment and massive MIMO with V-245: several access points acting as one antenna in homes needs the joint-processing capacity theory.
+ENG.comms,Scalable cell-free results with V-102: whether proved scalable cooperation exists is exactly the open question.
+ENG.comms,Capacity scaling with V-102: cooperation scaling laws set what cell-free could achieve.
+ENG.comms,Weighted sum-rate hardness with V-103: a guaranteed fraction of the optimum for power control and scheduling is open.
+ENG.comms,Distributed power control and max-weight scheduling with V-103: proved rules for stable dense networks.
+ENG.comms,"GRAND with V-104: universal decoder with a proof, relevant to short-block terabit codes."
+ENG.comms,Short-code open problem with V-104: direct statement of the missing result.
+ENG.comms,Sensing-communication region with V-110: the trade-off region is the guarantee asked for.
+ENG.comms,Sequence correlation bounds with V-111: waveform sets with low mutual interference among hundreds of vehicles.
+ENG.comms,Ambiguity invariance and identifiability with V-111: limits on what a set of automotive radar waveforms can achieve.
+ENG.comms,Nonlinear capacity and nonlinear Fourier transform with V-109: coding beyond the nonlinear limit.
+ENG.comms,Nonlinear capacity and shaping with V-179: proved achievable rate beyond today's limit.
+ENG.comms,Sound field degrees of freedom with V-113: isolation limits for sound zones.
+ENG.comms,Sound field degrees of freedom with V-235: quiet zones without headphones.
+ENG.comms,Multichannel inversion with V-113: room response inversion for zone control.
+ENG.comms,Estimation bounds with V-086: error bound for navigation when satellite signals are degraded.
+ENG.comms,Constellation coverage with V-107: spectrum sharing among constellations needs geometry of interference.
+ENG.comms,Constellation coverage with V-244: routing in moving constellations depends on coverage geometry.
+ENG.comms,Antenna bounds with V-110: antennas that reach gain-bandwidth limits support joint sensing and communication.
+ENG.comms,Compute-and-forward with V-241: multipath transport over several wireless links.
+ENG.control,Plug-in stability rule with V-168: a terminal-checkable passivity condition per converter is the missing composable rule.
+ENG.control,Plug-in stability rule with V-013: same rule would let a grid of inverters from many makers run with no synchronous reserve.
+ENG.control,"Passivity theorem with V-168: parts certified separately, whole stable, suits devices with private code if only port behaviour is shared."
+ENG.control,Barrier functions with V-117: runtime monitor with proved safe fallback is a barrier-function filter around a learned policy.
+ENG.control,Runtime assurance with V-117: simplex architecture is exactly the monitor plus verified fallback structure.
+ENG.control,Barrier feasibility conditions with V-118: speed-and-separation guarantee needs a safety filter that is not too conservative.
+ENG.control,Barrier functions with V-225: hard-constraint safety while agents learn via a filter.
+ENG.control,Hamilton-Jacobi reachability with V-082: reachable set under actuator failure computed exactly for small-state models.
+ENG.control,Scalable reachability with V-125: over-approximation scaling is the stated bottleneck.
+ENG.control,Certified QP iteration counts with V-119: solve-time certificate for model predictive control on cheap chip.
+ENG.control,Explicit MPC with V-119: bounded lookup time for small problems.
+ENG.control,Economic MPC dissipativity with V-092: dissipativity-based proof under model mismatch.
+ENG.control,Neural-network stability certificates with V-075 and V-120: certified envelope for learned flight controllers.
+ENG.control,Adaptive control L1 with V-075: fast adaptation with transient bounds.
+ENG.control,Weakly-hard control co-design with V-128 and V-127: stability proof that survives deadline misses on multicore.
+ENG.control,Temporal-logic synthesis with V-121: correct-by-construction controller programs from specification.
+ENG.control,Assume-guarantee contracts with V-122: interface contracts for plug-and-play machine modules.
+ENG.control,Multi-agent path finding completeness with V-124: decentralised rules with completion time and no deadlock.
+ENG.control,Distributed collision avoidance with V-015: drone traffic without central control.
+ENG.control,Distributed frequency control with V-161: coordinating many home devices as one plant with feeder limits.
+ENG.control,Chatter stability lobes with V-145: robust version for uncertain tool dynamics.
+ENG.control,Graph-of-convex-sets planning with V-157: global optimum planning in robot workspaces.
+ENG.electronics,Metastability containment with V-007: chips without stacked timing margins need safe handling of events landing inside the setup window.
+ENG.electronics,Metastability containment with V-280: clockless processors depend on arbiters whose impossibility theorem is exactly this one.
+ENG.electronics,Vectorless power grid bound with V-141: gives the guaranteed bound on voltage droop under every workload in a class.
+ENG.electronics,Statistical timing hardness with V-007: explains why margins are stacked and what an approximation guarantee would replace.
+ENG.electronics,Algebraic multiplier verification with V-137: proof of the circuit is the missing piece for provably optimal arithmetic units.
+ENG.electronics,Algebraic multiplier verification with V-006: same tool family for proving chip subsystems.
+ENG.electronics,Parallel-prefix trade-offs with V-137: optimal adder under layout constraints is an open version of the same trade-off.
+ENG.electronics,Data-movement lower bounds with V-070: communication-optimal schedules for training on networks of accelerators.
+ENG.electronics,Data-movement lower bounds with V-220: energy of analog in-memory chips is dominated by the same movement costs.
+ENG.electronics,Analog error-correcting codes with V-135: accuracy guarantee for analog in-memory neural networks under noise.
+ENG.electronics,"Analog error-correcting codes with V-220: same, for large-model inference."
+ENG.electronics,Rank modulation and rewriting codes with V-136: codes matched to the device error pattern.
+ENG.electronics,Geometric programming with V-130: certified optimum of analog circuits from a specification.
+ENG.electronics,Defective crossbar bound with V-192: self-assembled memory and logic that is tested and routed around defects.
+ENG.electronics,Defective crossbar bound with V-186: yield of nanotube logic from impure material.
+ENG.electronics,Defective crossbar bound with V-010: computing correctly from defective parts.
+ENG.electronics,Reversible logic synthesis with V-282: universality and counting bounds for the compiler.
+ENG.electronics,Gradient clock synchronisation with V-141: bound on skew between neighbouring regions of a clock network.
+ENG.electronics,Warpage and conduction-path results with V-132: guaranteed no hotspot or warpage for stacked chips.
+ENG.electronics,Dissipation dilution with V-134: sensors with package-induced drift bounded.
+ENG.mechanical,Michell trusses and limit analysis with V-276: optimised structural shapes with a checkable equilibrium certificate.
+ENG.mechanical,Michell trusses with V-144: truss layouts are printable by lattice but the convex certificate is lost with printing constraints.
+ENG.mechanical,Shakedown theorem with V-143: a load-range certificate against low-cycle failure of printed parts (high-cycle fatigue is not covered).
+ENG.mechanical,"Relaxation of compliance minimisation with V-020 and V-230: laminates reach the bound, and the open task is a printable design reaching it."
+ENG.mechanical,Michell and laminate relaxation with V-087: lightweight shell and lattice designs; relation to buckling is not covered by either.
+ENG.mechanical,"Pressure-robust discretisation with V-142: step toward an error bound for flow solvers, still lacking turbulence."
+ENG.mechanical,Turbulence mathematics leaf with V-142 and V-084: no error bound for separated flow exists in any model.
+ENG.mechanical,Thermal runaway threshold with V-132 and V-328: a criticality bound for heat generation in stacked devices and magnets.
+ENG.mechanical,Branched transport with V-153: optimal cooling networks and heat exchanger shapes.
+ENG.mechanical,Certified singularity-free workspace with V-157: states the capability and the gap (six degrees of freedom).
+ENG.mechanical,Kempe universality and overconstrained classification with V-157 and V-019: mechanism design theory that never reached design tools.
+ENG.mechanical,"Castability with V-147: a decision rule for moulds, curved parts missing."
+ENG.mechanical,Solidification open rule with V-147: no-isolated-liquid design rule.
+ENG.mechanical,Assembly partitioning hardness with V-149: the guaranteed assembly-sequence capability runs into NP-hardness unless structure is imposed.
+ENG.mechanical,Dally-Seitz criterion with V-150 and V-242: deadlock-free design of vehicle fleets and of lossless Ethernet.
+ENG.mechanical,Johnson's rule with V-140: flow-shop scheduling bounds for factories.
+ENG.mechanical,Chatter stability with V-145: the capability needs certified bounds with uncertain dynamics.
+ENG.mechanical,Milling hardness with V-146: toolpaths with proved surface error and collision freedom.
+ENG.mechanical,Platoon string stability with V-225 and V-015: bounds for many vehicles obeying local rules.
+ENG.mechanical,Extremum seeking with V-155 and V-270: stable model-free tuning of refrigeration and building control.
+ENG.mechanical,Causal absorber bound with V-022: floors on performance for metamaterial design.
+ENG.mechanical,Tuned mass damper with V-278: closed-form damper tuning bears on fatigue life of floating foundations.
+MATH.analysis,Stability crossing curves for delay systems with V-145: exact stability charts for chatter-free machining with several delays; uncertainty in tool parameters is the gap.
+MATH.analysis,Semi-discretisation lobes with V-145: proven convergence of the stability boundary for periodic delay equations.
+MATH.analysis,Discretised Lyapunov-Krasovskii tests with V-128: controller and software co-design with sampling and delay as a delay-system test.
+MATH.analysis,Small-gain for networks with V-168: plug-in stability for converters needs a loop-gain condition each device checks locally.
+MATH.analysis,Small-gain for networks with V-013: inverter-only grid stability as a cycle-gain condition.
+MATH.analysis,Integral quadratic constraints with V-120: certified safe envelope for adaptive and learned controllers with uncertain nonlinearity.
+MATH.analysis,Integral quadratic constraints with V-075: certified stability envelope for adaptive flight controllers.
+MATH.analysis,Converse Lyapunov computation with V-092: constraint-satisfying controllers for nonlinear plants via certified Lyapunov-type functions.
+MATH.analysis,Contraction metrics with V-082: recovery after actuator failure as convergence of trajectories under a time-varying metric.
+MATH.analysis,Compressed sensing guarantee with V-182: camera optics and decoder designed together with a reconstruction guarantee.
+MATH.analysis,Instability of learned reconstruction with V-182: decoder guarantees must avoid the Antun-Hansen failure modes.
+MATH.analysis,Phase retrieval guarantees with V-008: mask computation is a non-convex inverse problem with the same structure.
+MATH.analysis,Relaxation of shape optimisation with V-083: proved global bound on wing and body shapes.
+MATH.analysis,"Relaxation of shape optimisation with V-144: proved global bound on topology-optimised, printable shapes."
+MATH.analysis,Bounds on effective composite properties with V-021: large lattice samples behaving as the unit cell predicts.
+MATH.analysis,Quantitative homogenisation with V-089: multiscale separation models with controlled error.
+MATH.analysis,Boundary-layer homogenisation with V-021: finite-sample prediction with boundary correction.
+MATH.analysis,Wavenumber-explicit boundary integral bounds with V-176: metasurface lenses on the full wave model.
+MATH.analysis,Geometric control condition with V-112: quiet zones that stay valid across room changes (actuator placement for waves).
+MATH.analysis,Beurling-Landau sampling with V-235: sound-zone control needs a minimum microphone density to avoid aliasing.
+MATH.analysis,Calderon problem stability with V-258: impedance-based sensing has logarithmic limits on resolution.
+MATH.analysis,Summation-by-parts energy stability with V-217: bitwise-reproducible simulation needs scheme stability that does not depend on summation order.
+MATH.discrete,Barker sequences and best known low-autocorrelation sequences with V-111: radar waveform sets with low mutual interference need sequences with small cross-correlation.
+MATH.discrete,"Rigidity counts (Laman, global rigidity) with V-157: motion range of linkages and robot arms free of singular points."
+MATH.discrete,Rigid foldability classification with V-019: fold-out structures that cannot jam need a no-branching guarantee at the flat state.
+MATH.discrete,Origami universality (Origamizer) with V-233: flat or printed pieces that fold into a specified target.
+MATH.discrete,Origami and linkage universality with V-191: matter that changes shape on command made of many identical units.
+MATH.discrete,Optimal tile program size and proofreading with V-009: molecular tiles that assemble a programmed pattern with controlled errors.
+MATH.discrete,Optimal tile program size with V-189: large crystals built from many different self-assembling parts.
+MATH.discrete,Tetrahedron packing and lattice packings with V-050: interaction rules that assemble a single target crystal such as diamond.
+MATH.discrete,Tetrahedron packing with V-012: patchy particles that assemble into one chosen crystal.
+MATH.discrete,Kissing configurations with V-104: spherical codes for terabit links.
+MATH.discrete,Lossless expanders and quantum low-density parity-check codes with V-001: fewer physical bits per reliable bit.
+MATH.discrete,Lossless expanders with V-010: circuits that compute correctly from unreliable parts.
+MATH.discrete,Ramanujan graphs with V-102 and V-245: cell-free network layouts need well-mixing sparse graphs.
+MATH.discrete,Unrelated machine scheduling gap and bin packing additive gap with V-064: cluster scheduling with proved near-optimal utilisation.
+MATH.discrete,Bin packing additive bound with V-065: memory allocators with proved fragmentation bounds.
+MATH.discrete,Scheduling and flow results with V-140: semiconductor factory scheduling with cycle-time bounds.
+MATH.discrete,Pebble motion on graphs with V-124: decentralised robot teams in warehouses.
+MATH.discrete,Pebble motion with V-150: factory layouts and robot cells without deadlock.
+MATH.discrete,Local Lovász lemma resampling with V-103: dense network power control and colouring-style channel assignment.
+MATH.discrete,Hexahedral meshing existence with V-229: all-hexahedral meshes for any solid.
+MATH.discrete,Designs with high girth and covering arrays with V-248: statistical tests that a ported code matches a reference.
+MATH.discrete,Chromatic number of the plane with V-107: spectrum sharing among many networks (frequency reuse picture).
+MATH.discrete,Four colour algorithm and perfect graphs with V-085: collision-free slot allocation at congested airports (interval graph colouring).
+MATH.discrete,Sphere packing optimality in 8 and 24 dimensions with V-109: transmission schemes in fibre use lattice constellations.
+MATH.discrete,Polygon guarding hardness with V-149: assembly sequences guaranteed to exist and be found.
+MATH.info,Trace reconstruction with V-036: sample complexity and coded trace reconstruction bound the number of reads needed in molecular storage.
+MATH.info,"Multiple-deletion codes with V-036: DNA synthesis errors are mostly deletions, so low-redundancy deletion codes set the write-cost floor."
+MATH.info,Locally repairable codes with V-067: repair-traffic and field-size results are exactly the capability's obstacle.
+MATH.info,Subpacketisation bounds of regenerating codes with V-067: small sub-packetisation is the practical blocker for deployment.
+MATH.info,Defect capacity and stuck-cell codes with V-136: memories whose error pattern is asymmetric or drifting need matched codes.
+MATH.info,Bounded-magnitude and rank-modulation codes with V-135: analog in-memory computing under drift could use these error models.
+MATH.info,Finite-blocklength dispersion bound with V-104: the benchmark against which short-length terabit codes can be certified.
+MATH.info,Polar-code scaling exponent with V-104: slow polarisation at short length explains the need for new codes.
+MATH.info,Good quantum LDPC codes with V-001: constant-rate codes with linear distance cut the physical-per-logical overhead.
+MATH.info,Fault-tolerance with constant overhead with V-001: threshold theorems fix the overhead of logical operations.
+MATH.info,Von Neumann noisy circuits with V-010: logarithmic overhead of reliable computation from unreliable gates.
+MATH.info,Gács fault-tolerant cellular automaton with V-192: self-assembled memory that is self-repairing with local rules.
+MATH.info,"Defect-tolerant circuits (Spielman, Kleitman-Leighton-Ma) with V-010: computing on defective parts."
+MATH.info,Group testing thresholds with V-011: pooled readout of molecular circuits could reduce the number of tests.
+MATH.info,"Coded caching with V-062: caches with coding reduce delivery load; though the capability is latency, not load."
+MATH.info,Network coding multicast capacity with V-102: coded forwarding in cell-free networks.
+MATH.info,Compression rate-distortion with V-219: bound on distortion of compressed weights.
+MATH.info,MDS conjecture with V-067: caps the width of maximum-distance-separable storage stripes.
+MATH.mathphys,Hashin-Shtrikman bounds with V-020: moduli bounds give a floor for lattices that tolerate defects
+MATH.mathphys,Quantitative periodic homogenisation with V-021: error rate of finite samples against the unit cell prediction
+MATH.mathphys,Stochastic homogenisation sample-size bound with V-021: representative-volume size
+MATH.mathphys,Koiter imperfection sensitivity with V-087: buckling-safe constructions without knockdown
+MATH.mathphys,"Gamma-convergence plates, rods, shells with V-087: proved shell theory underlying buckling certificate"
+MATH.mathphys,Laman rigidity and flat-foldability with V-019: fold-out structures with no branching at flat state
+MATH.mathphys,Pentamode realisation theorem with V-230: designed materials of extreme properties
+MATH.mathphys,Rothemund-Winfree tile program size and proofreading with V-009: error rates of programmed assembly
+MATH.mathphys,Pirogov-Sinai with V-050: unique stable target crystal at low temperature
+MATH.mathphys,Pirogov-Sinai with V-012: no competing structures for patchy particles
+MATH.mathphys,Bode-Fano and Rozanov limits with V-022: performance floor and ceiling for metasurfaces
+MATH.mathphys,Photonic band gap high-contrast asymptotics with V-037: complete bandgap lattices
+MATH.mathphys,Helmholtz resolvent bounds with V-176: error control for full-wave metasurface lens design
+MATH.mathphys,Lieb-Robinson bound with V-001: locality used for error-correcting codes thresholds
+MATH.mathphys,Knabe criterion with V-346: finite check certifying large analog simulator
+MATH.mathphys,Area law in one dimension with V-325: classical simulation limits for Hubbard-type models
+MATH.mathphys,Hubbard open problem with V-325: exact simulation of doped repulsive electrons
+MATH.mathphys,Hypocoercivity with V-197: sampling convergence rates for long electrode simulations
+MATH.mathphys,Alessandrini stability with V-123: error bound for tomographic state estimation
+MATH.mathphys,Hilbert sixth problem result with V-089: multiscale separation models with controlled error
+MATH.numerical,Reproducible summation with V-018: bit-identical sums regardless of addition order remove the processor differences that block re-running AI computation on other hardware.
+MATH.numerical,Reproducible summation with V-218: an order-independent accumulator is the base for the same behaviour across vendors and compilers.
+MATH.numerical,Stochastic rounding error bound with V-224: random-walk error growth gives a baseline against which silent arithmetic corruption could be detected cheaply.
+MATH.numerical,Sound precision tuning with V-252: a precision tuner with proved error bounds is exactly the automatic mixed-precision compiler wanted.
+MATH.numerical,Validated long-time enclosures with V-253: the Taylor-model and wrapping-control line is the direct route to tight enclosures of orbits.
+MATH.numerical,Error-free transformations and formally verified floating point with V-254: machine-checked rounding bounds are the building blocks of a computer algebra system that proves its numeric answers.
+MATH.numerical,Computer-assisted PDE existence proofs with V-024: a numerical solution plus Newton-Kantorovich radius is the shape of a verified structural analysis.
+MATH.numerical,A posteriori error estimators with V-142: guaranteed bounds on output error are what a proved error estimate for separated turbulent flow needs.
+MATH.numerical,A posteriori error estimators with V-024: equilibrated-flux bounds give a rigorous discretisation error for composite structure analysis.
+MATH.numerical,Entropy-stable positivity-preserving schemes with V-142: provides the stability layer for flow codes that must not blow up in stalled flow.
+MATH.numerical,Adaptive finite element optimality with V-014: refinement driven by estimators is the algorithmic piece for simulation without hand-built meshes.
+MATH.numerical,"Robust Helmholtz preconditioners with V-176: full-wave design of large metasurface lenses needs fast, frequency-robust solves."
+MATH.numerical,Fast direct solvers for hierarchical matrices with V-176: near-linear integral-equation solves make full-wave lens design feasible.
+MATH.numerical,Multilevel Monte Carlo with V-278: few-simulation fatigue certification is a variance-reduction problem of this type.
+MATH.numerical,Quasi-Monte Carlo with V-162: dimension-independent integration rates apply to uncertainty in long-range grid expansion plans.
+MATH.numerical,Structure-preserving integrators with V-013: energy-preserving time stepping of grid models supports stability proofs for inverter-only grids.
+MATH.numerical,Finite element exterior calculus with V-014: compatible discretisations on design geometry avoid conversion errors.
+MATH.numerical,Preconditioned conjugate gradient with rounding model with V-119: a bound on iteration count under finite precision is a certified worst-case solve time for control on a cheap chip.
+MATH.optim,Spatial branch-and-bound with McCormick relaxations with V-003: global design with a known gap needs exactly this stopping rule
+MATH.optim,Spatial branch-and-bound with McCormick relaxations with V-090: optimal reactor network structure is a non-convex mixed-integer problem
+MATH.optim,Spatial branch-and-bound with McCormick relaxations with V-094: blending and pooling are bilinear
+MATH.optim,Sum-of-squares hierarchy with V-025: certificate of global optimality for ply angles
+MATH.optim,Sum-of-squares hierarchy with V-083: bound on suboptimality for shape design
+MATH.optim,"Sum-of-squares hierarchy with V-079: global optimal landing guidance, relaxation exactness is known (lossless convexification)"
+MATH.optim,"Semidefinite relaxation exactness for power flow with V-013: grid stability with inverters, convex dispatch certificates"
+MATH.optim,Gittins index and SRPT with V-064: cluster scheduling with unknown job sizes
+MATH.optim,Learning-augmented online algorithms with V-064: heuristics tuned on traces with a worst-case fallback
+MATH.optim,Convex-hull pricing and Walrasian existence with V-017: combination bids with one public price per good
+MATH.optim,Robust optimisation and scenario approach with V-093: scheduling with certified gaps under uncertainty
+MATH.optim,Extended-formulation lower bounds with V-098: shows when site-wide heat networks have no compact exact formulation
+MATH.optim,Online matching and k-server with V-085: slot allocation at airports under arrivals unknown ahead
+MATH.optim,Exact optimality certificates (Concorde-style) with V-031: short printing path is a travelling-salesman problem
+MATH.pure,"Universality of linkages with V-122: shows plug-and-play mechanism design is as hard as general algebraic problems, a limit to know"
+MATH.pure,Tensegrity stress certificates with V-019: certificate of stiffness that could be adapted to a no-jam proof for fold-out structures
+MATH.pure,Degree-four fold vertex classification with V-019: branching analysis at the flat state
+MATH.pure,"Periodic and rigid framework theory (Laman, global rigidity) with V-020: guaranteed stiffness of lattices under defects, as removal of bars"
+MATH.pure,Wang tiles and tile assembly with V-009: error-reducing tile sets and optimal tile counts for programmed patterns
+MATH.pure,Tile assembly proofreading with V-033: fewer distinct strands for large DNA structures
+MATH.pure,"Sphere packing optimality with V-050: single target crystal assembly, packing bounds guide which crystals can be targeted"
+MATH.pure,Gyroid and minimal surfaces with V-037: bicontinuous structures as photonic crystals
+MATH.pure,Gyroid and minimal surfaces with V-027: pore networks designed from a specification
+MATH.pure,Liquid crystal defect classification with V-054: topological layouts to trap and route particles
+MATH.pure,Magic angle theory with V-042: twisted sheets designed to a target property
+MATH.pure,Jones polynomial and Fibonacci anyon universality with V-324: certification of topological quantum devices
+MATH.pure,Expander codes and good quantum low-density codes with V-001: fewer physical bits per reliable bit
+MATH.pure,Expander constructions with V-010: circuits that compute from defective parts
+MATH.pure,Reaction-network deficiency theorems with V-034: compiling a network to molecules with provable steady states
+MATH.pure,Vector addition system reachability with V-034: verification of molecular programs
+MATH.pure,Positivity certificates with V-074: flutter-free certificate from sums of squares
+MATH.pure,Positivity certificates with V-003: global optimality for non-convex plant design
+MATH.pure,Positivity certificates and certified roots with V-254: algebra system with machine-checked answers
+MATH.pure,Persistent homology stability with V-212: reading powder patterns? weaker; persistence of porous structure for V-027
+MATH.pure,Discrete uniformisation and Tutte embedding with V-014: valid map of solid interior for mesh-free analysis
+MATH.pure,Delaunay refinement with V-142: guaranteed mesh quality for separated flow
+MATH.pure,Low-discrepancy sequences with V-236: low-variance rendering gradients
+MATH.pure,Golay sequences with V-110: waveform with bounded power peaks
+MATH.pure,MDS codes with V-136: drift-tolerant dense memory
+MATH.pure,SAT certificates with V-006: proof for chip subsystems
+MATH.pure,Lenstra integer programming with V-003: discrete design choices with a bound
+MATH.pure,Matrix multiplication schemes with V-252: choosing numeric formats and fast kernels
+MATH.stat,Percolation threshold 1/2 with V-010: defect tolerance in unreliable circuits depends on a connectivity threshold of the surviving components.
+MATH.stat,Percolation threshold results with V-185: usable fraction of randomly flawed nanowire switches is governed by percolation on the defect map.
+MATH.stat,Percolation threshold with V-288: Teramac-style defect-mapped crossbars need a connected usable fabric above threshold.
+MATH.stat,Percolation threshold with V-284: wafer-scale processors tolerating any defect pattern require routing paths to exist above threshold.
+MATH.stat,Random-regular expander gap with V-284: expander-like interconnect keeps connectivity after random failures.
+MATH.stat,Anytime-valid inference (e-processes) with V-248: a test that a ported climate model matches the original with known error rate under repeated runs.
+MATH.stat,Conformal prediction with V-126: failure-rate guarantee for learned manipulation policies without distribution assumptions.
+MATH.stat,Conformal prediction with V-117: runtime monitor with coverage guarantee for learned driving policy.
+MATH.stat,Conformal prediction with V-123: state estimator with guaranteed error bound.
+MATH.stat,Fast-mixing sampler results with V-251: inference on existing physics simulators needs samplers with mixing guarantees.
+MATH.stat,Hard-core threshold for sampling with V-333: sampling disordered magnets is easy below the tree uniqueness threshold and hard above.
+MATH.stat,Hardness above threshold (Sly) with V-012: assembling one structure may hit hard-sampling regimes for sticky-patch models.
+MATH.stat,Weitz / spectral independence with V-250: curvature-based samplers need provable mixing.
+MATH.stat,Rare-event importance sampling with V-008: prediction of rare printing failures.
+MATH.stat,Rare-event importance sampling with V-116: failure rates of one in a hundred million shown by design rather than testing.
+MATH.stat,Rare-event importance sampling with V-178: proved yield instead of Monte Carlo and margin.
+MATH.stat,Power of two choices with V-064: near-optimal cluster scheduling under job size uncertainty.
+MATH.stat,Gittins/SRPT scheduling with V-064: proved near-optimal utilisation with unknown job sizes.
+MATH.stat,MaxWeight throughput optimality with V-103: scheduling in dense networks with guaranteed fraction of the optimum.
+MATH.stat,Fluid-limit stability with V-271: city traffic signal stability proved by queueing network theory (backpressure).
+MATH.stat,Fluid-limit stability with V-124: decentralised robot teams without deadlock.
+MATH.stat,Sequential testing (SPRT) with V-035: molecular classifier with stated error bound.
+MATH.stat,Group testing codes with V-265: pooled diagnostic chip cost.
+MATH.stat,Group testing with V-035: reading many markers with few tests.
+MATH.stat,Optimal experimental design with V-213: reaction conditions that carry over to new molecules.
+MATH.stat,Bandit best-arm identification with V-211: autonomous lab choosing heating schedules.
+MATH.stat,Bayesian experimental design with V-204: catalyst search without screening.
+MATH.stat,Adaptive submodular design with V-195: automatic mapping of reaction networks.
+MATH.stat,Randomised trial design with V-319: simulated patients standing in for trial arms.
+MATH.stat,Kalman filter guarantees with V-123: state estimator error bounds.
+MATH.stat,Change-point CUSUM with V-274: bridge damage detection.
+MATH.stat,Matrix concentration with V-114: sparse recovery under hardware error.
+MATH.stat,Covariate-shift conformal with V-225: safe learning under shifting conditions.
+PHYS.condensed,BCS criterion and Ginzburg-Landau derivation with V-326: predicting superconducting temperature from structure.
+PHYS.condensed,Tc upper bounds with V-326: provable ceiling for a compound's transition temperature.
+PHYS.condensed,Critical-state model and quench open part with V-328: large high-temperature superconducting magnet guaranteed safe in a quench.
+PHYS.condensed,Critical-state model with V-308 and V-311: superconducting cables and machines designed as a system.
+PHYS.condensed,Skyrmion existence with V-329: racetrack memory with moving magnetic textures.
+PHYS.condensed,Stoner-Wohlfarth and Néel-Brown with V-330: magnetic memory replacing cache.
+PHYS.condensed,Sign problem hardness with V-325: exact simulation of doped Hubbard model.
+PHYS.condensed,Quantum Gibbs sampling with V-350: chemistry calculation on a quantum computer (state preparation at temperature).
+PHYS.condensed,Parisi formula and overlap gap with V-333: guaranteed sampling and optimisation on spin glasses.
+PHYS.condensed,Tractability of Ising models with V-333: where classical or analogue hardware can have a guarantee.
+PHYS.condensed,Anderson localisation with V-332: doping and disorder in wide-gap semiconductors.
+PHYS.condensed,Drift-diffusion theory with V-139 and V-337: device design with controlled variation (loosely).
+PHYS.condensed,Topological qubit certification leaf with V-324 and V-347: test that a quantum device is topological.
+PHYS.condensed,Hall quantisation with V-346: certificate of what an analogue quantum simulator computes (loosely).
+PHYS.condensed,Surface code threshold and self-correcting memory with V-354 and V-348: control with bounded crosstalk and errors not tuned device by device.
+PHYS.condensed,Zero-free regions with V-346: certification by approximate counting (loosely).
+PHYS.optics,Universal linear optics and error scaling with V-173: meshes whose output error is bounded as size grows.
+PHYS.optics,Error-tolerant mesh open problem with V-173: direct statement of the missing result.
+PHYS.optics,Stable self-configuration with V-139: tuning-free operation despite fabrication variation.
+PHYS.optics,Robust photonic design open problem with V-139 and V-170: yield and variation guarantees for photonic chips.
+PHYS.optics,Robust design with V-171: end-to-end yield bounds for multi-die packages.
+PHYS.optics,Minimum feature size well-posedness with V-175: inverse designs guaranteed fabricable.
+PHYS.optics,Optimal transport reflector design with V-181: waveguide display uniformity by transport-based design.
+PHYS.optics,Etendue limit and perfect imaging with V-177: certificates in lens design start from such extremal designs.
+PHYS.optics,Lens certificate and yield open problems with V-177 and V-178: direct statements.
+PHYS.optics,Degrees of freedom of images with V-182: camera optics and decoder designed together with reconstruction guarantee.
+PHYS.optics,Coded apertures with V-182: algebraic masks with exact decoding.
+PHYS.optics,Metalens bandwidth limits with V-176: large-aperture high-NA metasurface lenses.
+PHYS.optics,Quasi-phase-matching Fourier design with V-183: dispersion-engineered nonlinear devices.
+PHYS.optics,Standard quantum limit of optical networks with V-174: full-system energy and precision accounting.
+PHYS.optics,Standard quantum limit with V-220: analog in-memory style inference energy claims.
+PHYS.optics,Fusion loss thresholds with V-184: loss budget derived by proof of fault tolerance.
+PHYS.optics,Bosonic code no-go with V-184: why non-Gaussian states are required.
+PHYS.optics,Transduction limits with V-351: converter between microwave and light keeping quantum information.
+PHYS.optics,Holographic display counting bound with V-234: real-time true 3D displays.
+PHYS.quantum,"surface-code threshold with cultivation and V-001: cultivation lowers the logical-qubit cost, and the open spacetime lower bound says how far overhead can drop."
+PHYS.quantum,"spacetime overhead lower bound with V-001: whether constant space and constant time overhead can coexist is the question behind ""far fewer physical bits per reliable bit""."
+PHYS.quantum,qubitization optimal simulation with V-350: gate counts for chemistry rest directly on the one-norm and block-encoding bounds.
+PHYS.quantum,chemistry resource bound with V-004: the one-norm for transition-metal chemistry is the cost factor.
+PHYS.quantum,quantum switch capacity region with V-355: a scheduler with a proved capacity region is the core of a protocol stack for repeaters from many makers.
+PHYS.quantum,repeater chain rate limits with V-345: the rate bound and swap schedule results are the target statement.
+PHYS.quantum,lossy repeater limit and entanglement distillation with V-351: a converter with efficiency above one half and low noise is what lets links beat the single-link bound.
+PHYS.quantum,Heisenberg limit with error correction with V-352: the noise-condition theorem says when a chip-scale sensor can avoid the standard quantum limit.
+PHYS.quantum,"Heisenberg limit with error correction with V-353: the theorem states which defect noise (commuting versus not) can be corrected, thus what a material specification must bound."
+PHYS.quantum,biased-noise codes with V-001: cat-qubit repetition codes cut the overhead where noise is biased.
+PHYS.quantum,oscillator codes without threshold with V-184: photonic loss budget needs a threshold proof; the no-go says what an outer code must do.
+PHYS.quantum,randomised benchmarking and shadow tomography with V-346 and V-354: sample-efficient estimation is the base of certifying analog simulators and of tuning many-qubit crosstalk.
+PHYS.quantum,classical certification with V-346: certification protocols are the template for the missing analog-simulator certificate.
+PHYS.quantum,"optimal control landscape with V-354 and V-331: landscape results say when automatic gate tuning cannot get trapped, relevant to per-device tuning of spin qubits."
+PHYS.quantum,QRAM bounds with V-349: noise-resilience bounds of bucket brigade are the missing statement.
+PHYS.quantum,NLTS and good codes with V-001: good-code constructions bring both the entanglement result and the overhead bound.
