@@ -524,3 +524,27 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: crowded engineering literature with fitted scaling, no proved lower bound; heuristics probably get most of the benefit
   - From: patch 4, 28 November 2026
+- **L-088** (maybe; proposed by coordinator, patch 5): Large trusses assembled from many struts to a stated precision with no global measurement system, because errors are corrected locally as they appear
+  - Target (`T-P15`): Which truss shapes can be built to precision from local measurements alone, and the fewest long-range checks when they cannot. Shares the rigidity leaf RP-304 with L-072, L-081 and L-082. Also bears on V-409.
+  - Value leaf: `V-410`
+  - User's comment: 
+  - Gates: search: simulations show error grows with connections and falls with depth; no growth law, no minimum-measurement result found
+  - From: patch 5 (wide patch seeded by a result type), 28 November 2026
+- **L-089** (maybe; proposed by coordinator, patch 5): Matter that changes shape on command, made of millions of tiny identical units with a reconfiguration plan that provably works
+  - Target (`T-P16`): Shape from local rules that repairs itself, with a proved error rate. Also the cell-scale version in the LIFE.synthetic note.
+  - Value leaf: `V-191`
+  - User's comment: 
+  - Gates: search: compilers with self-repair exist since the 2000s without error bounds; units themselves are what failed in hardware
+  - From: patch 5 (wide patch seeded by a result type), 28 November 2026
+- **L-090** (maybe; proposed by coordinator, patch 5): Metal printers that watch each layer and correct it while building, so a part is good because the loop is proved to remove defects, not because it was inspected afterward
+  - Target (`T-P17`): A printer control law under which defects cannot grow from layer to layer.
+  - Value leaf: `V-429`
+  - User's comment: 
+  - Gates: search: largely an existing line of work (2015 to 2025); remaining gap looks like extension
+  - From: patch 5 (wide patch seeded by a result type), 28 November 2026
+- **L-091** (maybe; proposed by coordinator, patch 5): Safety certificates for fleets of different machines (trucks, drones, robots with different dynamics) that compose without relearning
+  - Target (`RP-006`): Safety certificates for mixed fleets that combine without recomputing: one certificate per machine type and a proved combination rule. Value side of L-063; kin of L-007 and L-023.
+  - Value leaf: `V-424`
+  - User's comment: 
+  - Gates: no search run; the survey read by the worker names the gap
+  - From: patch 5 (wide patch seeded by a result type), 28 November 2026

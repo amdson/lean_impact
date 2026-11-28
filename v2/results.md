@@ -485,6 +485,10 @@ Generated from `results.csv`. Grouped by topic.
 - **T-P03** [open; own] For lattices at the edge of rigidity whose soft spots are fixed by a topological index: a proof that the localisation of stress survives stiff joints and a stated amount of disorder, with a bound on the stress outside the designed region. Type: robustness guarantee. (written for a link to V-358; status from one search summary, unchecked)
 - **T-P04** [partial; own] The set of stiffness behaviours reachable by structures with one length scale and a minimum feature size, with constructions for its boundary. Type: achievable set with constructions. (written for a link to V-359; every behaviour is achievable with nested scales (proved); the single-scale set is open; status from one search summary, unchecked)
 
+## Algorithms and theory of computation (`COMP.theory`)
+
+- **T-P16** [partial; own] A compiler from a target shape to a local rule set for units that divide, move and die with stated noise, with a proof of convergence, of regrowth after removal of any part, and a bound on steady-state shape error. Type: local rule gives global property. (written for a link to V-191; compilers with self-repair exist without an error bound (Nagpal, Kondacs); a general impossibility limits self-stabilisation; status from one search summary, unchecked)
+
 ## Design and analysis of algorithms (`ACM-design-and-analysis-of-algorithms`)
 
 - **R3-TLL-058** [open; in source (version 1 lead, unverified)] A certificate format covering solver preprocessing. certificate format and checker covering MIP presolve reductions: exact, machine-checkable certificate that presolving preserved the optimal value, extending VIPR beyond LP-based branch-and-cut (v1 label: proof effort; empirical practice gets: none)
@@ -1517,6 +1521,10 @@ Generated from `results.csv`. Grouped by topic.
 - **RP-560** [proven; own] Multichannel inverse filtering (MINT, Miyoshi and Kaneda 1988): if several microphone-room impulse responses to one source share no common zero in the z-plane, there are finite-length inverse filters that recover the source exactly (Bezout identity), with required length about the response length minus one over the number of channels minus one. Type: exact inversion theorem. (needs exact knowledge of the responses; robustness when responses are estimated with error or change with moving people is only bounded in special cases. | used: room equalisation and dereverberation methods)
 - **RP-561** [proven; own] Feedback and feedforward limits for active noise control: a feedforward canceller works only if the electrical path plus loudspeaker delay is shorter than the acoustic travel time from the reference sensor to the listener, and any feedback noise-cancelling loop obeys the Bode sensitivity integral (waterbed effect), so reduction in one band is paid for by amplification in another. Type: fundamental limit. (causality bound is exact for the delay model; how much broadband cancellation is possible with multiple sensors and a given delay is only partially worked out. | used: headphone and cabin noise cancelling design)
 
+## Control, robotics and embedded systems (`ENG.control`)
+
+- **T-P17** [partial; own] For powder-bed metal printing with a reduced heat model of stated error, a layer-to-layer feedback law with a proof that any defect in one layer shrinks in the next, for whole parts. Type: pass-to-pass stability guarantee. (written for a link to V-429; a layer-to-layer stability condition exists for laser metal deposition (Sammons 2015); extension looks like known work; status from one search summary, unchecked)
+
 ## Embedded and cyber-physical systems (`ACM-embedded-cyber-physical`)
 
 - **R3-NRT-090** [open; in source (version 1 lead, unverified)] Hypervisor scheduling that separates critical from non-critical software. CPU scheduler for embedded hypervisors with explicit criticality attribute and Vestal-style mode change: temporal isolation bound for high-criticality vCPUs and schedulability under mode change (v1 label: engineering; empirical practice gets: none)
@@ -1688,6 +1696,7 @@ Generated from `results.csv`. Grouped by topic.
 ## Deployable and lightweight structures (`ENG.aerospace.deployable-and-lightweight-structures`)
 
 - **T-L05** [partial; own] A family of thin shells or lattices whose buckling load, for every imperfection up to a stated amplitude, is proved to stay within a stated fraction of the ideal load. (written for a link to V-087; status from memory, unchecked)
+- **T-P15** [open; own] For a truss assembled with strut errors of stated size and neighbour-to-neighbour measurements only: the growth law of shape error with size as a function of topology and depth; the depth or the fewest added long-range measurements that make the error bounded; and an assembly order that attains it. Type: scaling law with a design rule. (written for a link to V-410; error scaling for estimation from relative measurements is known for networks (Barooah and Hespanha, from memory); no growth law for truss assembly found; status from one search summary, unchecked)
 
 ## Structural, civil and geotechnical engineering (`IND-17`)
 
