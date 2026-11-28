@@ -5,13 +5,13 @@ Mechanical engineering theory is mostly stated as optimal-shape and certificate 
 
 ## Sources
 - S1 | https://hal.sorbonne-universite.fr/IMJ/hal-04821252v1 | read in full: no | certified kinematic tools for parallel robots (2025), abstract only through search | new leaves: 1
-- S2 | https://arxiv.org/pdf/cs/0203025 | read in full: no | polyhedra that cannot be cast in a two-piece mould, search summary only | new leaves: 1
-- S3 | https://arxiv.org/pdf/2009.12369 | read in full: no | assembly partitioning hardness (2020, NP-complete for polyomino-shaped assemblies), search summary only | new leaves: 1
+- S2 | https://arxiv.org/pdf/cs/0203025 | read in full: yes for the definitions, lemmas and the first cases of the proof (about three of five pages) | Bremner and Golynski 2002, sufficiently fat convex polyhedra are not 2-castable | new leaves: 1
+- S3 | https://arxiv.org/abs/2009.12369 | read in full: no (abstract only) | Agarwal, Aronov, Geft, Halperin: connected assembly partitioning is NP-complete even for unit squares; fixed-parameter algorithm | new leaves: 1
 - S4 | https://people.tamu.edu/~guermond/PUBLICATIONS/guermond_oden_prudhomme_JMFM_2004.pdf | read in full: no | review of the mathematics of large eddy simulation, search summary only | new leaves: 1
-- S5 | https://arxiv.org/pdf/1511.09002 | read in full: no | Kempe universality proofs and the 2025 polyhedral linkage universality paper (arXiv 2502.16855), search summary only | new leaves: 1
+- S5 | https://en.wikipedia.org/wiki/Kempe%27s_universality_theorem and https://arxiv.org/abs/2502.16855 | read in full: yes for the Wikipedia article (short), abstract only for the arXiv paper | Kempe universality: statement, history, impracticality of the construction; Miranda 2025 polyhedral generalisation | new leaves: 1
 - S6 | https://link.springer.com/content/pdf/10.1007/s11431-019-1469-1.pdf and the Duffin optimal fin discussion | read in full: no | optimal fin shape and constructal heat sinks, search summary only | new leaves: 1
 - S7 | https://eprints.whiterose.ac.uk/3397/1/gilbertm1.pdf | read in full: no | layout optimisation and Michell trusses; statically determinate optimum for a single load, search summary only | new leaves: 1
-- Network note: arxiv.org, ar5iv and Wikipedia were blocked for both the page reader and curl, so no page was read in full. Leaves marked "own" come from memory and were not re-checked against papers. About ten searches were run for this subfield, slightly over the budget of eight, because four returned little.
+- Network note: this note was first written when arxiv.org was blocked, from search summaries and memory; after the coordinator opened a host list, pages S2, S3 and S5 were fetched by curl (WebFetch still failed on arxiv.org) and the matching leaves revised. Only S2 and the Wikipedia page were read beyond the abstract. Leaves marked "own" come from memory and were not re-checked. About ten searches were run for this subfield, slightly over the budget of eight, because several returned little.
 
 ## Result leaves
 ### R: Michell truss theory. For a single load, a fixed material volume and a given region, the lightest bar frame (truss) with given allowable stress is given by a field of orthogonal curved bars whose strain field is compatible with a virtual displacement (Michell 1904); a numerical linear-program version over a dense set of candidate bars converges to it, and the single-load optimum can always be taken statically determinate.
@@ -125,7 +125,7 @@ Mechanical engineering theory is mostly stated as optimal-shape and certificate 
 ### R: Kempe universality. Every bounded part of a plane algebraic curve is traced by some joint of a planar linkage of rigid bars (rotating about hinges); in three or more dimensions, polyhedral linkages are also universal with an embedded (non-self-crossing) construction.
 - topic: ENG.mechanical.mechanism-and-machine-design
 - status: proven
-- detail: Kempe 1876 (flawed), Kapovich and Millson 2002, Abbott et al. 2016 (embedded), Miranda 2025 for polyhedral linkages. The constructions use huge numbers of bars; no bound on the minimal linkage is known.
+- detail: Kempe 1876 (his proof was flawed; Kempe himself said the method would not be practical because of the complexity of the linkwork); first complete proof by Kapovich and Millson 2002; embedded (non-self-crossing) version by Abbott and co-authors 2016; Miranda 2025 states the result for semi-algebraic sets and polyhedral linkages in dimension three and above (abstract read). The constructions use huge numbers of bars; Kempe's call for the simplest linkage for a given curve is still open in general.
 - type: universality of a mechanism class
 - used: not used in practice
 - mark: in source
@@ -188,7 +188,7 @@ Mechanical engineering theory is mostly stated as optimal-shape and certificate 
 ### R: Castability. A polyhedron with n vertices can be tested for whether it can be made in a two-part mould (with the two parts pulled apart in opposite directions, the parting surface being a plane) in time of order n squared times log n; there are convex polyhedra, with as few as six vertices, that cannot be cast this way, and sufficiently fat polyhedra cannot be.
 - topic: ENG.mechanical.metal-forming-and-casting
 - status: proven
-- detail: Bose, Bremner, van Kreveld 1997; Majhi, Gupta, Janardan (six vertices); a later paper proves that sufficiently fat polyhedra are not 2-castable. Missing: decision rules for curved parts and moulds with cores and undercuts.
+- detail: Bose, Bremner, van Kreveld 1997 (test in time of order n squared log n; a 12-vertex convex counterexample found by exhaustive computer search); Majhi, Gupta, Janardan (six vertices); Bremner and Golynski 2002 prove that a convex polyhedron in general position that fits between two concentric spheres with radius ratio below 1.07 cannot be made from two cast parts (volume argument: a castable piece has volume at most its mould-face area times its thickness). Missing: decision rules for curved parts and moulds with cores and undercuts.
 - type: decision algorithm and counterexample
 - used: injection mould design software, by search
 - mark: in source
@@ -206,7 +206,7 @@ Mechanical engineering theory is mostly stated as optimal-shape and certificate 
 ### R: Assembly partitioning. Deciding whether a collection of polyhedra can be separated into two groups by translating one group is NP-complete; with a bounded number of allowed translations it is polynomial; the general ordering of assembly steps is PSPACE-hard even for polygons with few vertices; for polyomino-shaped parts, a 2020 result shows NP-completeness of a connected-subassembly variant.
 - topic: ENG.mechanical.assembly-and-factory-layout
 - status: proven
-- detail: Natarajan 1988; Wilson et al. 1995; Kavraki and others; Goldwasser and Motwani 1999; an arXiv paper (2020) settling a question of Wilson et al. Missing: any structural condition (such as acyclic blocking graph) that makes the problem easy for real products.
+- detail: Natarajan 1988; Wilson et al. 1995; Goldwasser and Motwani 1999; Agarwal, Aronov, Geft, Halperin 2020 (abstract read): requiring both subassemblies to be connected makes the problem NP-complete even for unit squares, settling a 25-year-old question of Wilson et al.; plain assembly partitioning by one translation is efficiently solvable, and for polygons in the plane with a subassembly of k parts a fixed-parameter algorithm runs in time of order 2^k n^2. Missing: any structural condition (such as an acyclic blocking graph) that makes the problem easy for real products.
 - type: hardness with polynomial special cases
 - used: assembly planning heuristics
 - mark: in source
