@@ -1358,3 +1358,81 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: Reactive distillation multiplicity well studied by bifurcation and continuation; injectivity criteria mature; no source applies one to the other. | worker's rating: low; a guarantee for a control problem operators already handle
   - From: patch 46 (K-18), 28 November 2026
+- **L-227** (maybe; proposed by patch worker L (Opus), patch 47): Computers that recover most of the energy of each switching step (reversible and adiabatic logic) and so run at far less than today's energy per operation
+  - Target (`T-P105`): A lower bound on the average dissipation per gate that keeps fluxon timing errors bounded over depth N, a re-timing element and universal reversible gate set attaining it within a constant factor, with stated tolerance windows.
+  - Value leaf: `V-281`
+  - User's comment: 
+  - Gates: search: Reversible fluxon logic gates exist in simulation and partly in experiment (Osborn, Wustmann 2017-2024); no analysis of timing-error accumulation or bound on re-timing cost found. | worker's rating: mid-high; bottom-up hardware with an accurate circuit model, von Neumann's question asked of timing, but cryogenics and the value source's named obstacles lie elsewhere
+  - From: patch 47 (L-1), 28 November 2026
+- **L-228** (maybe; proposed by patch worker L (Opus), patch 47): Three-dimensional diamond photonic crystals from programmed particles that work at visible or near-infrared wavelengths and form in hours, not 80 hours
+  - Target (`T-P106`): Shell thickness profile, core shape and anchoring for which the 4-, 8- or 12-site symmetric defect arrangement is the unique minimiser with stated margin, giving one-type particles whose valence is fixed by topology for diamond, bcc and fcc lattices.
+  - Value leaf: `V-815`
+  - User's comment: 
+  - Gates: search: Nelson's tetravalent idea (2002), nematic shell experiments and a three-fold valence paper exist; defects often not tetrahedral and recombine; no lattice assembled from defect-functionalised particles, no robustness theorem found. | worker's rating: mid; elegant and bottom-up, but 24 years old and the functionalisation step is laboratory chemistry
+  - From: patch 47 (L-2), 28 November 2026
+- **L-229** (maybe; proposed by patch worker L (Opus), patch 47): Topological defect layouts in liquid crystals designed to trap, route or sort particles and light
+  - Target (`T-P107`): A decision rule for which defect-line networks with junctions are allowed by the quaternion algebra, and boundary patterns that make an allowed network the energy minimiser, as rewritable templates for wires or waveguides.
+  - Value leaf: `V-054`
+  - User's comment: 
+  - Gates: search: Single-line inverse design between patterned plates solved (arXiv 2504.05870, 2025); tunable 3D line architectures (2023); nothing on networks with junctions found. | worker's rating: mid-low; single-line case already done, and wire continuity is a materials question
+  - From: patch 47 (L-3), 28 November 2026
+- **L-230** (maybe; proposed by patch worker L (Opus), patch 48): A three-dimensional aperiodic crystal (icosahedral quasicrystal) assembled from programmed particles in the laboratory
+  - Target (`T-P108`): Particle types, matching rules and seed giving deterministic error-free local growth of an icosahedral quasicrystal, with minimal type count and a proofreading version whose error falls exponentially; or an impossibility proof.
+  - Value leaf: `V-816`
+  - User's comment: 
+  - Gates: search: Local growth of a perfect decagonal quasicrystal published (Jeong 2007); icosahedral DNA-origami designs assemble in simulation (2024); no deterministic icosahedral growth rule or error bound found. | worker's rating: mid; the owner's model case asked of the hardest target, but the application is unpriced and close to tile-assembly links
+  - From: patch 48 (L-4), 28 November 2026
+- **L-231** (maybe; proposed by patch worker L (Opus), patch 48): Particles with designed sticky patches that assemble into one chosen crystal or shell and nothing else
+  - Target (`RP-1422`): A lower bound on part types or bond colours for a target of symmetry group G to be the unique bond-satisfying structure, and a construction breaking the symmetry at minimal cost, first for polyhedral shells.
+  - Value leaf: `V-012`
+  - User's comment: 
+  - Gates: search: No search of its own; source is simulation evidence (arXiv 2304.06390). | worker's rating: mid-low; sharpens L-004 rather than opening a capability
+  - From: patch 48 (L-5), 28 November 2026
+- **L-232** (maybe; proposed by patch worker L (Opus), patch 49): Swarms of molecular machines (microtubule gliding, DNA swarms) steered along chosen paths and delivered to chosen addresses
+  - Target (`T-P109`): A stochastic version of tilt and sensorless manipulation: workspace plus global signal sequence that routes or orients every unit to its address with probability 1 - delta in a bounded number of signals, with lower bounds; for molecular swarms and nanoparticle positioning without sensing.
+  - Value leaf: `V-602`
+  - User's comment: 
+  - Gates: search: Deterministic global-signal theory is rich (arbitrary permutations by obstacle design 2014, hardness 2020, assembly plans 2023); no stochastic version found. | worker's rating: mid; a pure design problem that could position many nanoscale parts at once, but molecular swarms are a weak base and randomness is fitted
+  - From: patch 49 (L-6), 28 November 2026
+- **L-233** (maybe; proposed by patch worker L (Opus), patch 49): DNA robots that perform a long sequence of different tasks (walk, pick up, put down, decide) with a stated error rate and in minutes, not a day
+  - Target (`T-P110`): Reliability theory for sequential physical actions that cannot be voted on: achievable task length versus error rates of action, test and undo, with an optimal checkpoint construction and an impossibility result without reliable tests.
+  - Value leaf: `V-601`
+  - User's comment: 
+  - Gates: search: Not searched separately; patch 18 found nothing for the related fabrication repair policy (L-158); same gap as L-180. | worker's rating: mid-low; one theorem shared by three links, but DNA robots are capped by experiments and it is close to L-158 and L-180
+  - From: patch 49 (L-7), 28 November 2026
+- **L-234** (maybe; proposed by patch worker L (Opus), patch 49): DNA robots that perform a long sequence of different tasks (walk, pick up, put down, decide) with a stated error rate and in minutes, not a day
+  - Target (`T-P111`): Burnt-bridge track layouts giving linear expected sorting time for a random-walking molecular robot, with a matching lower bound and fuel accounting.
+  - Value leaf: `V-601`
+  - User's comment: 
+  - Gates: search: Burnt-bridge ratchet models exist (2005-2018); no task-layout design found. | worker's rating: low; a design exercise in a known model, likely undone work
+  - From: patch 49 (L-8), 28 November 2026
+- **L-235** (maybe; proposed by patch worker L (Opus), patch 50): Superconducting tape at about a tenth of today's cost, in the lengths needed for fusion and power cables
+  - Target (`T-P112`): A filament-bridging pattern that keeps the critical current of a defective tape near the defect-free value and the AC loss near that of a fully striated tape, with a matching trade-off bound.
+  - Value leaf: `V-327`
+  - User's comment: 
+  - Gates: search: Striated and multiply connected tapes with bridges studied by measurement and simulation since about 2005; no defect-tolerance guarantee or trade-off bound found. | worker's rating: mid-low; a real network-design object, but the source names process control as the cause and it improves a product that works
+  - From: patch 50 (L-9), 28 November 2026
+- **L-236** (maybe; proposed by patch worker L (Opus), patch 50): Mechanosynthesis that builds extended three-dimensional covalent structures, not only short patterns on a flat surface
+  - Target (`T-P113`): Which 3D covalent targets can be built from one side with every intermediate stable and every site reachable, the minimal tool set, and a complete planner, with impossibility examples.
+  - Value leaf: `V-587`
+  - User's comment: 
+  - Gates: search: Build sequences for diamondoid structures exist in patents (four tips, row reactions, DFT-checked) without independent experiment; no buildability characterisation found. | worker's rating: mid-low; bottom-up fabrication, but chemistry reliability comes first and the ordering theory may be routine
+  - From: patch 50 (L-10), 28 November 2026
+- **L-237** (maybe; proposed by patch worker L (Opus), patch 51): DNA-origami and molecular components placed on a chip at scale with positions checked by design, enabling optical and sensing chips
+  - Target (`T-P114`): Shape codes for one-step placement of many different DNA origami types on a chip: a family of shapes and sites with a guaranteed overlap margin, bounds on family size, and placement yield from the margin.
+  - Value leaf: `V-193`
+  - User's comment: 
+  - Gates: search: Single-type shape-matched placement with absolute orientation is mature (2009-2021); several 3D shapes placed upright (2023); no one-step multi-type placement or shape-code treatment found. | worker's rating: mid-high; a new coding object that turns origami placement into heterogeneous integration, but wafer-scale origami process maturity and partial binding sit outside the model
+  - From: patch 51 (L-11), 28 November 2026
+- **L-238** (maybe; proposed by patch worker L (Opus), patch 51): A multi-step plan (patterning, selective growth, etching) for a chosen layout whose accumulated edge-placement error is bounded by design
+  - Target (`T-P115`): A compiler from a target layout to a self-aligned process sequence (one lithography step), with reachability characterisation, shortest-sequence search and worst-case edge-placement error bound.
+  - Value leaf: `V-811`
+  - User's comment: 
+  - Gates: search: No arXiv hits; from memory, SADP layout decomposition, forward process emulators and 1990s MEMS process synthesis exist; inverse synthesis with selective operations and error calculus not found. | worker's rating: mid-low; a real compiler object, but patch 18 found practice controls error by monitoring and it may count as undone engineering
+  - From: patch 51 (L-12), 28 November 2026
+- **L-239** (maybe; proposed by patch worker L (Opus), patch 51): Area-selective deposition: a layer that grows only on chosen surfaces, with the selectivity worked out from the inhibitor molecule's design and not found by trial
+  - Target (`T-P116`): An inhibitor mixture and dosing order with a proved bound on precursor-sized gaps, plus a deposition-etch cycle count for a target defect density in area-selective deposition.
+  - Value leaf: `V-804`
+  - User's comment: 
+  - Gates: search: Random-sequential-adsorption analysis of single inhibitors exists (2022 gap statistic; two-configuration packing; 2026 ML preprint); no mixture or dosing design with a proved gap bound found. | worker's rating: mid-low; a clean design rule, but the source names reaction chemistry as the main stop and the proofreading part repeats an earlier seed
+  - From: patch 51 (L-13), 28 November 2026

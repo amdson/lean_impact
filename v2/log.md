@@ -171,3 +171,10 @@ One line per session, appended.
 - Yield: seeded wide, three patches, ten candidates, one high; two-note, one patch, three candidates, one high; same-topic pairs, one patch, five candidates, one high.
 - The worker reports that medical, agricultural and biomedical-engineering values gave nothing under any seed, because their models are fitted, and that it set aside engineered living cells after a safety stop.
 - Wave 3 first half started: patches 52 to 56, working three veins deeper (energy spent for accuracy; behaviour fixed by structure whatever the parameters; tie-breakers) and two two-note patches.
+
+## 28 November 2026: patch run, wave 2 second half (patches 47 to 51)
+
+- Worker L: 13 candidates added as L-227 to L-239. Seven searches, summaries only. None rated high; mid-high: L-227 (reversible logic carried by flux quanta with a bound on re-timing cost) and L-237 (site shapes as a code, so many kinds of DNA origami are placed on a chip in one step).
+- Yield: seeded wide, three patches, eight candidates, two mid-high; two-note, one patch, three candidates; random wide, one patch, two candidates from fourteen leaves.
+- The worker notes that `COMP.theory.result.md` was written from memory with no sources, and that both its best candidates needed a result that is in no note.
+- Next: patches 57 to 61, two of them seeded with celebrated constructions that are not yet in the tree.
