@@ -85,3 +85,9 @@ One line per session, appended.
 ## 28 November 2026: owner feedback on ranking
 
 - The owner rejected power-system links at the top of a shortlist: market size attached to a control guarantee is not impact in their sense. Recorded as a ROOT remark. No grades changed.
+
+## 28 November 2026: chemistry sweep, wave 1 (synthesis results)
+
+- Owner asked for sweeps to expand the chemistry sections. Run as waves of three Sonnet workers, six single-topic passes each. `briefs/value_short.txt` regenerated first (984 values).
+- Imported the result pass on six synthesis topics: 96 result leaves, 70 link hints. Each note read four to six pages in part; search summaries and memory are marked in the notes.
+- Reported by the worker, unchecked: exact success probability of a synthesis plan is NP-hard; an earlier hardness proof for the assembly index was reported invalid; the chemical programming language's universality is shown for finite tapes only; a Wikipedia page says all twelve missing Hadamard orders below 2000 were constructed in August 2026 with AI assistance.

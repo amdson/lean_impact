@@ -192,6 +192,54 @@ CHEM.soft,Erosion kinetics with V-059: degradation lifetime to a specified curve
 CHEM.soft,Free-energy-stable schemes with V-045: stable flow law for entangled melts in strong stretching.
 CHEM.soft,Einstein viscosity with V-095: polymer processing with guaranteed properties (loosely).
 CHEM.soft,Cascades with V-058 and V-057: staged purification of mixed waste.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,"Attainable region theory with V-099 and V-206: a design for continuous production that is shown, not just tested, to be the best reactor network, with scale-up by copying."
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Static checking of chemical programs with V-208: the programming language whose procedures are checked before any chemical is touched has a decidability boundary that sets which checks are possible.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Stream composition rule with V-207: multistep synthesis in one line checked on paper to fit together needs guaranteed output sets for reactors with dispersion.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Impurity carry-over bound with V-099: continuous drug manufacture with quality guaranteed by design needs validated purge bounds per step.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,"Kremser equation with V-207 and V-088: in-line separators sized to a guaranteed recovery, and provably minimum-energy separation."
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Mixing lower bounds and constructions with V-206 and V-207: channel designs with a proved mixing time make scale-up by copying predictable.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Arch probability model and critical ratio with V-205: flow reactors that move solids without blocking need a probability of blocking per unit volume.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Runaway-safe region with V-206 and V-099: copying channels or scaling up with a certificate that no copy can run away.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Tanks-in-series figure of merit with V-206: coil and oscillating reactor design that guarantees a stated plug-flow quality.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Thermal runaway limit with V-205: a maximum channel size that holds for exothermic steps with solids formation.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Optimal temperature profile with V-213: conditions on a tube carry over to new molecules only if the optimal curve can be recomputed from measured rate data.
+CHEM.synthesis.flow-chemistry-and-automated-synthesis,Photon-limited throughput with V-206: scale-up of photochemical steps by copying needs a rule for uniform dose.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,"DFT complexity result with V-004: computed energies accurate to 1 kilocalorie per mole for transition-metal chemistry; the theorem does not forbid it at constant accuracy, so the open item is a constant-accuracy algorithm or hardness result."
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Certified energy interval with V-004 and V-350: a classical or quantum computation of a catalyst energy with a rigorous bound would make computed selectivities and rates checkable.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Morse check and pruning bound with V-195: mapping the complete reaction network of a new process with stated confidence needs a way to detect missing stationary points.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,"Exploration of deactivation paths with V-204: a computer-found catalyst that works when synthesised needs its lifetime and selectivity losses predicted, not only its main cycle."
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Winner's curse with V-204 and V-214: screening thousands of catalysts on screen overstates the best by several kilocalories per mole.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Conformal selection with V-214 and V-213: choose ligands with a stated expected false-discovery rate.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Error amplification to turnover rate with V-214: ligand choice for wanted yield depends on energy errors of order 1 kilocalorie per mole.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,"Spanning-tree steady state with V-195: exact turnover rate for a discovered mechanism, with uncertainty intervals."
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Marcus relation and excited-state ceiling with V-204: design of photoredox and electron-transfer catalysts for a chosen substrate.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Wegscheider conditions with V-542: kinetic models whose mechanisms are discovered from data must obey cycle constraints.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Kinetic volcano validity with V-214: mechanism-invariance certificate for ligand screening.
+CHEM.synthesis.homogeneous-and-organometallic-catalysis,Scaling-relation derivation with V-204: knowing when a catalyst can escape the volcano ceiling.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,First-phase rule and energy budget with V-211: an autonomous laboratory that makes any predicted stable solid needs a predictor of the first-formed phase and of the driving force left for the final step.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Five principles on the convex hull with V-578 and V-579: a recipe for any predicted material from precursors needs a theory of when hull geometry decides success.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Stability as a linear programme and its error propagation with V-028: which predicted materials can be made begins with a certified stable-or-metastable decision.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Metastable target by kinetic selection with V-028: the amorphous and nucleation limits on metastability remain heuristic.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Positive-unlabeled identifiability with V-578 and V-028: synthesisability predicted from literature records is limited by reporting bias.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,"Diffraction identifiability with V-212: identification of what a powder contains, with certificate relative to a candidate list."
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Onset temperature sensitivity with V-211: choosing heating schedules that avoid kinetic traps needs activation energies to a few percent.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Liquid-assisted route with V-200: finite-temperature phase diagrams computed from the chemistry would predict useful eutectics.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Sintering scaling and sphere diffusion laws with V-578: scale-up of a recipe by a factor of 1000 changes particle contact and size distribution.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Kepler bound and binary packing with V-232: clay and ceramic powder compacts without collapse or cracking depend on packing density.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Kirkendall relation with V-026: solid-state battery layers whose contact survives cycling are affected by void formation from unequal diffusion.
+CHEM.synthesis.inorganic-and-solid-state-synthesis,Brouwer exponents with V-577: oxide electrolytes and cathodes whose carrier and vacancy concentrations are set in synthesis.
+CHEM.synthesis.reaction-optimisation,Matern regret lower bound with V-213: conditions that carry over to new molecules without fresh optimisation are limited by rates that need chemistry-specific kernels.
+CHEM.synthesis.reaction-optimisation,Lipschitz lower bound and random embedding with V-213: yield surfaces with few active variables are what makes reaction conditions transferable.
+CHEM.synthesis.reaction-optimisation,"Hadamard conjecture and sparse screening with V-195: factor screening to map which parts of a reaction network matter, with a trivially checkable design certificate."
+CHEM.synthesis.reaction-optimisation,Safe Bayesian optimisation with V-206 and V-205: self-optimising flow systems that never cross a runaway or blocking boundary while searching.
+CHEM.synthesis.reaction-optimisation,"Pareto-set identification with V-209: routes and conditions chosen on yield, cost and selectivity together with a stated confidence."
+CHEM.synthesis.reaction-optimisation,Generality regret gap with V-213: conditions that carry over to new molecules have no stated number of experiments per substrate.
+CHEM.synthesis.reaction-optimisation,"Certified stopping rule with V-213 and V-211: autonomous campaigns that know when to stop, instead of stopping on a heuristic."
+CHEM.synthesis.reaction-optimisation,Portfolio submodularity with V-213: a small plate of conditions that between them cover a compound library.
+CHEM.synthesis.reaction-optimisation,Identifiability theorem with V-195 and V-542: mechanisms recovered from time series only when the network is identifiable at all.
+CHEM.synthesis.reaction-optimisation,T-optimal design with V-542: experiments chosen to tell mechanisms apart.
+CHEM.synthesis.reaction-optimisation,Noise ceiling with V-213: honest accuracy limits on yield predictors across laboratories.
+CHEM.synthesis.reaction-optimisation,Mixed-space acquisition hardness with V-214: choosing a ligand on screen for yield and selectivity involves optimisation over combinatorial spaces.
 CHEM.synthesis,Neural A* optimality theorem with V-209: whole routes with conditions that a chemist can run need a cost lower bound to be certified optimal.
 CHEM.synthesis,Mass-conserving route NP-completeness with V-100 and V-209: automatic process synthesis from a reaction list is NP-hard once by-products are tracked; targets are tractable subclasses.
 CHEM.synthesis,"Route-level confidence guarantee with V-209 and V-210: planners whose routes carry a calibrated chance of success, automatable steps and purification included."
@@ -208,6 +256,28 @@ CHEM.synthesis,Nucleation theory and parabolic growth with V-028 and V-212: whic
 CHEM.synthesis,Minimum separation work with V-088 and V-559: provably minimum-energy separation systems and recovery processes.
 CHEM.synthesis,Group testing with V-195: mapping the reaction network of a new process by pooled screening.
 CHEM.synthesis,No-wait scheduling with V-207 and V-210: route planning that accounts for how the route will be run.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Energy-to-ee conversion with V-214 and V-004: a ligand chosen on screen for mirror-image selectivity needs transition-state energy differences accurate to a few tenths of a kilocalorie per mole.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Boltzmann conformer sum with V-004 and V-195: certified completeness of transition-state search would let computed selectivity carry a guarantee.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,"Computer-designed catalysts open problem with V-214 and V-204: a catalyst for a new mechanism proposed from the mechanism, with an interval on ee."
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Prediction intervals under shift with V-213: transfer to new substrates and scaffolds needs a shift model.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,"Deracemisation beyond conglomerates with V-005, V-199 and V-582: predicting which crystal forms a racemate adopts decides whether a purely physical route to a single enantiomer exists."
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,"Grinding stability question with V-050: one-handed assembly selected by a competition mechanism, with proved polymorph selection."
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Nonlinear order for amplification with V-565: copying and amplification of handed information-bearing polymers needs the nonlinear-order condition to avoid racemic drift.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Kinetic resolution relations with V-209: a route planner that includes resolution steps can use exact yield-ee trade-offs.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Dynamic kinetic resolution limit with V-210: planning that counts the cost of coupling a racemisation catalyst with a resolution step.
+CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,Stereodescriptor specification with V-208: a chemistry programming language and reaction database need a verified meaning for stereochemical labels.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Multi-objective Pareto optimality theorem with V-210: route planning that accounts for how the route will be run needs objectives like separability and automatability inside the search with a proof of front recovery.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Admissible lower-bound gap with V-209: planners that return routes certified optimal need an estimate that never exceeds true cost.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Exact success probability hardness with V-209: planner whose routes carry a stated chance of working; estimate by sampling has no proved error bound.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Backup-plan greedy search with V-210: plans with fallbacks for steps that fail on the real substrates.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,"Assembly index NP-completeness with V-591: convergent assembly plans for exact macroscopic parts need the cost of building with reuse, which is hard in general."
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Convergent coupling dynamic programme with V-591 and V-099: choose fragment coupling order with computed yield bounds.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Tree-versus-reuse cost with V-100: automatic synthesis of a whole process from a reaction list involves sharing of intermediates across branches.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Smallest starting-material set with V-195: mapping a reaction network from a minimal stock of reagents.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Petri net reachability with V-195: reachability bounds on a reaction network found automatically with stated confidence.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,"Deprotection order as a graph with V-208: a chemistry programming language that checks, before any chemical is touched, that a procedure's removal order is valid."
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Rule-based network classification with V-579: backward from a target to precursors needs the complexity picture for rule-generated networks.
+CHEM.synthesis.synthesis-planning-and-retrosynthesis,Template matching tractability with V-209: why a planner can afford thousands of rules per step.
 COMP.ai,muP learning-rate transfer with V-216: a proved width limit is a start on a training run that does not diverge with no per-model sweeps.
 COMP.ai,Finite-size hyperparameter transfer (open) with V-216: exactly what is missing for a rule instead of a sweep.
 COMP.ai,Curvature-penalised flow with V-216: explains loss spikes through curvature growth (progressive sharpening); a bound would give a stability rule.
