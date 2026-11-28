@@ -4,7 +4,7 @@
 Theory in nanoscience comes in a few families. (1) Models of programmed self-assembly: tiles that stick by matching glue (the abstract tile assembly model and its relatives), with theorems on which shapes can be built, with how many tile types, how fast, and with what error. (2) Molecular computation: chemical reaction networks and strand-displacement circuits, with theorems on what they compute, how fast, and how they behave whatever the rate constants. (3) Design rules for what to build from: how many component types are needed, when a target is the unique lowest-energy state, how to route a DNA scaffold strand through a shape. (4) Limits on molecular machines from non-equilibrium thermodynamics (precision, speed and fuel cost). (5) Growth and coarsening of nanoparticles (population balance, Ostwald ripening), where the rigorous theory is thin. (6) Mathematics of two-dimensional materials (twisted bilayer graphene, bipartite-lattice magnetism). (7) Defect-tolerant layout theory for unreliable nano-switches and nanotubes. Existing result leaves already cover: tile counts for n-by-n squares (RP-314, RP-173, RP-242, RP-076), intrinsic universality of tile assembly (RP-077), reaction networks computing and compiling to DNA (RP-078), deficiency-zero theorem (RP-335), coupled-chain assembly (T-P06). I do not repeat those.
 
 ## Sources
-All pages that were reachable only as web-search summaries. Direct page reads failed: the session's network blocks arxiv.org, ar5iv, Wikipedia, pubs.rsc.org, PubMed Central and others (DNS or proxy refusal), so no page was read in full. Details marked "from memory" were not checked against a source.
+S1 to S8 are web-search summaries only (page reads were blocked when they were made). After page access opened, I read the abstract pages S9 to S12 and corrected four leaves; no page was read in full. Details marked "from memory" were not checked.
 - S1 | search: temperature-1 tile assembly, surveys | read in full: no | summary of the temperature-1 universality question, pumpability conjecture, 2024 paper on temperature-1 squares | new leaves: 2
 - S2 | search: reaction networks and leaks in strand displacement | read in full: no | leakless designs (Phillips and Yin 2015), modular verification, leak as a theory object, impossibility results in Johnson's 2020 thesis | new leaves: 3
 - S3 | search: patchy particle design rules | read in full: no | Hormoz and Brenner local rules, satisfiability-based inverse design (Romano, Russo, Sulc), proofreading for colloids | new leaves: 3
@@ -13,6 +13,10 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 - S6 | search: molecular motor efficiency bounds | read in full: no | efficiency bound from the thermodynamic uncertainty relation, catenane motor precision | new leaves: 2
 - S7 | search: nanoparticle size focusing | read in full: no | LaMer burst nucleation qualitative, Lifshitz-Slyozov-Wagner theory predicts narrower than observed | new leaves: 2
 - S8 | search: DNA origami scaffold routing complexity | read in full: no | Eulerian circuits with turning costs, reporter strand theorem, RNA wireframe routing NP-hard | new leaves: 2
+- S9 | https://arxiv.org/abs/2408.06241 (Furcy and Summers 2024) | read in full: abstract only | temperature-1 squares with order log N plus log of one over delta tile types | new leaves: 0 (corrects a leaf)
+- S10 | https://arxiv.org/abs/1706.09937 (Alistarh et al. 2017) | read in full: abstract only | robust detection under leak reactions | new leaves: 0 (corrects a leaf)
+- S11 | https://arxiv.org/abs/1309.4662 (Ellis-Monaghan et al. 2014) | read in full: abstract only | scaffold routing hardness | new leaves: 0 (corrects a leaf)
+- S12 | https://arxiv.org/abs/2104.06499 (Watson and Luskin 2021) | read in full: abstract only | first magic angle existence proof | new leaves: 0 (corrects a leaf)
 
 ## Result leaves
 ### R: Temperature-1 universality: it is not known whether tile assembly in which a single matching glue suffices to attach a tile (no cooperation between two glues) can carry out arbitrary computation; for deterministic planar systems the conjecture is that it cannot.
@@ -24,14 +28,14 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 - mark: in source
 - source: S1
 
-### R: At temperature 1, a square of side n can be built with fewer tile types using sequences of non-deterministic choices (2024 result), and temperature-1 deterministic constructions in three dimensions can build n-by-n squares with a number of tile types far below n.
+### R: At temperature 1, in the probabilistic tile model (attaching tiles drawn uniformly at random with replacement), for every N and every error probability delta there is a tile set of size order log N plus log of one over delta that builds an N-by-N square with probability at least one minus delta; a framework ("sequential non-determinism") reduces the correctness probability of such systems to a finite product of attachment probabilities.
 - topic: CHEM.nano.dna-nanotechnology-and-algorithmic-self
 - status: partial
-- detail: A 2024 paper on sequential non-determinism reports efficient temperature-1 squares; 3D temperature-1 results (Cook, Fu, Schweller 2011) show a strict gain from the third dimension. Exact tile counts not checked.
+- detail: Furcy and Summers (2024, arXiv 2408.06241; abstract read), improving on the earlier probabilistic temperature-1 bound of Chandran, Gopalkrishnan, Reif (2012). Three-dimensional temperature-1 results (Cook, Fu, Schweller 2011, from memory) show a gain from the third dimension. Whether this gives a way around the cooperation barrier for computation is open.
 - type: construction with proved tile count
 - used: not used outside the field
 - mark: in source
-- source: S1
+- source: S9
 
 ### R: Staged assembly: with a constant number of glue types, any shape of n pixels can be built if tiles are added in separate stages from separate bins, with the number of bins and stages traded against the number of glues.
 - topic: CHEM.nano.dna-nanotechnology-and-algorithmic-self
@@ -81,11 +85,11 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 ### R: Scaffold routing for DNA origami: choosing the path of the long scaffold strand through a target is an Eulerian circuit problem with turning costs; it is intractable when the graph has degree 8 but polynomial for some classes of 4-regular graphs; and every connected graph can be given a single strand that passes along each edge twice (every wireframe shape has a routing).
 - topic: CHEM.nano.dna-nanotechnology-and-algorithmic-self
 - status: proven
-- detail: Ellis-Monaghan, McDowell, Moffatt, Pangborn (2014); Ellingham and Ellis-Monaghan (2017) for the reporter strand theorem; a 2025 paper shows a related minimisation for RNA wireframes is NP-complete in general. Benson et al. (2015) built meshes by this route.
+- detail: Ellis-Monaghan, McDowell, Moffatt, Pangborn (2014, abstract read): NP-hard by reduction from 3-satisfiability, convertible to a travelling salesman problem, intractable already at maximum degree 8, polynomial for 4-regular plane graphs when the circuit must follow faces; Ellingham and Ellis-Monaghan (2017) for the reporter strand theorem; a 2025 paper shows a related minimisation for RNA wireframes is NP-complete in general. Benson et al. (2015) built meshes by this route.
 - type: existence plus algorithm plus hardness
 - used: automated wireframe origami design software
 - mark: in source
-- source: S8
+- source: S11
 
 ### R: Designing a nucleic acid strand so that a stated secondary structure is its unique minimum-energy fold is computationally hard in simple energy models, and easy in restricted classes; no general certificate of uniqueness for a multi-strand design with competing complexes is known.
 - topic: CHEM.nano.dna-nanotechnology-and-algorithmic-self
@@ -126,11 +130,11 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 ### R: Flat-band magic angles in the chiral model of twisted bilayer graphene: the set of magic angle parameters is discrete and described by the spectrum of a compact operator; at least one real magic value (between about 0.57 and 0.61 in model units) exists, shown with computer assistance; bands squeeze exponentially as the twist decreases.
 - topic: CHEM.nano.two-dimensional-materials
 - status: partial
-- detail: Becker, Embree, Wittsten, Zworski (2020-22) for spectral characterisation and exponential squeezing; Watson and Luskin (2021) for existence of the first magic angle. Open: a closed description of all magic angles and whether infinitely many are real; the full Bistritzer-MacDonald model is covered mostly by numerics.
+- detail: Becker, Embree, Wittsten, Zworski (2020-22) for spectral characterisation and exponential squeezing; Watson and Luskin (2021, abstract read): the proof projects the model onto an 80-by-80 matrix and checks two degree-18 polynomials with rigorous round-off bounds, giving a zero of the Fermi velocity between 0.57 and 0.61 (Tarnopolsky, Kruchkov, Vishwanath estimate 0.586). Open: a closed description of all magic angles and whether infinitely many are real; the full Bistritzer-MacDonald model is covered mostly by numerics.
 - type: spectral characterisation with computer-assisted proof
 - used: guides twist-angle choice in devices
 - mark: in source
-- source: S4
+- source: S12
 
 ### R: Lieb's theorem on bipartite lattices: for the repulsive Hubbard model at half filling on a bipartite lattice with A and B sublattices, the ground state has total spin |A minus B| divided by 2; this fixes the magnetism of designed graphene fragments and nanoribbons by counting atoms.
 - topic: CHEM.nano.two-dimensional-materials
@@ -207,11 +211,11 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 ### R: Leaks are unavoidable and can be bounded: any catalytic reaction X + Y gives X + Z must be accompanied by a slower leak reaction Y gives Z; questions are which computations stay correct in the presence of such leaks; and for strand-displacement implementations, leakless gate designs exist for Boolean logic and some reaction networks, while no general implementation limited to two strands per complex can exist.
 - topic: CHEM.nano.molecular-programming-and-chemical-react
 - status: partial
-- detail: Phillips and Yin (2015) leakless gates; Thachuk, Winfree, Soloveichik (2015) for leak modelling; Johnson (2020) thesis for impossibility. Full leak-robust compilation of arbitrary networks is open.
+- detail: Phillips and Yin (2015) leakless gates; Alistarh, Dudek, Kosowski, Soloveichik, Uznanski (2017, arXiv 1706.09937, abstract read) give a "robust detection" algorithm for logarithmic-time single-molecule detection in population protocols and prove it robust to a general leak model; Johnson (2020) thesis for impossibility. Full leak-robust compilation of arbitrary networks is open.
 - type: impossibility and construction for faulty chemistry
 - used: design of DNA circuits
 - mark: in source
-- source: S2
+- source: S10
 
 ### R: Modular verification: DNA strand-displacement encodings of reaction networks (two- and four-domain schemes) can be proved correct reaction by reaction, using serializability, including with unlimited helper species.
 - topic: CHEM.nano.molecular-programming-and-chemical-react
@@ -289,4 +293,4 @@ All pages that were reachable only as web-search summaries. Direct page reads fa
 Most transferable: the classification of what rate-independent reaction networks can compute, absolute concentration robustness, and the error-correcting construction idea (redundant blocks give a power-law drop in error) which looks like threshold theorems elsewhere. Defect-tolerance results for crossbars and nanotubes are small but directly usable constructions. The weakest area is nanoparticle synthesis, where almost nothing rigorous exists and an exact theorem would be new. Patchy particle design has computer methods but no uniqueness certificate; that gap is precisely stated and machine-checkable on small cases.
 
 ## Not covered
-Page reads were blocked, so nothing was verified against full texts and some attributions and exponents are from memory. Not searched: nanofabrication beyond lithography (nanoimprint, probe writing) in depth, 2D materials beyond twisted bilayer graphene, molecular machine mechanics beyond thermodynamic bounds, atomically precise manufacturing mechanosynthesis theory. Eight searches were made (limit not exceeded); two were wasted on unreachable pages.
+No full text was read (four abstracts after access opened); attributions and exponents marked from memory are unchecked. Not searched: nanofabrication beyond lithography (nanoimprint, probe writing) in depth, 2D materials beyond twisted bilayer graphene, molecular machine mechanics beyond thermodynamic bounds, atomically precise manufacturing mechanosynthesis theory. Eight searches were made (limit not exceeded); two were wasted on unreachable pages.

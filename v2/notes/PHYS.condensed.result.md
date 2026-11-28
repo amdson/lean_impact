@@ -4,7 +4,7 @@
 Condensed matter theory produces mathematical results of these kinds. (1) Exact or rigorous results about models of materials: ground-state theorems (Lieb, Nagaoka, Tasaki), no-go theorems (Mermin-Wagner, Lieb-Schultz-Mattis), and rigorous derivations of effective theories from microscopic ones (Ginzburg-Landau from the BCS model of superconductors). (2) Classification theorems: which gapped phases exist, with what invariants (ten-fold way, symmetry-protected phases in one dimension, quantisation of Hall conductance). (3) Complexity and algorithm results: which models are easy or hard to simulate or optimise (sign problem, planar versus non-planar Ising, spin-glass optimisation, quantum Gibbs sampling). (4) Designed-system results: quantum codes with finite-temperature memory, models built to have a chosen ground state. (5) Analysis of continuum models: micromagnetic energies, skyrmion existence, drift-diffusion equations for semiconductors. Existing leaves already cover: area law in one dimension, Lieb-Robinson bound, undecidable gap and Knabe criterion, Pirogov-Sinai theory, critical temperature of the two-dimensional Ising model, percolation leaves, Glauber dynamics speed (hard-core), Fibonacci anyon universality, homotopy classification of defects, the Hubbard ground state question (RP-240) and the sign problem cure class (D-D5). I do not repeat those.
 
 ## Sources
-All through web-search summaries only. Direct page reads failed because the session's network blocks arxiv.org, Wikipedia, journals and other hosts, so no page was read in full. Statements marked "from memory" were not checked.
+S1 to S8 are web-search summaries only (page reads were blocked then). After page access opened I read the abstract pages S9 to S12 and corrected four leaves; no page was read in full. Statements marked "from memory" were not checked.
 - S1 | search: rigorous BCS theory | read in full: no | critical temperature criterion, weak coupling, Ginzburg-Landau derivation, review (Hainzl and Seiringer 2015) | new leaves: 2
 - S2 | search: Hall conductance quantisation | read in full: no | Hastings-Michalakis, Bachmann et al., invertible phases (Kapustin-Sopenko) | new leaves: 2
 - S3 | search: sign problem complexity | read in full: no | stoquastic Hamiltonians, curing the sign problem is NP-complete in simple classes (Marvian, Lidar, Hen) | new leaves: 1
@@ -13,6 +13,10 @@ All through web-search summaries only. Direct page reads failed because the sess
 - S6 | search: ten-fold way and K-theory | read in full: no | Kitaev periodic table, Thiang, disordered classification, Graf-Porta | new leaves: 1
 - S7 | search: bounds on superconducting critical temperature | read in full: no | rigorous Eliashberg bounds (Kiessling and collaborators), explicit bounds, violation of old heuristic | new leaves: 1
 - S8 | search: chiral skyrmion existence | read in full: no | Muratov and collaborators on minimisers, 2025 threshold preprint | new leaves: 1
+- S9 | https://arxiv.org/abs/2409.00532 (Kiessling, Altshuler, Yuzbashyan) | read in full: abstract only | rigorous Eliashberg Tc bounds | new leaves: 0 (corrects a leaf)
+- S10 | https://arxiv.org/abs/1306.1258 (Hastings and Michalakis) | read in full: abstract only | Hall conductance quantisation | new leaves: 0 (corrects a leaf)
+- S11 | https://arxiv.org/abs/1802.03408 (Marvian, Lidar, Hen) | read in full: abstract only | complexity of curing the sign problem | new leaves: 0 (corrects a leaf)
+- S12 | https://arxiv.org/abs/2411.04885 (Rouzé, França, Alhambra) | read in full: abstract only | rapid mixing of high-temperature quantum Gibbs samplers | new leaves: 0 (corrects a leaf)
 
 ## Result leaves
 ### R: BCS gap equation criterion: for a pair interaction the nonlinear BCS gap equation has a nonzero solution exactly when a certain linear operator, depending on temperature, has a negative eigenvalue; this defines a critical temperature, which for weak attractive coupling is nonzero and exponentially small in the coupling.
@@ -36,11 +40,11 @@ All through web-search summaries only. Direct page reads failed because the sess
 ### R: Upper bounds on the superconducting critical temperature: in Eliashberg theory (electrons coupled to bosons) a critical temperature exists at large coupling and rigorous upper and lower bounds with the known large-coupling scaling are proven; explicit bounds such as Tc below 0.18 times the square root of coupling times mean squared phonon frequency are stated, and a long-used heuristic limit is violated by a hydride at 190 kelvin.
 - topic: PHYS.condensed.superconductivity
 - status: partial
-- detail: Kiessling and collaborators (2024), not optimal bounds; explicit bounds from a 2024 preprint rest on modelling choices. A sharp provable limit on Tc for phonon pairing in terms of material parameters is open.
+- detail: Kiessling, Altshuler, Yuzbashyan (2024, arXiv 2409.00532, abstract read): the stability boundary is given by a variational principle, coupling equals one over the largest eigenvalue of a compact self-adjoint operator; for large coupling a critical temperature exists, a sequence of lower bounds converges to it, and an upper bound matches the known asymptotic form; bounds are not optimal; explicit bounds from a 2024 preprint rest on modelling choices. A sharp provable limit on Tc for phonon pairing in terms of material parameters is open.
 - type: universal bound
 - used: screening of candidate hydrides
 - mark: in source
-- source: S7
+- source: S9
 
 ### R: Critical-state (Bean) model of hard superconductors: the magnetisation of a superconductor with a current density capped at the critical value is the solution of a variational inequality, which is well posed with a unique solution and computable by methods with convergence proofs; a guarantee of the peak temperature reached in a quench (sudden loss of superconductivity) in a wound coil is not known.
 - topic: PHYS.condensed.superconductivity
@@ -108,11 +112,11 @@ All through web-search summaries only. Direct page reads failed because the sess
 ### R: Quantisation of Hall conductance: for a gapped interacting electron system on a two-dimensional lattice the Hall conductance is an integer multiple of e squared over h, up to exponentially small corrections; the same method proves anyonic excitations in states with fractional conductance.
 - topic: PHYS.condensed.topological-and-strongly-correlated-matt
 - status: proven
-- detail: Hastings and Michalakis (2015); short proof by Bachmann, Bols, De Roeck, Fraas (2018) assuming gap under flux threading; extension to any invertible gapped phase is suggested by Kapustin and Sopenko (2020) and not complete.
+- detail: Hastings and Michalakis (2015, arXiv 1306.1258, abstract read): unique ground state on a torus with conserved local charge, quasi-adiabatic flux insertion, no averaging assumption; the fractional case needs an extra topological-order assumption on the degenerate ground space; short proof by Bachmann, Bols, De Roeck, Fraas (2018) assuming gap under flux threading; extension to any invertible gapped phase is suggested by Kapustin and Sopenko (2020) and not complete.
 - type: integrality theorem
 - used: resistance standards
 - mark: in source
-- source: S2
+- source: S10
 
 ### R: Ten-fold way: gapped phases of non-interacting fermions in the ten symmetry classes are classified by K-theory groups with period-eight dependence on dimension; bulk-edge correspondence is proven in several classes (for example two-dimensional time-reversal class by Graf and Porta) but not in all ten, and not with disorder in general.
 - topic: PHYS.condensed.topological-and-strongly-correlated-matt
@@ -153,20 +157,20 @@ All through web-search summaries only. Direct page reads failed because the sess
 ### R: Complexity of the sign problem: finding a basis change that removes the sign problem is NP-complete even for simple classes of transformations; the stoquastic local Hamiltonian problem is complete for a class (StoqMA) between classical randomised and quantum verification; stoquasticity is not necessary for avoiding the sign problem.
 - topic: PHYS.condensed.topological-and-strongly-correlated-matt
 - status: proven
-- detail: Marvian, Lidar, Hen (2019); Bravyi, Divincenzo, Oliveira, Terhal (2008) for StoqMA. The fermionic Hubbard model at finite doping is not known to be stoquastic in any basis; no hardness proof for it either.
+- detail: Marvian, Lidar, Hen (2019, abstract read: NP-complete when the basis change is a single-qubit Clifford element or a single-qubit orthogonal matrix); Bravyi, Divincenzo, Oliveira, Terhal (2008) for StoqMA. The fermionic Hubbard model at finite doping is not known to be stoquastic in any basis; no hardness proof for it either.
 - type: hardness boundary
 - used: decides which Monte Carlo methods are worth trying
 - mark: in source
-- source: S3
+- source: S11
 
 ### R: Quantum Gibbs sampling at high temperature: above a constant temperature the Gibbs state of a local Hamiltonian on a lattice is separable (unentangled mixture) and a local dissipative evolution reaches it in time logarithmic in system size, giving efficient preparation; for fermions with bounded interaction degree the Gibbs state is a mixture of Gaussian states, which gives classical sampling.
 - topic: PHYS.condensed.statistical-mechanics-and-phase-transiti
 - status: proven
-- detail: Rouzé, França, Alhambra (2024); Bakshi, Liu, Moitra, Tang (2024); Hahn et al. (2025) for local circuits; Ramkumar et al. (2025) for fermionic Gaussian mixtures. Low-temperature rapid mixing is open and is expected to fail for topologically ordered phases.
+- detail: Rouzé, França, Alhambra (arXiv 2411.04885, abstract read; published Phys. Rev. Lett. 2026): the dissipative evolution reaches the Gibbs state in time logarithmic in system size for any Hamiltonian obeying a Lieb-Robinson bound, including long-range, and improves partition-function estimation at high temperature; Bakshi et al. (2024, author list from memory); Hahn et al. (2025) for local circuits; Ramkumar et al. (2025) for fermionic Gaussian mixtures. Low-temperature rapid mixing is open and is expected to fail for topologically ordered phases.
 - type: threshold temperature for efficient simulation
 - used: quantum simulation algorithms
 - mark: in source
-- source: S4
+- source: S12
 
 ### R: Parisi formula: the free energy per spin of the Sherrington-Kirkpatrick spin glass equals the variational Parisi formula; ultrametric structure of overlaps is proven; there are polynomial-time algorithms reaching the optimum of the model's energy, up to a small error, assuming the model has full replica symmetry breaking, and optimisation beyond a threshold is blocked by the overlap gap property for stable algorithms.
 - topic: PHYS.condensed.statistical-mechanics-and-phase-transiti
@@ -262,4 +266,4 @@ All through web-search summaries only. Direct page reads failed because the sess
 Most transferable are the types: "analytic property gives algorithm" (zero-free regions), "tractability boundary" (planar versus non-planar, sign-curing hardness) and "threshold temperature below which random errors are tolerated" (surface code, random-bond Ising). The rigorous results on high-temperature quantum Gibbs states are recent and sharp and may reach quantum simulation of materials. Open and precisely stated targets: skyrmion energy barrier, finite-temperature quantum memory in three dimensions, a certified topological-phase test, and a proved Tc ceiling.
 
 ## Not covered
-Page reads were blocked, so no leaf was checked against a full text. Not searched: semiconductor physics beyond one memory-based leaf (no search was made on it), spintronics devices (spin transport theory), strongly correlated simulation methods such as tensor networks beyond the one-dimensional area law (MSC-82 and QMS-02 are not visited), fractional quantum Hall state rigorous results (Laughlin state proofs), and Eliashberg theory beyond bounds. Eight searches made.
+No leaf was checked against a full text (four abstracts only). Not searched: semiconductor physics beyond one memory-based leaf (no search was made on it), spintronics devices (spin transport theory), strongly correlated simulation methods such as tensor networks beyond the one-dimensional area law (MSC-82 and QMS-02 are not visited), fractional quantum Hall state rigorous results (Laughlin state proofs), and Eliashberg theory beyond bounds. Eight searches made.
