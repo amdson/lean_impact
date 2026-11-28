@@ -398,6 +398,18 @@ CHEM.soft.colloids-and-suspensions,Depletion exactness with V-050: exact pair po
 CHEM.soft.colloids-and-suspensions,Stokes mobility positivity with V-266: microfluidic circuits compiled from an assay rely on well-posed particle transport simulation.
 CHEM.soft.colloids-and-suspensions,Jeffery and Bretherton orbits with V-054: shape-aware routing and sorting of particles in flows.
 CHEM.soft.colloids-and-suspensions,Smoluchowski gelation leaf with V-051: aggregation threshold knowledge bounds yield of finite assemblies.
+CHEM.soft.polymer-physics-and-rheology,Rouse modes on trees (Kirchhoff index) with V-046: sequence and architecture to property map starts with an exact viscosity formula for unentangled branched molecules
+CHEM.soft.polymer-physics-and-rheology,Rouse modes on trees with V-629: graph invariants for unentangled tail of the predicted branched-melt response
+CHEM.soft.polymer-physics-and-rheology,Double-reptation inversion with V-841: machine-readable polymer records need a molecular-weight distribution recoverable from rheology
+CHEM.soft.polymer-physics-and-rheology,Convective constraint release stability criterion with V-045: the monotonic-flow-curve condition is the stability part of a thermodynamically consistent flow law
+CHEM.soft.polymer-physics-and-rheology,"Hierarchical relaxation algorithms (BoB, TMA) with V-629: the recipe-to-flow predictor, which still needs fixed branch-point friction"
+CHEM.soft.polymer-physics-and-rheology,"Considere criterion with V-095: necking condition constrains stable drawing and film blowing, a processing guarantee from a design model"
+CHEM.soft.polymer-physics-and-rheology,Architecture inverse design with V-049: design of chain architecture for target rheology parallels design for target morphology
+CHEM.soft.polymer-physics-and-rheology,Multi-chain slip-spring with V-095: warpage prediction from molecular weight already shown; a proved version gives property guarantees
+CHEM.soft.polymer-physics-and-rheology,Sticky Rouse and vitrimer theory with V-599: transient networks that store and return work
+CHEM.soft.polymer-physics-and-rheology,Ring-polymer threading invariant with V-054: defect-line topology in liquid crystals needs the same entanglement-without-linking-number tool
+CHEM.soft.polymer-physics-and-rheology,Phantom network modulus with V-055: stiffness-from-structure rule for gels
+CHEM.soft.polymer-physics-and-rheology,Coil-stretch transition with V-089: polymer-containing flow models with controlled error
 CHEM.soft,Markov chain copolymerisation with V-047: bound on sequence drift in one-pot copolymerisation.
 CHEM.soft,Truncation closure with V-046: sequence-exact polymers with a sequence-to-property map.
 CHEM.soft,Batch drift leaf with V-047: feed schedule with proved sequence control.

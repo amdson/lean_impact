@@ -137,3 +137,9 @@ One line per session, appended.
 - Imported the value pass on alloys, ceramics, composites, green chemistry, calibration and gels (63 leaves). The worker rates most of this lane weaker: obstacles are largely experiment, data or physics, and several leaves are from memory.
 - Design-type leaves it singles out: a control law holding uniform temperature in fast sintering (runaway is thermal, not electrical); mixture decomposition with proved uniqueness under realistic shifts; instrument data designed to stay trilinear so unknown interferents do not matter; a route planner scoring life-cycle footprint during search.
 - Last lane started: results for polymer physics, recycling, nanoparticle synthesis, two-dimensional materials, polymer sequence control and liquid crystals.
+
+## 28 November 2026: chemistry sweep, wave 4 (soft-matter and nanoparticle values)
+
+- Imported the value pass on polymer physics, polymer recycling, nanoparticle synthesis and block copolymers (39 leaves).
+- Worker's strongest leaves, unchecked: a certificate that a wanted block-copolymer pattern beats every competing pattern in a given guide, and a guide and anneal plan with no kinetic traps; a monomer feed schedule computed to give a chosen nanoparticle size distribution; a certificate that a scattering pattern means one atomic structure; a calculator for the temperature above which any candidate polymer falls back to monomer.
+- Two sweep lanes still running: mixed-topic results, soft-matter and nanoscience results.

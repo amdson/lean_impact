@@ -263,9 +263,9 @@ CHEM.analytical.chemical-sensors,CHEM.analytical,Chemical sensors,3,queued,,,22,
 CHEM.analytical.chemometrics-and-calibration,CHEM.analytical,Chemometrics and calibration,3,queued,,,2,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.analytical.microscopy-and-single-molecule-methods,CHEM.analytical,Microscopy and single-molecule methods,3,queued,,,25,9,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft,CHEM,Polymers and soft matter,2,queued,,6,0,0,2026-11-27,value pass only: notes/CHEM.soft.value.md
-CHEM.soft.polymer-physics-and-rheology,CHEM.soft,Polymer physics and rheology,3,queued,,,5,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.soft.polymer-physics-and-rheology,CHEM.soft,Polymer physics and rheology,3,queued,,,30,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.polymer-synthesis-and-sequence-control,CHEM.soft,Polymer synthesis and sequence control,3,queued,,,5,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.soft.block-copolymers-and-directed-self-assem,CHEM.soft,Block copolymers and directed self-assembly,3,queued,,,17,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.soft.block-copolymers-and-directed-self-assem,CHEM.soft,Block copolymers and directed self-assembly,3,queued,,,17,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.colloids-and-suspensions,CHEM.soft,Colloids and suspensions,3,queued,,,19,16,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.liquid-crystals,CHEM.soft,Liquid crystals,3,queued,,,7,10,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.gels-foams-and-emulsions,CHEM.soft,"Gels, foams and emulsions",3,queued,,,4,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
