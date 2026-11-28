@@ -150,3 +150,9 @@ One line per session, appended.
 - Relaunched one Sonnet worker for the three missing result notes (gels, polymer sequence control, liquid crystals).
 - Totals: 1,333 value leaves, 2,756 result leaves, 1,515 link hints. The chemistry sweep added about 350 value leaves and 610 result leaves.
 - Started the patch run the owner asked for: two Opus workers, waves of five patches each, all four forms (seeded wide, two-note, random wide, same-topic pairs), chemistry first. Patch numbers from 32.
+
+## 28 November 2026: chemistry sweep complete
+
+- Imported the last three result notes (gels, polymer sequence control, liquid crystals): 64 result leaves. Totals: 1,333 value leaves, 2,820 result leaves.
+- Remark on L-167 (weakened: arbitrary chain-length distributions were built in a flow reactor in 2020) and on V-830.
+- Worker's findings, unchecked: a paste stops flowing exactly when the pressure gradient is below the yield stress times a geometric constant of the channel cross-section; the fewest joins needed to build a sequence equals the smallest-grammar problem (a 2026 proof); the standard liquid-crystal energy may have no minimiser for some constants.

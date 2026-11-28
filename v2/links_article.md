@@ -592,7 +592,7 @@ Each link pairs a capability that does not work yet with the mathematical result
 - Stops it: in practice termination and transfer reactions; heat and mixing in the reactor; I did not find a source that states them (own)
 - Target: A feed programme for a prescribed chain-length distribution, and a characterisation of the distributions no feed programme can reach in a given mechanism; the same for the joint length-and-composition distribution of a copolymer.
 - Result leaf (open): For a stated polymerisation mechanism, characterise the chain-length distributions reachable by any admissible feed and temperature programme (the reachable set of the population-balance system), prove the sharp lower bound on achievable width, and give an ...
-- Screen: search: Control engineering exists, the characterisation does not: time-optimal feed profiles were computed and tested, a 2024 method shapes the distribution through its moments while stating that the target is ...
+- Check: Weakened: Walsh and coauthors (Nature Communications, 2020) already built arbitrary chain-length distributions in a computer-controlled flow reactor. What remains open is the resolution limit and chemistries where chains do not stay alive.
 - Grade: **maybe, proposed by patch worker E (Opus), patch 21**
 
 **L-168. A director pattern in an elastomer sheet whose actuated shape is unique, stable and as sharp as predicted** (`V-830` with `T-P67`)

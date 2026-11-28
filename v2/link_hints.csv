@@ -450,6 +450,41 @@ CHEM.soft.colloids-and-suspensions,Depletion exactness with V-050: exact pair po
 CHEM.soft.colloids-and-suspensions,Stokes mobility positivity with V-266: microfluidic circuits compiled from an assay rely on well-posed particle transport simulation.
 CHEM.soft.colloids-and-suspensions,Jeffery and Bretherton orbits with V-054: shape-aware routing and sorting of particles in flows.
 CHEM.soft.colloids-and-suspensions,Smoluchowski gelation leaf with V-051: aggregation threshold knowledge bounds yield of finite assemblies.
+CHEM.soft.gels-foams-and-emulsions,"Trapped-species lock-in criterion with V-1338: gives the stated droplet-size-for-years goal a closed condition; the open part (several oils, micelles) is the stated obstacle"
+CHEM.soft.gels-foams-and-emulsions,Bimodal split below lock-in with V-1338: a testable prediction of the failure mode
+CHEM.soft.gels-foams-and-emulsions,Mosolov-Miasnikov Cheeger criterion with V-1337: printing sag and spread of a yield-stress paste is a stopping problem; the exact criterion gives a no-sag condition for a duct-like or filament geometry
+CHEM.soft.gels-foams-and-emulsions,Open constitutive law for yield-stress pastes with V-1336: names the four facts a flow law must fit
+CHEM.soft.gels-foams-and-emulsions,Open constitutive law for yield-stress pastes with V-045: same thermodynamic-admissibility question for polymer melts
+CHEM.soft.gels-foams-and-emulsions,Lake-Thomas threshold and crystalline domains with V-1335: gives the single-layer estimate and the missing law
+CHEM.soft.gels-foams-and-emulsions,Optimal patterning of reinforced regions with V-1335: a topology optimisation with fracture constraint
+CHEM.soft.gels-foams-and-emulsions,"Exact 2D rigidity percolation (Laman, pebble game) with V-055: the exact stiffness-onset tool for network gels"
+CHEM.soft.gels-foams-and-emulsions,Stiffness bounds attained by constructions with V-359: the catalogue-of-stiffness idea is the same bound-plus-construction logic
+CHEM.soft.gels-foams-and-emulsions,Stiffness bounds attained by constructions with V-020: Hashin-Shtrikman-attaining lattices
+CHEM.soft.gels-foams-and-emulsions,Coalescence-time distribution theory with V-1334: replaces a large fire test by a film lifetime law (partial)
+CHEM.soft.gels-foams-and-emulsions,Thin-film rupture with V-1332: film rupture under fuel contact is the stability step of the foam layer
+CHEM.soft.gels-foams-and-emulsions,Surfactant synergy and drainage-equation limits with V-1333: the drainage equation's mobility parameter is where a surfactant pair would enter
+CHEM.soft.gels-foams-and-emulsions,Double bubble theorems with V-055: geometry of foam microstructure at the smallest clusters
+CHEM.soft.gels-foams-and-emulsions,Open percolation exponents with V-1339: gel-network design of aerogels needs gel-point scaling
+CHEM.soft.liquid-crystals,Order reconstruction on squares and polygons with V-835: defect-free layers in a bistable ferroelectric or nematic cell need a stable-state classification
+CHEM.soft.liquid-crystals,Freedericksz threshold with V-832: threshold and driving voltage of the blue-phase mode versus conventional modes
+CHEM.soft.liquid-crystals,Nematic equilibria on triangles with V-054: designing defect layouts in confined cells needs a count and classification of equilibria
+CHEM.soft.liquid-crystals,Cone construction for elastomer sheets with V-053: the exact forward part of exact inverse design
+CHEM.soft.liquid-crystals,Cone construction for elastomer sheets with V-830: the metric-compatibility theory is the geometric core; shape selection is the missing piece
+CHEM.soft.liquid-crystals,Shape selection for programmed sheets with V-830: names the missing energy-minimisation theorem
+CHEM.soft.liquid-crystals,Inverse design state of the art with V-628: thick elastomers actuating with no leftover stress need the inverse step in three dimensions
+CHEM.soft.liquid-crystals,"Splay-bend vector across flexoelectricity, elastomers and active matter with V-833: the vector is the common input of a predictive model of electrokinetics"
+CHEM.soft.liquid-crystals,Directron description gap with V-833: names the missing model
+CHEM.soft.liquid-crystals,Defect reachable sets with V-829: the stated reachability and guarantee goal
+CHEM.soft.liquid-crystals,Robustness of defect control with V-829: the open guarantee against delay and blur
+CHEM.soft.liquid-crystals,"Reachable-set theory with V-054: steering defects to trap, route or sort particles uses the same control problem"
+CHEM.soft.liquid-crystals,Molecular-recipe-to-response bound with V-831: the stress-strain trade-off is a bound waiting to be stated
+CHEM.soft.liquid-crystals,Soft elasticity by relaxation with V-831: stripe-domain relaxation explains slow actuators and sets a time scale
+CHEM.soft.liquid-crystals,Pancharatnam-Berry phase optics with V-989: a per-pixel phase writer; the same exact mapping on a nanostructured pixel
+CHEM.soft.liquid-crystals,Pancharatnam-Berry phase optics with V-022: a tolerance statement for the written phase is the natural missing piece
+CHEM.soft.liquid-crystals,Pancharatnam achromatic stacking and composite pulses with RP-1736: the same design mathematics in a different field
+CHEM.soft.liquid-crystals,Smectic parallel-surface geometry with V-054: layered fluids with designed singular sets as a template for trapping
+CHEM.soft.liquid-crystals,Elastomer light-switch actuators with V-606 and V-532: shape from director plus a new photo-switch needs the same metric theory
+CHEM.soft.liquid-crystals,Existence of minimisers for the physical energy with V-053: any inverse design uses the energy that may lack a minimiser when elastic constants are unequal
 CHEM.soft.polymer-physics-and-rheology,Rouse modes on trees (Kirchhoff index) with V-046: sequence and architecture to property map starts with an exact viscosity formula for unentangled branched molecules
 CHEM.soft.polymer-physics-and-rheology,Rouse modes on trees with V-629: graph invariants for unentangled tail of the predicted branched-melt response
 CHEM.soft.polymer-physics-and-rheology,Double-reptation inversion with V-841: machine-readable polymer records need a molecular-weight distribution recoverable from rheology
@@ -473,6 +508,25 @@ CHEM.soft.polymer-recycling-and-degradation,Minimal trigger density with V-047: 
 CHEM.soft.polymer-recycling-and-degradation,"Semi-crystalline enzymatic model with V-095: processing history (quench rate, nucleating additives) sets the recyclability of a part"
 CHEM.soft.polymer-recycling-and-degradation,Equilibrium step-growth with condensate with V-842: autonomous polymer synthesis needs the same chain-length-from-stoichiometry law in reverse
 CHEM.soft.polymer-recycling-and-degradation,Jacobson-Stockmayer ring-chain with V-630: macrocycle routes broaden the set of polymers recyclable without monomer recovery
+CHEM.soft.polymer-synthesis-and-sequence-control,Assembly index equals smallest grammar with V-837: the fewest-steps-and-separations question for any length and irregular sequence is this problem
+CHEM.soft.polymer-synthesis-and-sequence-control,Assembly index equals smallest grammar with V-844: planning of any sequence-defined build uses it
+CHEM.soft.polymer-synthesis-and-sequence-control,Assembly index equals smallest grammar with V-038: reliable build sequence for atomically precise manufacture has the same constructive-complexity structure
+CHEM.soft.polymer-synthesis-and-sequence-control,Depth of the build graph with V-838: a no-protecting-group one-unit-at-a-time route has depth n; convergent routes cut it
+CHEM.soft.polymer-synthesis-and-sequence-control,Persistent-copy thermodynamic limits with V-565: sets the work needed for enzyme-free copying of master templates
+CHEM.soft.polymer-synthesis-and-sequence-control,Persistent-copy thermodynamic limits with V-592: a track-reading chain builder is a copier and obeys the same cost bound
+CHEM.soft.polymer-synthesis-and-sequence-control,Parabolic growth and strand separation with V-565: names the obstacle to exponential template copying
+CHEM.soft.polymer-synthesis-and-sequence-control,Kinetic proofreading limits with V-604: accuracy of a programmed track assembler bounded by stacked discrimination
+CHEM.soft.polymer-synthesis-and-sequence-control,Eigen error threshold with V-565: length limit for bulk copying by a designed copier
+CHEM.soft.polymer-synthesis-and-sequence-control,Taylor-Aris dispersion with V-839: reactor theory behind a programmed distribution
+CHEM.soft.polymer-synthesis-and-sequence-control,Reachability of chain-length distributions with V-839: the open continuous-feed version
+CHEM.soft.polymer-synthesis-and-sequence-control,Dispersity formulas with V-047: tells which rate ratio to tighten for narrow chains; sequence-drift bound needs the same kinetic input
+CHEM.soft.polymer-synthesis-and-sequence-control,Programmed-feed sequence reachability with V-047: sequence drift in one pot is the failure of this question
+CHEM.soft.polymer-synthesis-and-sequence-control,Stockmayer composition spread with V-047: the unavoidable composition spread of finite chains
+CHEM.soft.polymer-synthesis-and-sequence-control,Polymerisation grammar with V-836: the planner leaf in formal form
+CHEM.soft.polymer-synthesis-and-sequence-control,Polymerisation grammar with V-842: an autonomous synthesiser needs the same templates
+CHEM.soft.polymer-synthesis-and-sequence-control,Carothers imbalance with V-058: tracking chain-length distribution in recycling needs the same closed forms
+CHEM.soft.polymer-synthesis-and-sequence-control,Jacobson-Stockmayer rings with V-056: ring-chain equilibrium governs clean depolymerisation to monomer
+CHEM.soft.polymer-synthesis-and-sequence-control,Population-balance certification with V-058: guaranteed product spec needs verified chain-length tracking
 CHEM.soft,Markov chain copolymerisation with V-047: bound on sequence drift in one-pot copolymerisation.
 CHEM.soft,Truncation closure with V-046: sequence-exact polymers with a sequence-to-property map.
 CHEM.soft,Batch drift leaf with V-047: feed schedule with proved sequence control.
