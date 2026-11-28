@@ -506,3 +506,21 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: first step published 2024; the leaf's own obstacle is standards between makers, which is coordination
   - From: patch 3 (wide patch trial), 28 November 2026
+- **L-085** (maybe; proposed by coordinator, patch 4): Programmable multi-step self-assembly of colloidal or DNA-coated particles into prescribed finite structures with provable yield
+  - Target (`T-P14`): Building anything from a handful of bond types by mixing in stages, with a yield that does not collapse as stages are added. Same kind of object as L-001, for the route experiments use. Also serves V-189.
+  - Value leaf: `V-051`
+  - User's comment: 
+  - Gates: search: the founding paper lists error-robust staged assembly as open; later theory is error-free; no yield theorem found
+  - From: patch 4, 28 November 2026
+- **L-086** (maybe; proposed by coordinator, patch 4): Molecular tiles that assemble themselves into a programmed pattern, as a route to building structures below the reach of lithography
+  - Target (`RP-368`): Programmed assembly from parts that need only one bond to attach: computation by single-bond assembly with a stated error probability, or a proof it is impossible in two dimensions. RP-369 is the partial result.
+  - Value leaf: `V-009`
+  - User's comment: 
+  - Gates: search: open and famous, long record of attempts; universality proved only for variants (three dimensions, synchronous, shaped edges)
+  - From: patch 4, 28 November 2026
+- **L-087** (maybe; proposed by coordinator, patch 4): Defect-free arrays of tens of thousands of trapped atoms, sorted from a random loading before atoms are lost
+  - Target (`RP-384`): The fewest parallel moves to sort thousands of trapped atoms into a perfect array, with a matching schedule.
+  - Value leaf: `V-361`
+  - User's comment: 
+  - Gates: search: crowded engineering literature with fitted scaling, no proved lower bound; heuristics probably get most of the benefit
+  - From: patch 4, 28 November 2026

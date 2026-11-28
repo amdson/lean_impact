@@ -1802,3 +1802,8 @@ Generated from `values.csv`.
   - Obstacles: when structures share parts, mixed hybrids form once too many are stored (design)
   - Practice today: random choice of structures; parameter search
   - From: prior (own). Note: wants: makers of programmed nanostructures | math: capacity of the mixture and a designed library reaching it
+- **V-361. Defect-free arrays of tens of thousands of trapped atoms, sorted from a random loading before atoms are lost** (`PHYS.quantum.quantum-hardware-and-control`, Quantum hardware and control)
+  - State: works at toy scale. Model: designed. Worth: speculative, small to moderate: array size sets the size of neutral-atom quantum computers
+  - Obstacles: every move and every millisecond loses atoms; moves are constrained to whole rows and columns of beams (design); heuristics already reach several thousand atoms
+  - Practice today: heuristic sorting algorithms with fitted scaling
+  - From: prior (own). Note: wants: neutral-atom quantum computer builders | math: minimum parallel moves with a matching schedule

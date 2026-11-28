@@ -50,7 +50,7 @@ Do not rerun `import_v1.py`, `restructure_taxonomy.py`, `link_pass1.py`, `link_p
 ## Adding to the tree
 
 - Copy the csv file to `backups/` first.
-- New ids continue the existing series: `V-361` onward for values, `L-085` onward for links. For result leaves written for a link, use a short new prefix (patches use `T-P01` onward; `T-P14` is next) and say in `origin` where it came from.
+- New ids continue the existing series: `V-362` onward for values, `L-088` onward for links. For result leaves written for a link, use a short new prefix (patches use `T-P01` onward; `T-P15` is next) and say in `origin` where it came from.
 - Every leaf needs a `topic` that exists in `topics.csv`, a `mark` (`in source` or `own`) and an `origin`.
 - A link's `grade` is `strong`, `maybe` or `no`. Only the owner sets a final grade; write `proposed by ...` in `grade_by` otherwise, and put their words in `user_comment` when they give them.
 - After any change: run `check.py`, `make_views.py` and `build_viewer.py`, and add a dated entry to `v2/log.md`.

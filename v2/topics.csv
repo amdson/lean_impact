@@ -173,7 +173,7 @@ MSC-81,PHYS.quantum,Quantum theory,3,imported,,,0,0,,"read under version 1, run 
 QMS-03,PHYS.quantum,"Quantum algorithms for simulating quantum systems, and their resource estimates",3,imported,,,0,0,,"read under version 1, run 4; leads in leads/run4/QMS-03.md"
 PHYS.quantum.quantum-error-correction-and-fault-toler,PHYS.quantum,Quantum error correction and fault tolerance,3,queued,speculative,,6,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 PHYS.quantum.quantum-algorithms,PHYS.quantum,Quantum algorithms,3,queued,,,7,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-PHYS.quantum.quantum-hardware-and-control,PHYS.quantum,Quantum hardware and control,3,queued,speculative,,6,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+PHYS.quantum.quantum-hardware-and-control,PHYS.quantum,Quantum hardware and control,3,queued,speculative,,6,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 PHYS.quantum.quantum-communication-and-networks,PHYS.quantum,Quantum communication and networks,3,queued,,,5,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 PHYS.quantum.quantum-sensing-and-metrology,PHYS.quantum,Quantum sensing and metrology,3,queued,,,4,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 PHYS.condensed,PHYS,Condensed matter and statistical physics,2,queued,,9,0,0,2026-11-27,value pass only: notes/PHYS.condensed.value2.md
@@ -271,7 +271,7 @@ CHEM.soft.liquid-crystals,CHEM.soft,Liquid crystals,3,queued,,,5,2,,"added from 
 CHEM.soft.gels-foams-and-emulsions,CHEM.soft,"Gels, foams and emulsions",3,queued,,,4,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.polymer-recycling-and-degradation,CHEM.soft,Polymer recycling and degradation,3,queued,,,4,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano,CHEM,Nanoscience and self-assembly,2,queued,speculative,13,0,0,2026-11-27,value pass only: notes/CHEM.nano.value.md; notes/CHEM.nano.value2.md
-CHEM.nano.dna-nanotechnology-and-algorithmic-self,CHEM.nano,DNA nanotechnology and algorithmic self-assembly,3,queued,speculative,,9,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.nano.dna-nanotechnology-and-algorithmic-self,CHEM.nano,DNA nanotechnology and algorithmic self-assembly,3,queued,speculative,,10,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.programmable-colloids-and-patchy-particl,CHEM.nano,Programmable colloids and patchy particles,3,queued,speculative,,3,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.nanoparticle-synthesis,CHEM.nano,Nanoparticle synthesis,3,queued,,,2,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-machines-and-motors,CHEM.nano,Molecular machines and motors,3,queued,speculative,,2,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
