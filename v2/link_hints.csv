@@ -14,6 +14,41 @@ AGRI.engineering,Load-shifting of lighting with V-364: indoor farms relying less
 AGRI.engineering,Newsvendor coordination with V-368: a planting and contracting plan near-best under weather and price risk.
 AGRI.engineering,Crop portfolio with V-368 and V-162: planning under uncertainty with computed risk bounds.
 AGRI.engineering,Flat trailer systems and shortest paths with V-363: headland turns for autonomous implements.
+CHEM.analytical.chemical-sensors,Berg-Purcell limit and capacity per receptor with V-969: the cell-free sensor's sensitivity floor may be a counting limit that these formulas state
+CHEM.analytical.chemical-sensors,Information-optimal array and partition result with V-574: a sensor array that identifies mixtures needs a stated rule for which receptor responds to what
+CHEM.analytical.chemical-sensors,Sparse recovery from diffuse sensors and the thresholded-model open problem with V-574: guarantees for mixtures of few components among many candidates
+CHEM.analytical.chemical-sensors,One-bit compressed sensing with V-114: sparse recovery that survives crude (quantised) hardware
+CHEM.analytical.chemical-sensors,Blind calibration with V-570: spectral models that transfer between instruments could use self-calibration instead of reference runs
+CHEM.analytical.chemical-sensors,Blind calibration with V-134: per-unit drift cancelled by what the unit itself reads
+CHEM.analytical.chemical-sensors,Debye volume and driven-detection theory with V-265: electronic diagnostics in blood-like salt without a laboratory
+CHEM.analytical.chemical-sensors,Screening and relaxation theory with V-969: reaching clinically useful sensitivity without a separate amplification step
+CHEM.analytical.chemical-sensors,Structural identifiability by differential algebra with V-535: a design rule that pins down model parameters before the experiment
+CHEM.analytical.chemical-sensors,Proofreading specificity with V-607: a driven receptor mechanism for low leak in strand-displacement circuits
+CHEM.analytical.chemical-sensors,Staggered-affinity array capacity with V-35: molecular classifiers that read many concentrations with a stated error bound
+CHEM.analytical.mass-spectrometry,Substring composition reconstruction with V-36: error-correcting codes for molecular data storage matched to what a mass readout gives
+CHEM.analytical.mass-spectrometry,Prefix-suffix composition codes with V-924: data stored in the histogram of short molecules is read as a mass multiset
+CHEM.analytical.mass-spectrometry,Substring composition reconstruction with V-565: information-bearing polymers copied in bulk whose sequence is read by fragment masses
+CHEM.analytical.mass-spectrometry,Substring composition reconstruction with V-576: sequencing single proteins when only masses of pieces are available
+CHEM.analytical.mass-spectrometry,Turnpike open problem with V-571: the phase problem in diffraction and the turnpike problem share their origin and structure
+CHEM.analytical.mass-spectrometry,Super-resolution of line spectra with V-212: automatic identification of phases in a diffraction pattern with closely spaced peaks
+CHEM.analytical.mass-spectrometry,Conformal selection and the metabolite false discovery open problem with V-568: a trustworthy confidence for structures identified from tandem spectra
+CHEM.analytical.mass-spectrometry,Fragmentation tree computation with V-568: identifying unknown small molecules from their tandem mass spectrum
+CHEM.analytical.mass-spectrometry,Formula counting law with V-195: mapping all intermediates of a new reaction network from mass data
+CHEM.analytical.mass-spectrometry,Coin weighing with V-569: designing what to fragment and measure so that spectra of many compounds can be separated afterwards
+CHEM.analytical.mass-spectrometry,Inertial imaging identifiability with V-803: reproducible characterisation of the mass of nanoparticle products
+CHEM.analytical.mass-spectrometry,Partial covariance identifiability gap with V-576: reading modified residues that one-dimensional masses cannot separate
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Relaxation-optimal transfer bound with V-479: low-field magnetic resonance scanners that need every bit of signal
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Unitary ceiling and algorithmic cooling bound with V-479: how much polarisation a designed sequence can possibly add
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Hankel recovery theorem and sampling open problem with V-487: accelerated scans that cannot invent or hide structure need a recovery theorem with a stated bound
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,"Hankel recovery theorem with V-114: sparse recovery with guarantees that survive real hardware (calibration, non-ideal sampling)"
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Exponential-sum identifiability with V-486: a computationally designed pulse sequence with proved properties
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Pulse optimality open problem with V-354: quantum control that finds its own gate settings with a bound on error
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Ensemble controllability with V-1018: gate pulses robust to spread across many ions or spins
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,State space restriction bounds with V-784: classical simulation of strongly interacting spins with honest error
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Simulability boundary open problem with V-350: which chemistry or spin problems stay out of classical reach
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Peak assignment programme with V-573: fully automatic protein structure from raw magnetic resonance data with error tolerance
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Discretizable distance geometry with V-573: structure from sparse noisy distance data
+CHEM.analytical.nuclear-magnetic-resonance-spectroscopy,Spin system identifiability with V-490: traceable quantitative magnetic resonance standards need uniquely identified parameters
 CHEM.analytical,Particle picking impossibility with V-523 and V-543: any pipeline step that thresholds noisy detections needs a stated failure bound; here it shows the step cannot work at low signal-to-noise.
 CHEM.analytical,Heterogeneity identifiability with V-523: the open leaf is the guarantee wanted there.
 CHEM.analytical,Verification with confidence intervals with V-543: error bars on every link of lineages is the same kind of statistical guarantee against systematic error.
@@ -136,6 +171,60 @@ CHEM.nano,Motor efficiency bound with V-040: motors following a designed cycle w
 CHEM.nano,Magic angle results with V-326: prediction from structure (loosely; flat bands to superconductivity).
 CHEM.nano,Wulff and size-distribution leaves with V-039: nanoparticle recipes with guaranteed narrow distribution.
 CHEM.nano,Cheapest-route hypergraph result with V-028: deciding which predicted materials can be made.
+CHEM.physical.computational-spectroscopy,Open error bound for computed NMR with V-203: spectra of large flexible molecules in solution that match experiment without fitting need conformer and solvent averaging with a stated error.
+CHEM.physical.computational-spectroscopy,Quantum simulation of NMR and sample-based diagonalisation with V-350: a chemistry calculation on a quantum computer with an agreed resource count; NMR spin systems are the smallest realistic test.
+CHEM.physical.computational-spectroscopy,Ground-state overlap open problem with V-350: resource counts are disputed because the overlap scaling is unknown.
+CHEM.physical.computational-spectroscopy,Certified structure elucidation with V-212: automatic identification of what a powder pattern contains is also an inverse problem needing a complete list of compatible structures and a probability.
+CHEM.physical.computational-spectroscopy,Calibrated multi-technique prediction with V-213: conditions that carry over to new molecules need predictors that say when they are out of domain.
+CHEM.physical.computational-spectroscopy,Kubo identity and vibronic generalised correlation function with V-203: spectra of flexible molecules by quasi-classical dynamics rest on this choice.
+CHEM.physical.computational-spectroscopy,Cramer-Rao bound with V-478: quantitative magnetic resonance numbers that agree across scanners rest on estimation limits for frequency and relaxation parameters.
+CHEM.physical.computational-spectroscopy,Certified excitation energies with V-202: one energy functional with error known before use would use residual-and-gap bounds.
+CHEM.physical.computational-spectroscopy,Anharmonic truncation open problem with V-196: a trustworthy machine-learned stand-in for quantum calculations reporting when it is out of its depth faces the same missing truncation bounds for vibrational properties.
+CHEM.physical.computational-spectroscopy,Computed-to-experimental transfer guarantee with V-196: a single learned stand-in for quantum calculations needs a stated domain-shift bound.
+CHEM.physical.electrochemistry,Open constant-potential method with V-197: the single stated obstacle there (no standard potential-control method for an open system) is this leaf.
+CHEM.physical.electrochemistry,Newman's three transport coefficients with V-198: any computer-designed electrolyte target must be written as three coefficients; the missing step is computing them.
+CHEM.physical.electrochemistry,Monroe-Newman criterion with V-026: solid-state layers whose contact stays intact; the criterion is the design rule whose defect-aware version is missing.
+CHEM.physical.electrochemistry,Structure-preserving Poisson-Nernst-Planck scheme with V-309: a flow-battery stack computed to uniform performance needs schemes that keep positivity and energy dissipation exactly.
+CHEM.physical.electrochemistry,Limiting potential and scaling floor with V-163 and V-296: electrolysers surviving varying power rely on catalysts whose overpotential floor is known.
+CHEM.physical.electrochemistry,"Marcus-Hush-Chidsey saturation with V-160: fast charging with guaranteed lifetime depends on the correct rate at high overpotential, where Butler-Volmer overpredicts the current."
+CHEM.physical.electrochemistry,Electronucleation open problem with V-039: nanoparticle recipes with narrow size distributions are electronucleation problems when made electrochemically.
+CHEM.physical.electrochemistry,Atoms-to-Tafel chain with V-204: a computer-found catalyst for electrochemical reactions needs the link from computed barrier to measured current.
+CHEM.physical.electrochemistry,Generalised Butler-Volmer with V-026: phase-field reaction rates give reaction boundaries of particles that change phase during cycling.
+CHEM.physical.electrochemistry,Equivalent circuit non-uniqueness with V-160: lifetime-guaranteed charging needs state identification that is not fooled by non-unique circuits.
+CHEM.physical.electrochemistry,Overscreening theory with V-198: electrolyte design for ionic liquids needs a continuum double-layer model with predicted capacitance.
+CHEM.physical.machine-learned-interatomic-potentials,Latent electrostatic charges and the global charge equilibration open problem with V-197: electrode simulation at a chosen voltage needs a learned potential with metal response.
+CHEM.physical.machine-learned-interatomic-potentials,Latent electrostatics and long-range open problems with V-198: electrolytes designed by computer need ion pairing and collective properties from a potential that has long-range physics.
+CHEM.physical.machine-learned-interatomic-potentials,Reporting when out of depth with V-196: this open leaf is the stated second half of that capability.
+CHEM.physical.machine-learned-interatomic-potentials,Energy-to-sampling bound with V-004: computed energies accurate to 1 kilocalorie per mole matter because the worst-case sampling factor is exponential in the error.
+CHEM.physical.machine-learned-interatomic-potentials,Conservative-force requirement and curl certificate with V-779: molecular dynamics reaching slow processes automatically depends on stable long dynamics from a learned potential.
+CHEM.physical.machine-learned-interatomic-potentials,Conservative-force requirement with V-780: rate recovery from accelerated simulation requires dynamics driven by a legitimate Hamiltonian.
+CHEM.physical.machine-learned-interatomic-potentials,Completeness theorem and geometric expressivity with V-196: a learned stand-in trustworthy across the periodic table needs a representation known to be complete and not to confuse distinct environments.
+CHEM.physical.machine-learned-interatomic-potentials,Benchmark validity open problem with V-005: crystal structure prediction with a guarantee that no more stable form was missed depends on potentials whose error near competing structures is certified.
+CHEM.physical.machine-learned-interatomic-potentials,"Learned potentials with V-195: complete reaction network maps need a surrogate for barriers over many structures, with the error bound the sampling leaf asks for."
+CHEM.physical.machine-learned-interatomic-potentials,Energy-to-sampling bound with V-200: finite-temperature phase diagrams from chemistry would carry a bound on phase boundary error derived from potential error.
+CHEM.physical.machine-learned-interatomic-potentials,Scaling-law theory with V-202: an energy approximator whose error is known before use needs a theory of how error decreases with data.
+CHEM.physical.photochemistry,Uncertainty quantification open problem with V-201: simulation of light-driven reactions with controlled error needs a stated error bar on yield and time scale.
+CHEM.physical.photochemistry,Separable diabatic surface open problem with V-201: exact quantum dynamics in large molecules is limited by the separability condition.
+CHEM.physical.photochemistry,Surface hopping variants open problem with V-201: an error bound against exact dynamics is the missing piece.
+CHEM.physical.photochemistry,"Complete conical intersection search with V-195: a complete map of a photochemical process must include every seam, which no method guarantees."
+CHEM.physical.photochemistry,"Photostationary state formula with V-532: light-driven shape-changing materials built from switches depend on the maximum switch composition, which is this ratio."
+CHEM.physical.photochemistry,Photostationary state formula with V-598: light motors that stop at the photostationary state are exactly this limit; the formula says which spectral separation lifts it.
+CHEM.physical.photochemistry,"Bosonic circuit simulation with V-350: a chemistry calculation on a quantum machine that classical methods cannot match could be a conical intersection dynamics at molecular size, with a proved resource count."
+CHEM.physical.photochemistry,Learned wavelength predictor with V-606: a general rule for adding a new switch to a polymer actuator needs predicted absorption wavelengths with coverage.
+CHEM.physical.photochemistry,Baird's rule with V-532: ring-closing and ring-opening switches built from conjugated rings have excited-state stability set by this rule.
+CHEM.physical.photochemistry,Observable error bound with V-780: recovering rates from simulation shares the problem of linking trajectory statistics to measured quantities.
+CHEM.physical.reaction-kinetics-and-mechanisms,Attractor and persistence results with V-541: genome-scale kinetic models need a statement that the fitted network stays positive and settles; persistence for weakly reversible parts would be one.
+CHEM.physical.reaction-kinetics-and-mechanisms,Atoms of multistationarity with V-034: a compiled network of real molecules must keep or avoid bistability; atoms say which sub-networks cause it.
+CHEM.physical.reaction-kinetics-and-mechanisms,"Realisation by linear programming with V-034: finding a sparse, weakly reversible equivalent of a target network before compiling it to molecules."
+CHEM.physical.reaction-kinetics-and-mechanisms,Kinetic ODE characterisation and compilation with V-610: a chemical timer or counter is a compile target for polynomial dynamics with at most two reactants per reaction.
+CHEM.physical.reaction-kinetics-and-mechanisms,Quasi-stationary jump chain with V-780: gives the justification missing for recovering rates from accelerated molecular simulation.
+CHEM.physical.reaction-kinetics-and-mechanisms,Recrossing-free surface with V-779: a collective variable with a guarantee (the invariant-manifold surface) is what the chicken-and-egg problem lacks.
+CHEM.physical.reaction-kinetics-and-mechanisms,Multiscale averaging with V-736: the limit theorem is the base for chance-aware simulation across time scales; the missing rate of convergence is the open piece.
+CHEM.physical.reaction-kinetics-and-mechanisms,Moment closure open problem with V-733: whole-cell stochastic simulation would use closure with a bound.
+CHEM.physical.reaction-kinetics-and-mechanisms,"Barrier-error propagation with V-195, V-204: a map of a mechanism or a computer-chosen catalyst needs a stated confidence that the dominant path survives energy errors."
+CHEM.physical.reaction-kinetics-and-mechanisms,Topology fixes the forces with V-627: designing a fuelled non-equilibrium steady state needs the number and form of forces from the wiring.
+CHEM.physical.reaction-kinetics-and-mechanisms,Conformer reduction open problem with V-195: complete mechanism maps cannot treat flexible reactants as single structures.
+CHEM.physical.reaction-kinetics-and-mechanisms,Realisation compile result with V-208: a chemistry programming language compiles a rate-equation specification to reactions.
 CHEM.physical,"Complexity of the universal functional with V-202: no single efficient exact functional exists unless QMA equals P, so the target ""one approximate formula for bond breaking, charge transfer and strongly correlated systems"" has to be about approximations with weaker guarantees."
 CHEM.physical,Exact functional constraints with V-202 and V-004: a functional that satisfies the flat-plane and sum conditions is the concrete open object.
 CHEM.physical,Coupled cluster error theory with V-004: 1 kcal/mol for transition-metal chemistry needs explicit constants in the error estimates.
@@ -150,6 +239,17 @@ CHEM.physical,Reliable phase equilibrium computation with V-200: finite-temperat
 CHEM.physical,"Pirogov-Sinai theory with V-200 and V-005: low-temperature phase diagrams determined by ground states, and a guarantee that no more stable form was missed."
 CHEM.physical,"Sum rules with V-203: spectra of large flexible molecules that match experiment without fitting, using exact certificates."
 CHEM.physical,Pourbaix convex hull with V-197: electrode simulation at a chosen voltage and acidity.
+CHEM.physical.thermodynamics-and-phase-equilibria,Inverse phase design with V-623: storing several target structures in one suspension is a many-phase design problem; the semidefinite program is the tool and global stability the missing piece.
+CHEM.physical.thermodynamics-and-phase-equilibria,Inverse phase design with V-360: one stock mixture that grows any of many stored structures needs interactions designed for several coexisting phases.
+CHEM.physical.thermodynamics-and-phase-equilibria,Henderson uniqueness and the realisability open problem with V-050: interaction rules for a single target crystal are an inverse problem whose existence side is open.
+CHEM.physical.thermodynamics-and-phase-equilibria,Henderson uniqueness with V-012: patchy particle design to one chosen crystal is an inverse problem of the same type.
+CHEM.physical.thermodynamics-and-phase-equilibria,"Certificate of global stability with V-624: macroscopic crystals from programmed particles need the target phase to be the global minimum, not a metastable one."
+CHEM.physical.thermodynamics-and-phase-equilibria,Probabilistic phase diagrams with V-200: finite-temperature phase diagrams from chemistry need a stated probability that a phase is stable.
+CHEM.physical.thermodynamics-and-phase-equilibria,Extrapolation bound with V-029: heat-treatment schedules with a proved target phase mix depend on correct multicomponent phase boundaries.
+CHEM.physical.thermodynamics-and-phase-equilibria,Gibbs-Duhem and consistency with V-101: provably consistent property models are exactly models that satisfy such conditions by construction.
+CHEM.physical.thermodynamics-and-phase-equilibria,Metastable-state count with V-051: multi-step assembly into finite structures with provable yield is limited by the number and barriers of metastable states.
+CHEM.physical.thermodynamics-and-phase-equilibria,Many-component multistability with V-627: independently addressable droplets suggest designs for held non-equilibrium steady states of several assemblies.
+CHEM.physical.thermodynamics-and-phase-equilibria,Error propagation from density functional energies with V-199: a list of every crystal form of a drug molecule needs the phase-stability error from energy errors.
 CHEM.soft.block-copolymers-and-directed-self-assem,Guide design by PDE-constrained optimisation with V-048: provides the algorithm half of a defect-free guide design.
 CHEM.soft.block-copolymers-and-directed-self-assem,"Open global optimality certificate with V-048: the capability asks for provably defect-free guides, this leaf states the certificate."
 CHEM.soft.block-copolymers-and-directed-self-assem,Open dislocation annihilation lower bound with V-032: a bound on achievable defect rate after annealing.

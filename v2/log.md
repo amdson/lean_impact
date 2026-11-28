@@ -103,3 +103,9 @@ One line per session, appended.
 - Synthesis value pass complete: 64 value leaves over six topics. Total value leaves 1,110.
 - Worker's findings, unchecked: route planners score 99 percent on reaching purchasable material but 28 percent on step-by-step plausibility, so the bottleneck has moved to verifying routes; at 5 percent error per step, under 40 percent of product is flawless after 20 automated steps; on a clean set of 3,552 experiments, selectivity for a new substrate could not be learned and random descriptors did as well as computed ones; the robot laboratory's recipes worked 30 percent of the time, with 11 of 17 failures put down to slow kinetics.
 - Wave 2 running: analytical results, physical-chemistry values and results.
+
+## 28 November 2026: chemistry sweep, wave 2 (physical-chemistry results; partial imports of the other two lanes)
+
+- Imported the physical-chemistry result pass (100 leaves over six topics) and the notes the other two wave-2 workers had finished: 163 result leaves and 45 value leaves in all. Totals: 1,155 values, 2,425 results, 1,301 link hints.
+- Worker's findings, unchecked: designing a mixture's coexisting phases is a semidefinite programme with an infeasibility certificate, and designs with more condensed phases than solute species work in simulation; a certificate that designed phases are globally stable is open; any rate-equation system can be compiled to reactions of at most two reactants; a September 2026 preprint treats the Global Attractor Conjecture as still open; learned force models that do not conserve energy heat simulated water at about 7,000 billion kelvin per second.
+- The worker says four of the six topics are thin in designed-object results; most open items are "a method with no error bound".
