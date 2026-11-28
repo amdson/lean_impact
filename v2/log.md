@@ -109,3 +109,8 @@ One line per session, appended.
 - Imported the physical-chemistry result pass (100 leaves over six topics) and the notes the other two wave-2 workers had finished: 163 result leaves and 45 value leaves in all. Totals: 1,155 values, 2,425 results, 1,301 link hints.
 - Worker's findings, unchecked: designing a mixture's coexisting phases is a semidefinite programme with an infeasibility certificate, and designs with more condensed phases than solute species work in simulation; a certificate that designed phases are globally stable is open; any rate-equation system can be compiled to reactions of at most two reactants; a September 2026 preprint treats the Global Attractor Conjecture as still open; learned force models that do not conserve energy heat simulated water at about 7,000 billion kelvin per second.
 - The worker says four of the six topics are thin in designed-object results; most open items are "a method with no error bound".
+
+## 28 November 2026: chemistry sweep, wave 2 (physical-chemistry values)
+
+- Imported the physical-chemistry value pass (62 leaves over six topics); the worker read no page in full. Remarks added on V-195 and V-196.
+- Worker's findings, unchecked: designed control of nuclear spins by computed pulses works while the same mathematics for lasers acting on molecules has stalled at the design step; on real spectra a structure-from-spectrum model scored 0 percent untuned; a valid false-discovery rate for identifying small molecules is missing because no one knows what a decoy molecule is.

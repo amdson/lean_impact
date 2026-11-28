@@ -25,6 +25,18 @@ CHEM.analytical.chemical-sensors,Screening and relaxation theory with V-969: rea
 CHEM.analytical.chemical-sensors,Structural identifiability by differential algebra with V-535: a design rule that pins down model parameters before the experiment
 CHEM.analytical.chemical-sensors,Proofreading specificity with V-607: a driven receptor mechanism for low leak in strand-displacement circuits
 CHEM.analytical.chemical-sensors,Staggered-affinity array capacity with V-35: molecular classifiers that read many concentrations with a stated error bound
+CHEM.analytical.chromatography-and-separations,Minimum work of separation and the isomer process open problem with V-88: a separation system with provably minimal energy
+CHEM.analytical.chromatography-and-separations,Fenske and minimum-work ceilings with V-98: heat integration and utility networks proved optimal
+CHEM.analytical.chromatography-and-separations,Directional locking theory and the beyond-dilute open problem with V-27: separators whose pore network or obstacle geometry is designed from a specification
+CHEM.analytical.chromatography-and-separations,Bed dispersion lower bound with V-89: multiscale models of separation in porous systems with controlled error
+CHEM.analytical.chromatography-and-separations,Bed dispersion lower bound with V-153: shapes generated with proved pressure drop and transfer
+CHEM.analytical.chromatography-and-separations,Kinetic limit and Golay law with V-206: scaling a flow process by copying channels
+CHEM.analytical.chromatography-and-separations,Statistical overlap with designed retention with V-575: predicting retention from structure so that a separation method is designed in advance
+CHEM.analytical.chromatography-and-separations,Orthogonality open problem with V-570: models that transfer between columns and laboratories without recalibration
+CHEM.analytical.chromatography-and-separations,Exact multicomponent Langmuir solution with V-559: purification processes designed from a model
+CHEM.analytical.chromatography-and-separations,"Optimal gradient open problem with V-100: automatic synthesis of a complete process from a reaction list, including the separation train"
+CHEM.analytical.chromatography-and-separations,Directional locking theory with V-265: sample-to-answer microfluidic diagnostics that sort cells and particles without a laboratory
+CHEM.analytical.chromatography-and-separations,Co-elution test with V-570: spectral models and tests that stay valid across instruments
 CHEM.analytical.mass-spectrometry,Substring composition reconstruction with V-36: error-correcting codes for molecular data storage matched to what a mass readout gives
 CHEM.analytical.mass-spectrometry,Prefix-suffix composition codes with V-924: data stored in the histogram of short molecules is read as a mass multiset
 CHEM.analytical.mass-spectrometry,Substring composition reconstruction with V-565: information-bearing polymers copied in bulk whose sequence is read by fragment masses
