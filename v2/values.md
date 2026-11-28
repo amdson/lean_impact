@@ -6687,3 +6687,23 @@ Generated from `values.csv`.
   - Obstacles: Each molecular knot (up to about nine crossings) is a separate campaign; no general method maps a target topology to a template; wrong closures give topological isomers; helicate yields
   - Practice today: 
   - From: prior (own)
+- **V-1375. MicroLED displays and mixed-chiplet packages assembled by fluid self-assembly of millions of parts with misplacement and empty-site rates near one in a million, replacing pick-and-place** (`ENG.electronics.packaging-three-dimensional-integration`, Packaging, three-dimensional integration and thermal design)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: yield set by competition of trapping and detrapping; wrong-part and wrong-orientation energy gap limited by geometry; agitation acts as a fitted effective temperature
+  - Practice today: 
+  - From: prior (own)
+- **V-1376. Extreme-ultraviolet and electron-beam lithography at smaller features or lower dose, by a photoresist whose decision rule is as good as the photon statistics allow** (`CHEM.nano.nanofabrication-beyond-lithography`, Nanofabrication beyond lithography)
+  - State: works at cost. Model: designed. Worth: speculative
+  - Obstacles: stochastic printing failures (missing contacts, bridges) from few photons per feature; resists tuned by trial; no known gap to the best possible response
+  - Practice today: 
+  - From: prior (own)
+- **V-1377. A single heated gas-sensing element that reports one gas among similar gases at a selectivity no equilibrium film can reach** (`ENG.electronics.sensors-and-micro-electromechanical-syst`, Sensors and micro-electromechanical systems)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: equilibrium discrimination limited by adsorption energy differences fixed by the film; temperature modulation used only as features for pattern recognition
+  - Practice today: 
+  - From: prior (own)
+- **V-1378. Logic built from pumped micromechanical or other resonators (parametrons), each gate a majority vote restored to full amplitude, for harsh environments and in-sensor computing** (`ENG.electronics.sensors-and-micro-electromechanical-syst`, Sensors and micro-electromechanical systems)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: the phase choice happens at a tie when the pump crosses threshold, where noise and frequency scatter compete with the input; no design law for ramp schedule, coupling and tolerance
+  - Practice today: 
+  - From: prior (own)

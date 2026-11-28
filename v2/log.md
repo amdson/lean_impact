@@ -178,3 +178,11 @@ One line per session, appended.
 - Yield: seeded wide, three patches, eight candidates, two mid-high; two-note, one patch, three candidates; random wide, one patch, two candidates from fourteen leaves.
 - The worker notes that `COMP.theory.result.md` was written from memory with no sources, and that both its best candidates needed a result that is in no note.
 - Next: patches 57 to 61, two of them seeded with celebrated constructions that are not yet in the tree.
+
+## 28 November 2026: patch run, wave 3 first half (patches 52 to 56); second container restart
+
+- The container restarted again mid-wave. Patches 52 and 53 were on disk; the worker was relaunched for 54 to 56 and the other worker restarted from patch 57.
+- 16 candidates added: L-240 to L-243 (patch 52) and L-244 to L-255 (patches 53 to 56). About 13 searches, summaries only.
+- Rated high: L-240 (fluid self-assembly of chips with staged checking, misplacement falling as a power of the stage count). Mid-high: L-244 (analog circuits whose answer does not depend on any capacitor value), L-247 (exactly k patches on a particle with identical sites, by programmed inhibition), L-250 (several chromatography runs decoded together as a tomography problem).
+- Yield: seeded wide, three patches, ten candidates, one high and two mid-high; two-note, two patches, six candidates, one mid-high.
+- The worker reports the tie-breaker vein largely used up, and that treating an instrument run as a measurement to design was the strongest move.

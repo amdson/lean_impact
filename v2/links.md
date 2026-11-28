@@ -1436,3 +1436,99 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: Random-sequential-adsorption analysis of single inhibitors exists (2022 gap statistic; two-configuration packing; 2026 ML preprint); no mixture or dosing design with a proved gap bound found. | worker's rating: mid-low; a clean design rule, but the source names reaction chemistry as the main stop and the proofreading part repeats an earlier seed
   - From: patch 51 (L-13), 28 November 2026
+- **L-240** (maybe; proposed by patch worker M (Opus), patch 52): MicroLED displays and mixed-chiplet packages assembled by fluid self-assembly of millions of parts with misplacement and empty-site rates near one in a million, replacing pick-and-place
+  - Target (`T-P117`): A staged capture-site design and protocol for fluid self-assembly of chips with misplacement rate about the single-step error to the power n+1, the fill-time cost, a lower bound for n discard stages, and site shape codes for k part types.
+  - Value leaf: `V-1375`
+  - User's comment: 
+  - Gates: search: Agitation-driven fluid assembly of 19,000 microLEDs works (Nature 2023); patents describe trapping versus detrapping; no proofreading, staged capture or proved error rate found. | worker's rating: high; bottom-up assembly of hardware with a proved error rate, the owner's model case at micrometre scale
+  - From: patch 52 (M-1), 28 November 2026
+- **L-241** (maybe; proposed by patch worker M (Opus), patch 52): Area-selective deposition: a layer that grows only on chosen surfaces, with the selectivity worked out from the inhibitor molecule's design and not found by trial
+  - Target (`T-P118`): The optimal deposit-and-etch schedule for area-selective growth and for metastable-phase growth, with defect density scaling like a power of per-step selectivity in the number of etch steps, and a lower bound over all schedules.
+  - Value leaf: `V-804`
+  - User's comment: 
+  - Gates: search: Supercycles are practised (Parsons group 2019, Karasulu and Mameli, 2023 45-nm study); fitted nucleation models exist; no defect law against number of supercycles or optimal schedule found. | worker's rating: mid; real gap but partly a guarantee on a practice that works; the phase-selection half is newer
+  - From: patch 52 (M-2), 28 November 2026
+- **L-242** (maybe; proposed by patch worker M (Opus), patch 52): Extreme-ultraviolet and electron-beam lithography at smaller features or lower dose, by a photoresist whose decision rule is as good as the photon statistics allow
+  - Target (`T-P119`): A hypothesis-testing lower bound on dose for a stated stochastic failure rate over all local resist response rules, and a reaction-diffusion resist network attaining it within a constant factor.
+  - Value leaf: `V-1376`
+  - User's comment: 
+  - Gates: search: Monte Carlo failure analyses per resist composition exist (De Bisschop 2017; Megiddo et al. 2019, 2023); no bound over all response rules found. | worker's rating: mid; possibly large, but the photon limit is physical and resists are heavily optimised
+  - From: patch 52 (M-3), 28 November 2026
+- **L-243** (maybe; proposed by patch worker M (Opus), patch 52): A single heated gas-sensing element that reports one gas among similar gases at a selectivity no equilibrium film can reach
+  - Target (`RP-1852`): A heater programme with n proofreading pulses per reading giving selectivity beyond exp(adsorption energy difference/kT), with the best selectivity against heater energy and response time and a waveform attaining it.
+  - Value leaf: `V-1377`
+  - User's comment: 
+  - Gates: search: No search; the result leaf itself states that no sensor is built this way. | worker's rating: low-mid; close to chemistry and pattern recognition may already capture most benefit
+  - From: patch 52 (M-4), 28 November 2026
+- **L-244** (maybe; proposed by patch worker M (Opus), patch 53): Analog circuit blocks that move to a new manufacturing node by specification and parameter swap, not by redesign by an expert
+  - Target (`T-P120`): The class of maps switched-capacitor programs compute exactly whatever the capacitances, a lower bound on capacitors and phases per map, a compiler from targets such as N-bit conversion or integer-weighted sums, and an explicit error term for finite amplifier gain, charge injection and leakage that does not grow with mismatch.
+  - Value leaf: `V-906`
+  - User's comment: 
+  - Gates: search: Ratio-independent amplifiers and gain stages exist as isolated circuits and patents; no characterisation of the value-independent class and no compiler found; 1980s synthesis literature not checked in full. | worker's rating: mid-high; a new design class carried over from rate-independent chemical computation, but amplifier gain and charge injection may be the real limit
+  - From: patch 53 (M-5), 28 November 2026
+- **L-245** (maybe; proposed by patch worker M (Opus), patch 53): A scale-up rule from laboratory to production reactor that keeps the particle size distribution, derived from the mixing and growth models
+  - Target (`T-P121`): A precursor network that buffers supersaturation by structure, so the nanoparticle size distribution is independent of batch size, particle number and precursor amount, with the residual error from mixing and temperature stated.
+  - Value leaf: `V-1328`
+  - User's comment: 
+  - Gates: search: One arXiv query: absolute concentration robustness papers are all biochemical or mathematical; none on materials synthesis; slow-release precursors are practice as a rate effect only. | worker's rating: mid; structural property survives fitted rates, but real precursor chemistry with the opposer structure may not exist
+  - From: patch 53 (M-6), 28 November 2026
+- **L-246** (maybe; proposed by patch worker M (Opus), patch 53): A finite, proved-sufficient set of operating corners (process, voltage, temperature, mismatch) that covers the worst case for a given circuit class, replacing hundreds of corner runs
+  - Target (`T-P122`): A monotone-systems sign test on the netlist equations certifying that the worst case over named parameters lies at a vertex of the parameter box, leaving only non-monotone parameters to be sampled.
+  - Value leaf: `V-913`
+  - User's comment: 
+  - Gates: search: No search run. | worker's rating: low; a guarantee added to corner-based sign-off that already works
+  - From: patch 53 (M-7), 28 November 2026
+- **L-247** (maybe; proposed by patch worker M (Opus), patch 54): Patchy particles with an exact number and placement of sticky patches, made by the gram at low cost
+  - Target (`T-P123`): A one-pot inhibition programme that turns a particle of identical sites into one with exactly k patches in a fixed polyhedral arrangement for every random binding order, with a lower bound on stages and a yield law from the margin to competing jammed arrangements.
+  - Value leaf: `V-819`
+  - User's comment: 
+  - Gates: search: Exactly one ligand by steric exclusion is solved (monovalent quantum dots 2013, about 90 percent mono-DNA gold 2014); valence by origami frames exists; no inhibition rule fixing count and geometry for k above one found. | worker's rating: mid-high; a new object (bulk valence-controlled particles) by leader election in matter, but the angle-dependent inhibition chemistry may not exist
+  - From: patch 54 (M-8), 28 November 2026
+- **L-248** (maybe; proposed by patch worker M (Opus), patch 54): A printed single-crystal turbine blade or repair of any shape, because the scan path is chosen by a model of competing grain growth so that no high-angle grain boundaries (where hot cracks form) appear
+  - Target (`T-P124`): A scan path that acts as a grain selector, keeping the gradient away from tie directions by a stated margin and above the nucleation threshold everywhere, with a condition saying which part shapes are single-crystal printable and a stray-grain bound.
+  - Value leaf: `V-1234`
+  - User's comment: 
+  - Gates: search: Single-crystal nickel by meander and micro-helix scans (2023), electron-beam CMSX-4 process windows with simulations; no grain-selection model used to design scan paths and no printability condition found. | worker's rating: mid; concrete and valuable, but the thermal model is fitted and trial-found process windows already go far
+  - From: patch 54 (M-9), 28 November 2026
+- **L-249** (maybe; proposed by patch worker M (Opus), patch 54): Logic built from pumped micromechanical or other resonators (parametrons), each gate a majority vote restored to full amplitude, for harsh environments and in-sensor computing
+  - Target (`T-P125`): An error law for phase selection under slow passage through the parametric threshold, with an optimal ramp, and a three-phase clocked cascade of parametron majority gates with proved non-accumulating error and a frequency-scatter tolerance.
+  - Value leaf: `V-1378`
+  - User's comment: 
+  - Gates: search: Single-electron parametron error analysis (dynamic and thermal parts) and micromechanical resonator logic (a parity checker) exist; no ramp-schedule error law or restoring-cascade theorem for mechanical parametrons found; coherent Ising machine literature not checked. | worker's rating: mid; circuits from unreliable parts in a new medium, but margins can be over-designed and the niche may be small
+  - From: patch 54 (M-10), 28 November 2026
+- **L-250** (maybe; proposed by patch worker M (Opus), patch 55): Matching the same compound across chromatograms run under different conditions, in a sample of unknown composition and without a mass spectrometer, with a guarantee on the matching
+  - Target (`T-P126`): A design of several one-dimensional runs plus a joint decoder that matches every peak across runs, certifies single-compound peaks, recovers each unknown's solvation descriptors and resolves more compounds than one run's peak capacity, with a stability bound set by the spread of achievable condition directions.
+  - Value leaf: `V-1038`
+  - User's comment: 
+  - Gates: search: Descriptor assignment from retention in several calibrated systems is practice for single known compounds (Poole; 2025 database); no use for unlabelled mixtures, peak matching or a tomography framing found. | worker's rating: mid-high; a new measurement design and decoder serving three value leaves, but achievable condition directions may be nearly collinear
+  - From: patch 55 (M-11), 28 November 2026
+- **L-251** (maybe; proposed by patch worker M (Opus), patch 55): Comprehensive two-dimensional liquid chromatography whose many parameters are optimised globally and automatically for a given sample
+  - Target (`T-P127`): Pooled two-dimensional chromatography: second-dimension injections each take a designed pool of non-adjacent first-dimension fractions, decoded by group testing, with the fewest runs of order d log n for sparse samples and the break-even density against comprehensive sampling.
+  - Value leaf: `V-1039`
+  - User's comment: 
+  - Gates: search: Group-testing designs and decoders with dilution effects exist; two-dimensional chromatography reviews note its method burden; no pooling of first-dimension fractions by design found. | worker's rating: mid; plain carry of group testing into a real time bottleneck, but matrix effects and dilution may shift retention and raise detection limits
+  - From: patch 55 (M-12), 28 November 2026
+- **L-252** (maybe; proposed by patch worker M (Opus), patch 55): Matching the same compound across chromatograms run under different conditions, in a sample of unknown composition and without a mass spectrometer, with a guarantee on the matching
+  - Target (`T-P128`): A marker code for retention time: designed reference spikes whose difference pattern fixes run-to-run time warping uniquely despite hidden or false markers, with the fewest markers.
+  - Value leaf: `V-1038`
+  - User's comment: 
+  - Gates: search: No search run. | worker's rating: low; alkane ladders and alignment software already get most of the benefit
+  - From: patch 55 (M-13), 28 November 2026
+- **L-253** (maybe; proposed by patch worker M (Opus), patch 56): A planner that decides where protecting groups go (and which longer route is worth taking) as part of the search itself
+  - Target (`T-P129`): An exact planner layer that places protecting groups and decides telescoping relative to a stated compatibility table, polynomial in the structured cases, with a lower bound on extra steps that lets the route search value longer routes needing fewer protections.
+  - Value leaf: `V-1128`
+  - User's comment: 
+  - Gates: search: Protect* (2026) scores groups heuristically from a 40-group library and passes constraints to the search; NNAA-Synth (2025) combines protection with planning; no exact formulation, polynomial case or lower bound found. | worker's rating: mid; removes a named failure class of planners, but exact only relative to a chemical table and partly undone work
+  - From: patch 56 (M-14), 28 November 2026
+- **L-254** (maybe; proposed by patch worker M (Opus), patch 56): A planner for targets built from repeated or sequence-defined units (oligonucleotide analogues, macrocyclic peptides) where today's tools find no route at all
+  - Target (`RP-2375`): The fewest orthogonal end states that realise every convergent coupling tree, the smallest stockpiled library of protected blocks from which any length-n sequence over q letters is made in about log2(n/L) parallel rounds with a counting lower bound, and the yield of convergent against stepwise plans.
+  - Value leaf: `V-1132`
+  - User's comment: 
+  - Gates: search: Iterative exponential growth and convergent sequence-defined synthesis are established; a conceptual step-count study exists (Melbourne); smallest-grammar equivalence already in the tree; no kit theorem or end-state count found. | worker's rating: mid; a new object (a universal block kit with an end-group alphabet), but fragment couplings may be too slow and dirty, and solid-phase synthesis already serves oligonucleotides
+  - From: patch 56 (M-15), 28 November 2026
+- **L-255** (maybe; proposed by patch worker M (Opus), patch 56): Synthesis plans that come with backup plans which fail independently, so that a plan survives when a step turns out not to work
+  - Target (`T-P130`): A route-set objective with correlated failures and an approximation guarantee (or hardness), plus step-disjoint backup routes found by flow on the reaction hypergraph.
+  - Value leaf: `V-1129`
+  - User's comment: 
+  - Gates: search: No search run. | worker's rating: low; a guarantee on a planner whose feasibility estimates are the real problem
+  - From: patch 56 (M-16), 28 November 2026
