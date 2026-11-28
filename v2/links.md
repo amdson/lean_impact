@@ -1532,3 +1532,87 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: No search run. | worker's rating: low; a guarantee on a planner whose feasibility estimates are the real problem
   - From: patch 56 (M-16), 28 November 2026
+- **L-256** (maybe; proposed by patch worker N (Opus), patch 57): Building a chain one monomer at a time with enough accuracy per step to reach hundreds of units, with no protecting groups and minutes per step
+  - Target (`T-P131`): Recognition units on each block and template placed at Golomb-ruler marks (cyclic case: a Singer difference set), so every shifted register keeps at most one contact; a two-letter block code with at most lambda matches for any wrong block and shift; copying error per position and copyable length as functions of m, lambda and contact energy.
+  - Value leaf: `V-838`
+  - User's comment: 
+  - Gates: search: Synthetic two-letter oligomer replication exists (Hunter group 2021); no treatment of register shift or Golomb spacing found. | worker's rating: mid-high; a design rule for copying synthetic sequence polymers, a capability that does not work yet, but covalent schemes may already fix register
+  - From: patch 57 (N-1), 28 November 2026
+- **L-257** (maybe; proposed by patch worker N (Opus), patch 57): Rate constants and the mechanism's structure recovered from mass-spectrometer data, with the measurement scheme chosen beforehand so that every rate is uniquely determined
+  - Target (`T-P132`): Robust B_h label sets with an explicit construction near the (K/d)^(1/h) bound, an identifiability theorem for labelled non-biological networks with the fewest labelled reactants, and Golomb-ruler label switching to time-stamp product formation.
+  - Value leaf: `V-1174`
+  - User's comment: 
+  - Gates: search: Multi-element labelling and atom-fate maps are standard in metabolic flux analysis; no sum-unique label design or identifiability theorem for labelled non-biological networks found. | worker's rating: mid; new labelling object aimed at a named identifiability failure, but isotope effects and flux-analysis tracer theory may cover part
+  - From: patch 57 (N-2), 28 November 2026
+- **L-258** (maybe; proposed by patch worker N (Opus), patch 57): A heated sensor driven by a designed temperature waveform so that individual substances in a mixture are determined, with the waveform chosen by theory rather than by trial
+  - Target (`T-P133`): A B_h frequency drive for heated sensors (and frequency allocation for many tuned microswimmers) so composition identifiability from one run reduces to a rank condition and no species is cross-driven up to order h.
+  - Value leaf: `V-1029`
+  - User's comment: 
+  - Gates: search: Largely done outside chemistry: non-overlapping frequency sets for kernel measurement (2010, 2018), multisine nonlinear impedance reviewed (2023), frequency-selective microrobot actuation exists. | worker's rating: low; application of a known design, and the sensor's stall is calibration transfer
+  - From: patch 57 (N-3), 28 November 2026
+- **L-259** (maybe; proposed by patch worker N (Opus), patch 58): Scaling a single flow reactor up in size, not by copying it, while keeping its mixing and heat removal (and, for light-driven reactions, its light delivery)
+  - Target (`T-P134`): The 3D topological-chaos theorem for braided-strand static mixers, the braids maximising entropy per length and per pressure drop, and the resulting scale-up rule: keep the braid and the mixing length in diameters grows only with log Peclet.
+  - Value leaf: `V-1094`
+  - User's comment: 
+  - Gates: search: Braided pipe mixer proposed (Finn, Cox, Byrne ~2003) with the authors stating no 3D topological-chaos theory exists; no later proof found. | worker's rating: mid; size-independent guarantee aimed at scale-up, but static mixers already work empirically
+  - From: patch 58 (N-4), 28 November 2026
+- **L-260** (maybe; proposed by patch worker N (Opus), patch 58): Photochemical reactors, with light source and shape set by calculation, that give the same yield and product mix at gram and tonne scale
+  - Target (`T-P135`): A braided-fibre photoreactor with a dose-spread bound per element, the absorption-length-to-spacing ratio that makes it scale-free, and the layout minimising pressure drop for a stated dose spread.
+  - Value leaf: `V-1162`
+  - User's comment: 
+  - Gates: search: In-channel light-diffusing fibre (2025), static mixers in a photoreactor (2024) and immersed side-emitting fibres exist separately; no braided combination or dose bound found. | worker's rating: mid-high; a new reactor object aimed at the named reason photochemistry does not scale, resting on an unproved mixing theorem
+  - From: patch 58 (N-5), 28 November 2026
+- **L-261** (maybe; proposed by patch worker N (Opus), patch 58): Plant-based whole-cut meat and fat analogues with fibre and fat-droplet structure designed from the flow and gelling conditions, so the texture is specified before cooking trials
+  - Target (`T-P136`): Inverse design of layered or fibrous microstructure by choosing a braid whose unstable foliation draws the specified pattern, with a feasibility test from the foliation's singularities.
+  - Value leaf: `V-1341`
+  - User's comment: 
+  - Gates: search: Not searched; idea only. | worker's rating: low; setting chemistry is fitted and food texture is limited by trials
+  - From: patch 58 (N-6), 28 November 2026
+- **L-262** (maybe; proposed by patch worker N (Opus), patch 59): A voltage waveform that lets one cheap electrode identify and measure several species in a mixture from one sweep, with proof that the species can be told apart
+  - Target (`RP-125`): The smallest stably resolvable formal-potential separation for a sweep with the Nernst kernel, an algorithm attaining it, and a waveform spanning potential and time scale that turns the problem into 2D super-resolution in the (potential, rate) plane with a separation threshold, plus a Fisher-optimal waveform.
+  - Value leaf: `V-1151`
+  - User's comment: 
+  - Gates: search: Only curve fitting, filters and semi-derivatives (1979-2017) and rules of thumb found; no resolution theorem or optimal waveform design. | worker's rating: mid; clean super-resolution setting with a known kernel, but a measurement design on fitted electrodes
+  - From: patch 59 (N-7), 28 November 2026
+- **L-263** (maybe; proposed by patch worker N (Opus), patch 59): An impedance measurement scheme that fixes one physical model of a battery or fuel cell, so that two groups fitting the same data get the same circuit
+  - Target (`RP-125`): A uniqueness and stable-recovery theorem for impedance at K temperatures when relaxation processes are separated by a stated distance in the (log time constant, activation energy) plane, with matching impossibility and the fewest temperatures and frequencies.
+  - Value leaf: `V-1150`
+  - User's comment: 
+  - Gates: search: Multi-temperature relaxation-time analysis and joint Gaussian-process inversion exist (2024); no uniqueness theorem or threshold found. | worker's rating: low-mid; would mostly certify existing practice
+  - From: patch 59 (N-8), 28 November 2026
+- **L-264** (maybe; proposed by patch worker N (Opus), patch 59): A rule that picks the pulse shape, switching rate and electrode for alternating-polarity electrosynthesis to give a chosen product ratio, without a trial series
+  - Target (`RP-137`): Averaging bounds giving the band of switching rates where alternating polarity can change product ratios for EC mechanisms with finite-rate steps, the exact reachable set of ratios inside it under bounded current, and waveforms reaching each.
+  - Value leaf: `V-1149`
+  - User's comment: 
+  - Gates: search: Only a preprint theory for reversible redox reversal (per source); arXiv query found nothing further. | worker's rating: low-mid; reachable-set target already held in kin (L-193, L-219) and the mechanism is fitted
+  - From: patch 59 (N-9), 28 November 2026
+- **L-265** (maybe; proposed by patch worker N (Opus), patch 60): Magic-angle twisted devices that can be made on demand at a chosen angle with uniform twist, by an automated process instead of hand stacking
+  - Target (`T-P137`): Cone geometries where spiral twist depends only on topological data, the lattice of reachable twist angles and whether a magic angle is reachable within tolerance, and a bound on twist relaxation.
+  - Value leaf: `V-620`
+  - User's comment: 
+  - Gates: search: Supertwisted spirals with geometry-set twist exist (Science 2020) and are tunable with about 0.5 degree spread (2024); no topology-only design or magic-angle spirals found. | worker's rating: mid-high; pins a relaxing quantity to an integer for a capability that is manual today, but growth chemistry is laboratory work
+  - From: patch 60 (N-10), 28 November 2026
+- **L-266** (maybe; proposed by patch worker N (Opus), patch 60): A molecular pump built into a membrane that builds up a real chemical gradient, driven by repeated chemical or light cycles
+  - Target (`T-P138`): State networks and drive loops giving one molecule per cycle in a two-compartment membrane, an explicit slip-plus-backflow error per cycle versus barriers, period and gradient, and the least energy per cycle for a stated error.
+  - Value leaf: `V-603`
+  - User's comment: 
+  - Gates: search: Quantisation and no-pumping theorems exist (2009-2012); no application to membrane pumps or design-level error bound found. | worker's rating: mid; a proved error rate per cycle for a pump that does not exist yet, but membrane insertion is chemistry
+  - From: patch 60 (N-11), 28 November 2026
+- **L-267** (maybe; proposed by patch worker N (Opus), patch 60): An instrument-and-controller scheme that reads the composition of a mixed plastic bale (for example by solid-state nuclear magnetic resonance) and sets the recycling recipe from it
+  - Target (`T-P139`): Isotope-ratio codes for plastics unmixable for blends of up to k grades, the maximum number of grades for d channels at a stated weight resolution, and blends-of-blends decoding.
+  - Value leaf: `V-1361`
+  - User's comment: 
+  - Gates: search: Fluorescent tracer-based sorting exists (2022, 3 of 80 markers chosen); no isotope tracers in plastics found. | worker's rating: low; needs labelled-monomer cost and adoption by all producers
+  - From: patch 60 (N-12), 28 November 2026
+- **L-268** (maybe; proposed by patch worker N (Opus), patch 61): Several different 2D materials combined into one stack on a chip in a planned order, with spacing and twist set by design
+  - Target (`RP-2288`): A Mullins-Sekerka-type stability threshold for the contact front of van der Waals stacking (speed, curvature, diffusivity, adhesion energy, accumulated contaminant), a speed schedule keeping it stable over a stated sweep length with the guaranteed clean area per stack, and the clean-area-maximising stamp shape.
+  - Value leaf: `V-622`
+  - User's comment: 
+  - Gates: search: Slow front sweeping is published practice (2016-2026); no stability analysis of the contact front found. | worker's rating: low-mid; links two unlinked leaves of one note, but slow sweeping already works empirically
+  - From: patch 61 (N-13), 28 November 2026
+- **L-269** (maybe; proposed by patch worker N (Opus), patch 61): Building a chain one monomer at a time with enough accuracy per step to reach hundreds of units, with no protecting groups and minutes per step
+  - Target (`RP-2381`): For templates of n blocks with m contacts under periodic temperature drive, the best trade-off between growth per cycle and error per position, a block design and drive reaching it, and a proof of exponential growth above a stated drive amplitude.
+  - Value leaf: `V-838`
+  - User's comment: 
+  - Gates: search: Templated-ligation replication theory and experiments are active for nucleic acids (2014-2025); nothing found for synthetic two-letter polymers, but the theory may carry over. | worker's rating: mid-low; real capability gap, but partly in print and chemistry-limited
+  - From: patch 61 (N-14), 28 November 2026

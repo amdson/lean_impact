@@ -186,3 +186,10 @@ One line per session, appended.
 - Rated high: L-240 (fluid self-assembly of chips with staged checking, misplacement falling as a power of the stage count). Mid-high: L-244 (analog circuits whose answer does not depend on any capacitor value), L-247 (exactly k patches on a particle with identical sites, by programmed inhibition), L-250 (several chromatography runs decoded together as a tomography problem).
 - Yield: seeded wide, three patches, ten candidates, one high and two mid-high; two-note, two patches, six candidates, one mid-high.
 - The worker reports the tie-breaker vein largely used up, and that treating an instrument run as a measurement to design was the strongest move.
+
+## 28 November 2026: patch run, wave 3 second half (patches 57 to 61)
+
+- Worker N: 14 candidates added as L-256 to L-269. 12 searches, summaries only. None rated high; mid-high: L-256 (recognition units spaced on a Golomb ruler so synthetic sequence polymers copy without slipping), L-260 (a photoreactor whose braided strands are the light fibres, with a dose bound independent of size), L-265 (a layer twist fixed by a screw dislocation over a cone, so it cannot relax).
+- Yield: seeded wide with outside results, two patches, six candidates, two mid-high; seeded wide, one patch, three candidates, one mid-high; two-note, one patch, three candidates; random wide, one patch, two candidates from fourteen leaves.
+- Two starting ideas were found already published and dropped. Remarks added on V-620 and V-603.
+- Running: patches 62 to 66 and 67 to 71 (the last carries chemistry results out to other fields).
