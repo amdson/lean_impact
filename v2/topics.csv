@@ -50,16 +50,16 @@ MSC-05,MATH.discrete,Combinatorics,3,imported,,,0,0,,"read under version 1, run 
 MSC-52,MATH.discrete,Convex and discrete geometry,3,imported,,,1,0,,"read under version 1, run 1; leads in leads/run1/MSC-52.md"
 MATH.discrete.graph-theory,MATH.discrete,Graph theory,3,queued,,,9,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.discrete.combinatorial-designs-and-extremal-probl,MATH.discrete,Combinatorial designs and extremal problems,3,queued,,,10,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.discrete.computational-geometry,MATH.discrete,Computational geometry,3,queued,,,5,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.discrete.computational-geometry,MATH.discrete,Computational geometry,3,queued,,,6,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.discrete.tilings-packings-and-coverings,MATH.discrete,"Tilings, packings and coverings",3,queued,,,8,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.info,MATH,Information and coding theory,2,queued,,3,0,0,2026-11-27,result pass: notes/MATH.info.result.md
 ACM-information-theory,MATH.info,Information theory,3,imported,,,2,0,,"read under version 1, run 1; leads in leads/run1/ACM-information-theory.md"
 MSC-94,MATH.info,"Information and communication theory, circuits",3,imported,,,1,0,,"read under version 1, run 1; leads in leads/run1/MSC-94.md"
-MATH.info.error-correcting-codes,MATH.info,Error-correcting codes,3,queued,,,11,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.info.error-correcting-codes,MATH.info,Error-correcting codes,3,queued,,,13,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.info.source-coding-and-compression-theory,MATH.info,Source coding and compression theory,3,queued,,,2,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.info.network-information-theory,MATH.info,Network information theory,3,queued,,,5,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.info.network-information-theory,MATH.info,Network information theory,3,queued,,,6,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.info.codes-for-storage-and-memories,MATH.info,Codes for storage and memories,3,queued,,,10,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.info.sampling-and-compressed-sensing,MATH.info,Sampling and compressed sensing,3,queued,,,3,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.info.sampling-and-compressed-sensing,MATH.info,Sampling and compressed sensing,3,queued,,,5,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.mathphys,MATH,Mathematical physics and mechanics,2,queued,,1,0,0,2026-11-27,result pass: notes/MATH.mathphys.result.md
 MSC-70,MATH.mathphys,Mechanics of particles and systems,3,imported,,,2,1,,"read under version 1, run 1; leads in leads/run1/MSC-70.md"
 MSC-74,MATH.mathphys,Mechanics of deformable solids,3,imported,,,6,0,,"read under version 1, run 1; leads in leads/run1/MSC-74.md"
@@ -68,7 +68,7 @@ MSC-78,MATH.mathphys,"Optics, electromagnetic theory",3,imported,,,2,0,,"read un
 MSC-80,MATH.mathphys,"Classical thermodynamics, heat transfer",3,imported,,,1,0,,"read under version 1, run 1; leads in leads/run1/MSC-80.md"
 MATH.mathphys.kinetic-theory-and-transport,MATH.mathphys,Kinetic theory and transport,3,queued,,,7,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.mathphys.wave-propagation-and-scattering,MATH.mathphys,Wave propagation and scattering,3,queued,,,5,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.mathphys.homogenisation-and-the-mathematics-of-ma,MATH.mathphys,Homogenisation and the mathematics of materials,3,queued,,,14,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.mathphys.homogenisation-and-the-mathematics-of-ma,MATH.mathphys,Homogenisation and the mathematics of materials,3,queued,,,17,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP,,Computing and information,1,queued,,,0,0,,
 COMP.theory,COMP,Algorithms and theory of computation,2,queued,,1,0,0,2026-11-27,result pass: notes/COMP.theory.result.md
 ACM-design-and-analysis-of-algorithms,COMP.theory,Design and analysis of algorithms,3,imported,,,1,0,,"read under version 1, run 3; leads in leads/run3/ACM-design-and-analysis-of-algorithms.md"
@@ -152,7 +152,7 @@ INF-25,COMP.graphics,Geometric constraint solvers and CAD data exchange,3,import
 COMP.graphics.rendering-and-light-transport,COMP.graphics,Rendering and light transport,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.graphics.physics-based-animation,COMP.graphics,Physics-based animation,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.graphics.image-and-video-processing,COMP.graphics,Image and video processing,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-COMP.graphics.computational-fabrication,COMP.graphics,Computational fabrication,3,queued,,,0,6,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+COMP.graphics.computational-fabrication,COMP.graphics,Computational fabrication,3,queued,,,0,10,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.graphics.audio-and-speech-processing,COMP.graphics,Audio and speech processing,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.graphics.human-computer-interaction,COMP.graphics,Human-computer interaction,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.scientific,COMP,"Scientific, numerical and symbolic software",2,queued,,8,0,0,2026-11-27,value pass only: notes/COMP.scientific.value2.md
@@ -272,7 +272,7 @@ CHEM.soft.gels-foams-and-emulsions,CHEM.soft,"Gels, foams and emulsions",3,queue
 CHEM.soft.polymer-recycling-and-degradation,CHEM.soft,Polymer recycling and degradation,3,queued,,,0,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano,CHEM,Nanoscience and self-assembly,2,queued,speculative,13,0,0,2026-11-27,value pass only: notes/CHEM.nano.value.md; notes/CHEM.nano.value2.md
 CHEM.nano.dna-nanotechnology-and-algorithmic-self,CHEM.nano,DNA nanotechnology and algorithmic self-assembly,3,queued,speculative,,0,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.nano.programmable-colloids-and-patchy-particl,CHEM.nano,Programmable colloids and patchy particles,3,queued,speculative,,0,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.nano.programmable-colloids-and-patchy-particl,CHEM.nano,Programmable colloids and patchy particles,3,queued,speculative,,0,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.nanoparticle-synthesis,CHEM.nano,Nanoparticle synthesis,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-machines-and-motors,CHEM.nano,Molecular machines and motors,3,queued,speculative,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-programming-and-chemical-react,CHEM.nano,Molecular programming and chemical reaction networks,3,queued,speculative,,0,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"

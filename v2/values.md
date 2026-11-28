@@ -1777,3 +1777,28 @@ Generated from `values.csv`.
   - Obstacles: a search summary of a thesis says there are no agreed interfaces, wavelengths or detector characteristics; design/standards.
   - Practice today: bespoke testbeds
   - From: prior (own). Note: wants: network operators | math: scheduling and resource-allocation algorithms with proved fairness and throughput under heralded entanglement
+- **V-356. Printed lattices, space trusses and light bridges certified by design to keep a stated share of stiffness and strength when each strut is independently missing or weak** (`COMP.graphics.computational-fabrication`, Computational fabrication)
+  - State: works at toy scale. Model: designed. Worth: speculative, moderate to large: qualification by test keeps printed lattices out of aircraft and implants
+  - Obstacles: efficient trusses have no redundancy; a lost strut can break a lattice or barely matter depending on the architecture (design)
+  - Practice today: test each design, or fail-safe optimisation that lists failure cases one at a time
+  - From: prior (own). Note: wants: aerospace and implant makers | math: weight overhead for tolerance of random strut loss
+- **V-357. A printed or extruded strand of hinged segments that folds itself into any three-dimensional shape, made at extrusion speed** (`COMP.graphics.computational-fabrication`, Computational fabrication)
+  - State: works at toy scale. Model: designed. Worth: speculative: far faster than layer-by-layer building if it works
+  - Obstacles: finding a folding order with no self-collision or locking; hinge errors add up along the chain (design); hinge actuation at small scale (physics)
+  - Practice today: motion planning by heuristics
+  - From: prior (own). Note: wants: makers of deployable and printed parts | math: collision-free folding order with an error bound
+- **V-358. Light structures in which overload or a defect always concentrates stress in a designed sacrificial region, whatever the defect pattern** (`COMP.graphics.computational-fabrication`, Computational fabrication)
+  - State: works at toy scale. Model: designed. Worth: speculative, moderate
+  - Obstacles: the protection is shown for idealised pinned joints; real joints are stiff and extra interactions between cells dilute the effect (model partly idealised)
+  - Practice today: experiments and numerical studies of single lattices
+  - From: prior (own). Note: wants: makers of light structures | math: protection proved under stiff joints and bounded disorder
+- **V-359. A catalogue of printable structured materials that provably covers every achievable stiffness behaviour, so an engineer picks a behaviour and gets a printable structure** (`COMP.graphics.computational-fabrication`, Computational fabrication)
+  - State: works at cost. Model: designed. Worth: speculative, moderate: optimisation plus specialists already get good designs one at a time
+  - Obstacles: families are found by clustering with no proof of coverage; the known proof of achievability needs nested scales that cannot be printed (design)
+  - Practice today: topology optimisation per design
+  - From: prior (own). Note: wants: designers of printed parts | math: the achievable set for one length scale and a minimum feature size
+- **V-360. One stock mixture of self-assembling parts from which any one of many stored structures grows when its seed is added** (`CHEM.nano.programmable-colloids-and-patchy-particl`, Programmable colloids and patchy particles)
+  - State: works at toy scale. Model: designed. Worth: speculative: one synthesis run, many products
+  - Obstacles: when structures share parts, mixed hybrids form once too many are stored (design)
+  - Practice today: random choice of structures; parameter search
+  - From: prior (own). Note: wants: makers of programmed nanostructures | math: capacity of the mixture and a designed library reaching it

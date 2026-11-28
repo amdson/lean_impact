@@ -428,3 +428,57 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: G2 fails
   - From: link pass 3, 27 November 2026
+- **L-072** (maybe; proposed by coordinator, patch 1): Printed lattices, space trusses and light bridges certified by design to keep a stated share of stiffness and strength when each strut is independently missing or weak
+  - Target (`T-P01`): Structures that carry load from unreliable struts, with a proved weight overhead. Von Neumann's question asked of structures. Kin: L-002, L-022, L-068.
+  - Value leaf: `V-356`
+  - User's comment: 
+  - Gates: search: simulations and case-by-case fail-safe optimisation exist, no overhead bound or threshold found
+  - From: patch 1, 27 November 2026
+- **L-073** (maybe; proposed by coordinator, patch 1): A printed or extruded strand of hinged segments that folds itself into any three-dimensional shape, made at extrusion speed
+  - Target (`T-P02`): Making a solid by folding a printed strand, with a proved collision-free folding order and an error bound.
+  - Value leaf: `V-357`
+  - User's comment: 
+  - Gates: search: existence proved 2011, planning left to heuristics, nothing on error accumulation
+  - From: patch 1, 27 November 2026
+- **L-074** (maybe; proposed by coordinator, patch 1): Light structures in which overload or a defect always concentrates stress in a designed sacrificial region, whatever the defect pattern
+  - Target (`T-P03`): Lattices whose damage goes where the designer put it, proved for realistic joints and disorder.
+  - Value leaf: `V-358`
+  - User's comment: 
+  - Gates: search: experiments 2022 and numerics 2024, no guarantee; model partly idealised
+  - From: patch 1, 27 November 2026
+- **L-075** (maybe; proposed by coordinator, patch 1): A catalogue of printable structured materials that provably covers every achievable stiffness behaviour, so an engineer picks a behaviour and gets a printable structure
+  - Target (`T-P04`): A catalogue of printable materials that provably covers what is achievable.
+  - Value leaf: `V-359`
+  - User's comment: 
+  - Gates: search: single-scale achievable set open; practice already gets good designs one at a time
+  - From: patch 1, 27 November 2026
+- **L-076** (maybe; proposed by coordinator, patch 1): Holographic displays that show true 3D images in real time on a headset or screen
+  - Target (`T-P05`): How many phase-only frames a holographic display needs for a speckle-free image.
+  - Value leaf: `V-234`
+  - User's comment: 
+  - Gates: search: frame count chosen by hardware, no bound found; pixel size is the main obstacle and is hardware
+  - From: patch 1, 27 November 2026
+- **L-077** (maybe; user): Large crystals and devices built from many different self-assembling parts with high yield, by designing the assembly pathway rather than the bonds
+  - Target (`T-P06`): A self-assembly design that reaches full yield at any temperature below melting, by seeding a growth front; the threshold-saturation theorem of coding carried to assembly. Kin: L-001, L-004, L-066.
+  - Value leaf: `V-189`
+  - User's comment: 28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list. On this one: interesting, but very similar to prior ideas.
+  - Gates: search: theorem proved for codes and coupled magnet chains, no application to assembly found
+  - From: patch 2, 28 November 2026
+- **L-078** (maybe; user): One stock mixture of self-assembling parts from which any one of many stored structures grows when its seed is added
+  - Target (`T-P07`): Capacity of one pot of parts that builds any of many structures on demand, and a designed library reaching it.
+  - Value leaf: `V-360`
+  - User's comment: 28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list.
+  - Gates: search: question posed 2015, estimates for random and one designed scheme, no converse; partly asked already
+  - From: patch 2, 28 November 2026
+- **L-079** (maybe; user): A computer built from billions of randomly flawed nanowire or molecular switches, made working by compiling the circuit around each chip's own defect map
+  - Target (`T-P08`): How few tests per chip a defect-ridden switch grid needs. The part L-037 and L-064 leave out; they assume the defect table is known.
+  - Value leaf: `V-185`
+  - User's comment: 28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list.
+  - Gates: search: defect-aware and defect-unaware mapping both published, trade-off not stated
+  - From: patch 2, 28 November 2026
+- **L-080** (maybe; user): Memory and logic made by self-assembly that is tested, addressed and repaired without external reading of every part
+  - Target (`T-P09`): A chip fabric that finds and routes around its own manufacturing defects by a local rule. Same family as L-065, with permanent defects.
+  - Value leaf: `V-192`
+  - User's comment: 28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list.
+  - Gates: search: narrower than expected; one-bit memory classified, impossibility for simple two-dimensional rules
+  - From: patch 2, 28 November 2026

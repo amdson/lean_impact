@@ -17,7 +17,7 @@ Passes over one-line summaries of the whole tree produced links that mostly fail
 4. **Do not filter on these:** a theorem does not have to exist already, and no source has to name the gap. New ideas are usually unnamed.
 5. **Run one web search per idea** to see whether it is already done and what stops the capability. Read the result summary; open a page only if the summary is unclear.
 6. **Write the patch file** `v2/patches/patch_NN_<short name>.md` in the form of patch 1: what was read; candidates in your order, each with where it came from, capability, model, failure, target, search result, worth, and kin (related links or leaves); what was considered and not written up, with one line of reason each; what you noticed; sources for the searches.
-7. **Stop there.** Do not add the candidates to the csv files. The user grades the patch file first; candidates they like are then added to the tree as value leaves, result leaves and links.
+7. **Add every written-up candidate to the tree** as a link (with a new value leaf and a result leaf where none fits), following "Adding to the tree" in `CLAUDE.md`. Grade `maybe` with `proposed by coordinator, patch NN` until the owner grades it. The owner reads links in bulk from the tree, so a candidate that is only in the patch file is lost.
 
 ## What makes a candidate good
 

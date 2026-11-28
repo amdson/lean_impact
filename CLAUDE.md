@@ -17,7 +17,7 @@ The default task is a **patch pass**: read two or three notes in full, associate
 
 If the owner says "run a patch" with no more detail, choose the pairing yourself, avoid pairings already in `v2/patches/`, and write the file. If they name fields, use those.
 
-When the owner grades a patch, add the candidates they like to the tree (see "Adding to the tree").
+Every candidate written up in a patch goes into the tree as a link straight away, graded `maybe` as a proposal (see "Adding to the tree"). The owner reads links in bulk from the tree; when they grade, record the grade and their words on the link.
 
 ## Layout
 
@@ -49,7 +49,7 @@ Do not rerun `import_v1.py`, `restructure_taxonomy.py`, `link_pass1.py`, `link_p
 ## Adding to the tree
 
 - Copy the csv file to `backups/` first.
-- New ids continue the existing series: `V-356` onward for values, `L-072` onward for links. For result leaves written for a link, use a short new prefix (for example `T-P01`) and say in `origin` where it came from.
+- New ids continue the existing series: `V-361` onward for values, `L-081` onward for links. For result leaves written for a link, use a short new prefix (patches use `T-P01` onward; `T-P10` is next) and say in `origin` where it came from.
 - Every leaf needs a `topic` that exists in `topics.csv`, a `mark` (`in source` or `own`) and an `origin`.
 - A link's `grade` is `strong`, `maybe` or `no`. Only the owner sets a final grade; write `proposed by ...` in `grade_by` otherwise, and put their words in `user_comment` when they give them.
 - After any change: run `check.py`, `make_views.py` and `build_viewer.py`, and add a dated entry to `v2/log.md`.
