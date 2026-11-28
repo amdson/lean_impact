@@ -6667,3 +6667,23 @@ Generated from `values.csv`.
   - Obstacles: From a search summary only (read in full: no): a simulation of zone annealing found defect-free patterns below a gradient speed of about 5 micrometres per second, and a templating pattern allowed faster speeds. The thermodynamic model stops at the question of which kinetic path wins, as S5 shows. Mostly physics and simulation.
   - Practice today: zone annealing and solvent vapour annealing, found by trial
   - From: search; https://www.osti.gov/pages/servlets/purl/1487452 (own (search summary seen)). Note: wants: makers of large-area ordered block copolymer films (patterning, membranes) | math: none seen; a bound on defect density versus sweep speed from a defect-motion model is the object
+- **V-1371. Mirror-image or site selectivity beyond the limit set by the energy gap between competing transition states, by adding a fuel-driven proofreading loop to a moderately selective catalyst** (`CHEM.synthesis.stereochemistry-and-asymmetric-synthesis`, Stereochemistry and asymmetric synthesis)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: No synthetic small-molecule catalyst proofreads; no design rule for which real elementary steps can supply two independent discriminations and an irreversible fuel step; fuel side products and turnover loss
+  - Practice today: 
+  - From: prior (own)
+- **V-1372. Programmable multiphase liquids: a mixture of N designed species that separates into K chosen coexisting phases with chosen compositions, for compartmentalised chemistry, sorting or storage** (`CHEM.physical.thermodynamics-and-phase-equilibria`, Thermodynamics and phase equilibria)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: Off-target condensed phases can be more stable than the designed ones; design uses a regularisation heuristic with no proof; real components only approximately pairwise
+  - Practice today: 
+  - From: prior (own)
+- **V-1373. Two-dimensional framework crystals with a flat electronic band set by the chosen lattice graph, giving correlated states without hand-stacked twist angles** (`CHEM.nano.two-dimensional-materials`, Two-dimensional materials)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: Flatness is destroyed by longer-range hopping and disorder; synthesising a framework of a chosen graph is the main obstacle
+  - Practice today: 
+  - From: prior (own)
+- **V-1374. Molecules, polymers and woven sheets of any chosen knot or link type made on demand by template-directed synthesis** (`CHEM.nano.molecular-machines-and-motors`, Molecular machines and motors)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: Each molecular knot (up to about nine crossings) is a separate campaign; no general method maps a target topology to a template; wrong closures give topological isomers; helicate yields
+  - Practice today: 
+  - From: prior (own)

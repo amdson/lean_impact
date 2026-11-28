@@ -156,3 +156,11 @@ One line per session, appended.
 - Imported the last three result notes (gels, polymer sequence control, liquid crystals): 62 result leaves. Totals: 1,333 value leaves, 2,818 result leaves.
 - Remark on L-167 (weakened: arbitrary chain-length distributions were built in a flow reactor in 2020) and on V-830.
 - Worker's findings, unchecked: a paste stops flowing exactly when the pressure gradient is below the yield stress times a geometric constant of the channel cross-section; the fewest joins needed to build a sequence equals the smallest-grammar problem (a 2026 proof); the standard liquid-crystal energy may have no minimiser for some constants.
+
+## 28 November 2026: patch run, wave 1 (patches 32 to 41)
+
+- Two Opus workers, five patches each on the new chemistry. 33 candidates added as L-176 to L-208, with each worker's rating in `gates`. Searches: 24 in total, summaries only; one page opened.
+- Rated high by their workers: L-179 (a synthetic catalyst that proofreads), L-186 (setting several photoswitch species independently by colour and timing), L-192 (a temperature programme that lowers assembly error with no extra part types), L-196 (a hard-to-nucleate crystal reached by folding an easy parent crystal). Mid-high: L-182, L-193, L-197, L-199, L-206.
+- Yield by form: seeded wide, six patches, 19 candidates, three high; two-note, one patch, three candidates, one high; same-topic pairs, two patches, nine candidates, none high; random wide, one patch, two candidates, none high. Recorded as a ROOT remark.
+- Remarks added on RP-2095, V-1323 and V-799.
+- Wave 2 started: patches 42 to 46 (life sciences and medicine with chemistry seeds) and 47 to 51 (nanoscience, materials, electronics, fabrication, optics).
