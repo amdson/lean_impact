@@ -65,6 +65,7 @@ Instructions are in `v2/briefs/link_check.md`. The test is negative. A link is h
 - Only the hosts allowed in the `lean_impact` cloud environment open: arXiv (`arxiv.org/html/<id>`, `arxiv.org/pdf/<id>`, `export.arxiv.org`), Europe PMC full text (`www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`), Wikipedia, `www.osti.gov`, `drops.dagstuhl.de`, `hal.science`. Publisher sites return bot checks; do not try to get around them.
 - The web-search allowance is 200 per turn, shared by all workers. Cap workers at four searches per unit and point them at the arXiv query interface (`export.arxiv.org/api/query`, requests about 20 seconds apart).
 - Workers finish six units in 15 to 25 minutes whatever time is budgeted. For a longer run, send waves.
+- Europe PMC full text of open-access papers, found through its search interface, was the best source for recent chemistry. arXiv html pages sometimes come back empty; use the pdf.
 - Single-topic passes (note file `<topic id>.value2.md` or `<topic id>.result.md`) gave better-sourced leaves than whole-subfield passes.
 
 ## Writing for the owner

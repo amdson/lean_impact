@@ -97,3 +97,9 @@ One line per session, appended.
 - Imported the value pass on six analytical-chemistry topics (58 leaves) and the synthesis value notes finished so far: 112 value leaves, total 1,100.
 - Worker's strongest analytical leaves: separating a thousand components by designing where each elutes (random placement needs twenty times the capacity); a sensor array read out for more substances than it has sensors; quantifying molecules with no reference standard; a structure generator returning all and only the molecules consistent with the spectra; a complete search for every crystal form of a drug.
 - Next workers started as each finished: analytical results, physical-chemistry values.
+
+## 28 November 2026: chemistry sweep, wave 1 complete (synthesis values)
+
+- Synthesis value pass complete: 64 value leaves over six topics. Total value leaves 1,110.
+- Worker's findings, unchecked: route planners score 99 percent on reaching purchasable material but 28 percent on step-by-step plausibility, so the bottleneck has moved to verifying routes; at 5 percent error per step, under 40 percent of product is flawless after 20 automated steps; on a clean set of 3,552 experiments, selectivity for a new substrate could not be learned and random descriptors did as well as computed ones; the robot laboratory's recipes worked 30 percent of the time, with 11 of 17 failures put down to slow kinetics.
+- Wave 2 running: analytical results, physical-chemistry values and results.
