@@ -120,3 +120,9 @@ One line per session, appended.
 - Imported the analytical-chemistry result pass (114 leaves over six topics, 70 link hints) and finished notes from the materials lanes.
 - Worker's findings, unchecked: a theory of which receptor arrays carry the most information exists; reconstruction of a string from the masses of its substrings is a worked-out coding problem; the efficiency limit of magnetisation transfer under relaxation has an exact formula; the Rayleigh limit does not bound how well two light sources can be separated; a January 2024 single-author preprint claims the Pisot substitution conjecture (marked claimed, proofs not read).
 - One page's figures (a comparison of separation energies) could not be reconciled with the Fenske equation and are flagged unverified in the note.
+
+## 28 November 2026: chemistry sweep, wave 3 (materials values)
+
+- Imported the materials value pass (59 leaves over six topics); no page read in full.
+- Worker's strongest leaves, unchecked: a catalyst that beats the static rate maximum by oscillating its binding energies, and a catalytic ratchet past equilibrium conversion (a roadmap says experimental evidence is scarce); making any of about 330,000 predicted zeolites from a stated template and conditions; inverse design of interactions that assemble a given porous crystal; a crystal generator whose outputs are guaranteed local energy minima (about a third are today); predicting which crystal form actually forms.
+- A 2026 survey says no deep generative model has an independently confirmed prediction-first materials discovery.
