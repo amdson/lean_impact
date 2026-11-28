@@ -205,3 +205,7 @@ One line per session, appended.
 - Worker R carried chemistry results out to other fields: 17 candidates added as L-285 to L-301. 14 searches, summaries only. None rated high; mid-high: L-285, L-288, L-291, L-294, L-297.
 - Patch run totals: 40 patches (32 to 71), 126 proposed links (L-176 to L-301); 8 rated high and 24 mid-high by their workers. Yield by form is recorded as a ROOT remark. About three hours, two Opus workers at a time, two container restarts.
 - The tree: 1,381 value leaves, 2,818 result leaves plus the T-P series to T-P159, 301 links.
+
+## 28 November 2026: short view added
+
+- `make_views.py` now also writes `v2/links_top.md`: the 7 links graded strong, then 22 proposals rated high and 33 rated mid-high by their proposer, each with its screen line and a pointer to the patch file. About 68,000 characters against 370,000 for the full article.
