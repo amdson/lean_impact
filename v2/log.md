@@ -126,3 +126,8 @@ One line per session, appended.
 - Imported the materials value pass (59 leaves over six topics); no page read in full.
 - Worker's strongest leaves, unchecked: a catalyst that beats the static rate maximum by oscillating its binding energies, and a catalytic ratchet past equilibrium conversion (a roadmap says experimental evidence is scarce); making any of about 330,000 predicted zeolites from a stated template and conditions; inverse design of interactions that assemble a given porous crystal; a crystal generator whose outputs are guaranteed local energy minima (about a third are today); predicting which crystal form actually forms.
 - A 2026 survey says no deep generative model has an independently confirmed prediction-first materials discovery.
+
+## 28 November 2026: chemistry sweep, wave 3 (materials results)
+
+- Imported the materials result pass (101 leaves over six topics). Remarks added on the crystal-structure-prediction topic, V-026 and ROOT.
+- Worker's strongest hints, unchecked: a complete, continuous, polynomial-time invariant of crystals is a precisely stated open construction with a list of counterexamples; programmed catalysis has exact two-state solutions and an open conjecture on the best waveform; a feedback condition for a stable lithium interface; exact redundancy-against-wiring regions for defective circuits, open beyond two defects.

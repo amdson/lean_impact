@@ -244,7 +244,7 @@ CHEM.materials.battery-and-energy-materials,CHEM.materials,Battery and energy ma
 CHEM.materials.electronic-and-semiconductor-materials,CHEM.materials,Electronic and semiconductor materials,3,queued,,,19,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.materials.catalysts-and-surfaces,CHEM.materials,Catalysts and surfaces,3,queued,,,17,10,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.materials.composites-and-structural-materials,CHEM.materials,Composites and structural materials,3,queued,,,4,17,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.materials.materials-discovery-and-informatics,CHEM.materials,Materials discovery and informatics,3,queued,,,3,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.materials.materials-discovery-and-informatics,CHEM.materials,Materials discovery and informatics,3,queued,,,17,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.materials.porous-materials-and-membranes,CHEM.materials,Porous materials and membranes,3,queued,,,18,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.synthesis,CHEM,Organic and inorganic synthesis,2,queued,,6,0,0,2026-11-27,value pass only: notes/CHEM.synthesis.value2.md
 CHEM.synthesis.synthesis-planning-and-retrosynthesis,CHEM.synthesis,Synthesis planning and retrosynthesis,3,queued,,,22,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -252,7 +252,7 @@ CHEM.synthesis.homogeneous-and-organometallic-catalysis,CHEM.synthesis,Homogeneo
 CHEM.synthesis.flow-chemistry-and-automated-synthesis,CHEM.synthesis,Flow chemistry and automated synthesis,3,queued,,,23,16,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.synthesis.reaction-optimisation,CHEM.synthesis,Reaction optimisation,3,queued,,,21,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.synthesis.inorganic-and-solid-state-synthesis,CHEM.synthesis,Inorganic and solid-state synthesis,3,queued,,,17,12,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.synthesis.green-chemistry-and-route-selection,CHEM.synthesis,Green chemistry and route selection,3,queued,,,1,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.synthesis.green-chemistry-and-route-selection,CHEM.synthesis,Green chemistry and route selection,3,queued,,,1,10,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.synthesis.stereochemistry-and-asymmetric-synthesis,CHEM.synthesis,Stereochemistry and asymmetric synthesis,3,queued,,,16,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.analytical,CHEM,Analytical chemistry,2,queued,,,0,0,,
 CHEM.analytical.mass-spectrometry,CHEM.analytical,Mass spectrometry,3,queued,,,25,12,,"added from memory by the coordinating model, 27 November 2026; not from a source"
