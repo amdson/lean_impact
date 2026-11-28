@@ -4917,3 +4917,8 @@ Generated from `values.csv`.
   - Obstacles: today expert-tuned; related to V-354, which covers control settings; this leaf is the whole software stack. Design question
   - Practice today: hours-stable operation on 100 qubits (S3)
   - From: https://arxiv.org/html/2408.13687 (in source). Note: wants: builders of fault-tolerant quantum computers | math: none seen
+- **V-1021. A production line that measures each part on arrival and places it within a short buffer so that part errors cancel, giving product precision far above part precision with a proved bound** (`ENG.mechanical.assembly-and-factory-layout`, Assembly and factory layout)
+  - State: works at cost. Model: designed. Worth: speculative
+  - Obstacles: selective assembly is done by binning and heuristics; no rule relates buffer size to achievable precision
+  - Practice today: 
+  - From: prior (own)

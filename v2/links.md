@@ -770,3 +770,81 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: existence claimed in May 2026 (unreviewed preprint, news summaries only); perturbation stability listed as open | worker's rating: low; a famous crowded problem far from any device
   - From: patch 17 (C3), 28 November 2026
+- **L-129** (maybe; proposed by coordinator, patch 28): Brain and body MRI scanners that work in a normal room, with no shielding, using a light low-field magnet, with image quality good enough to replace a hospital scanner for common questions
+  - Target (`T-P50`): A light permanent magnet uniform to scanner grade as built, from blocks with one percent scatter, by a placement algorithm with a proved field error. Also the layout that makes cancellation easiest.
+  - Value leaf: `V-479`
+  - User's comment: 
+  - Gates: search: magnets are designed by genetic algorithms and need shimming; no placement of measured blocks with a bound found; undulator sorting by annealing exists (memory) | worker's rating: mid; linear designed model and a new algorithm, but annealing may already get most of the gain
+  - From: patch 28 (M1), 28 November 2026
+- **L-130** (maybe; proposed by coordinator, patch 28): Large trusses assembled from many struts to a stated precision with no global measurement system, because errors are corrected locally as they appear
+  - Target (`T-P50`): Truss or segmented-mirror shape error far below part tolerance by placing measured parts, with a bound and the value of spare parts. Measured-parts version of L-088.
+  - Value leaf: `V-410`
+  - User's comment: 
+  - Gates: search: mostly done as practice: NASA 1989 exchange heuristic cut surface error a hundredfold on 660-member trusses; no bound or limit found | worker's rating: low; heuristics already deliver most of the benefit
+  - From: patch 28 (M2), 28 November 2026
+- **L-131** (maybe; proposed by coordinator, patch 28): A production line that measures each part on arrival and places it within a short buffer so that part errors cancel, giving product precision far above part precision with a proved bound
+  - Target (`T-P51`): The curve of product precision against buffer size for online selective assembly, with a rule on the curve.
+  - Value leaf: `V-1021`
+  - User's comment: 
+  - Gates: search: online vector balancing is active (signs only, no buffer); manufacturing literature not searched | worker's rating: mid; clean new object, worth unclear
+  - From: patch 28 (M3), 28 November 2026
+- **L-132** (maybe; proposed by coordinator, patch 29): Fold-out mechanisms whose deployment is guaranteed to complete despite manufacturing tolerance, friction, thickness and temperature, not just in the nominal model
+  - Target (`T-P52`): Fold-out structures deployed by winding cables to marked lengths, where the length constraints admit only the design shape and the winding cannot stall in a wrong pocket. Builds on RP-1552; answers part of RP-1558.
+  - Value leaf: `V-868`
+  - User's comment: 
+  - Gates: search: cable-driven deployable bridges, towers and domes exist; none uses universal rigidity or proves a unique end state or a trap-free path | worker's rating: mid-high; new object from a clean theorem, but famous deployment failures were friction
+  - From: patch 29 (U1), 28 November 2026
+- **L-133** (maybe; proposed by coordinator, patch 29): A machine that designs, from a stated motion, a linkage of any number of joints that provably has no circuit or branch defects, no jamming and no collisions across the whole motion
+  - Target (`RP-1669`): A procedure that outputs a one-motor closed spatial linkage for a wanted path with no self-collision over the full cycle and a bound on the number of links.
+  - Value leaf: `V-697`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf's source states it open | worker's rating: mid; direct pairing of two existing leaves
+  - From: patch 29 (U2), 28 November 2026
+- **L-134** (maybe; proposed by coordinator, patch 30): Warehouse and delivery fleets of a thousand or more robots whose plans stay valid and efficient when some robots are late, slow or blocked
+  - Target (`RP-1609`): A decentralised dispatch and routing rule for a thousand-robot warehouse with the largest stable task rate proved, so plans need not be recomputed when robots are late. Kin of L-023.
+  - Value leaf: `V-904`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: mid; a new rule with a capacity theorem, close to L-023
+  - From: patch 30 (S1), 28 November 2026
+- **L-135** (maybe; proposed by coordinator, patch 30): Robot teams under learned control that are provably safe and also reach their goals (no deadlock), with safety and goal-reaching guaranteed together
+  - Target (`RP-1625`): A local collision-avoidance rule with no collision, no deadlock and bounded arrival time together, for any number of robots. The ground-robot form of the air-traffic link the owner graded strong.
+  - Value leaf: `V-896`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: mid-high; the open statement is exactly what the capability lacks
+  - From: patch 30 (S2), 28 November 2026
+- **L-136** (maybe; proposed by coordinator, patch 30): Folded structures at metre scale that deploy by one controlled motion and then carry real structural loads (a bridge, shelter or space boom), reconfigurable between several shapes
+  - Target (`RP-1558`): One large fold-out structure that opens by a simple motion and then holds its shape under load with no added supports. U1 in patch 29 is one route.
+  - Value leaf: `V-865`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: mid; open and named by the source, route unclear
+  - From: patch 30 (S3), 28 November 2026
+- **L-137** (maybe; proposed by coordinator, patch 30): Controllers synthesised from a safety specification for plants with tens or hundreds of state variables, by composing small verified pieces
+  - Target (`RP-1577`): A finite abstraction whose size does not grow with the number of state variables, so controllers with a probability-of-safety proof can be synthesised for plants with hundreds of states.
+  - Value leaf: `V-888`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: mid; would remove the stated scaling wall, but it is a guarantee on control that already works
+  - From: patch 30 (S4), 28 November 2026
+- **L-138** (maybe; proposed by coordinator, patch 30): Robot swarms compiled automatically from a mission statement, working at low robot density in real places
+  - Target (`RP-1627`): Given a mission and a library of robot types, an algorithm that outputs team composition and roles with a completion guarantee under stated failures.
+  - Value leaf: `V-419`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: low-mid; loosely posed
+  - From: patch 30 (S5), 28 November 2026
+- **L-139** (maybe; proposed by coordinator, patch 30): A method that either finds a safety certificate (barrier function) for a nonlinear stochastic system or proves no certificate of that form exists
+  - Target (`RP-1581`): Necessary and sufficient conditions for a barrier certificate to exist, giving a method that either finds one or proves none of that form exists.
+  - Value leaf: `V-889`
+  - User's comment: 
+  - Gates: search: not searched; the result leaf states it open from its source | worker's rating: low; a guarantee, and incomplete methods already work in practice
+  - From: patch 30 (S6), 28 November 2026
+- **L-140** (maybe; proposed by coordinator, patch 31): Buildings, data centres and ships that run on a direct-current bus with safe, standard protection and no alternating-current conversion stages
+  - Target (`T-P53`): Protection by designed signals: inverters programmed so every fault produces a pattern a local relay cannot mistake, with no need for large fault current. A constructive answer to RP-1089. Also V-302 and inverter-only grids (L-005).
+  - Value leaf: `V-304`
+  - User's comment: 
+  - Gates: search: all-inverter protection is an acknowledged open problem with no commercial relay; proposals are measured features and learned classifiers; no designed-signature scheme or guarantee found | worker's rating: mid-high; new object in a programmable system where the failure is inside the model; standards may limit what inverters may do
+  - From: patch 31 (F1), 28 November 2026
+- **L-141** (maybe; proposed by coordinator, patch 31): A meshed direct-current transmission grid with many terminals, where faults are located and cleared within milliseconds without taking the whole network down
+  - Target (`T-P54`): Fewest stations that locate every fault in a meshed direct-current grid within a millisecond from travelling-wave arrival times.
+  - Value leaf: `V-302`
+  - User's comment: 
+  - Gates: search: partly done: a 2021 paper bases sensor placement on the metric dimension of the grid graph; faults inside edges, unknown time and timing error not seen | worker's rating: low-mid; partly done
+  - From: patch 31 (F2), 28 November 2026

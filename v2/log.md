@@ -56,3 +56,13 @@ One line per session, appended.
 - Searches were capped at four per unit and did not run out; most papers were found through the arXiv query interface. Reading: four to six pages per unit, mostly introduction, open problems and conclusion; a handful in full; some sources by abstract only. Every note's Sources section says which.
 - Imported: 227 value leaves and 418 result leaves, 298 link hints. Totals: 983 value leaves, 2,143 result leaves, 1,131 link hints, 128 links.
 - Corrections recorded as remarks on L-001, L-005, L-043, L-078, V-037, V-050 and ROOT. A "Web access in cloud sessions" section was added to CLAUDE.md.
+
+## 28 November 2026: seeded patches 28 to 31 by the coordinator
+
+- Owner asked for seeded patches over the new material for an hour, by the coordinator and two Opus workers (patches 18 to 27, in progress when this was written).
+- Coordinator's territory: control, mechanical, aerospace, power, medical and markets notes. Read leaf titles widely and a few sections in full; five web searches.
+- Patch 28 (errors cancelled by placing measured parts): L-129 to L-131. The truss version (L-130) is mostly done in practice since 1989.
+- Patch 29 (one final state): L-132 (cable-wound structures whose length constraints admit one shape), L-133.
+- Patch 30 (open result leaves paired with value leaves of the same topic, no search): L-134 to L-139.
+- Patch 31 (faults that announce themselves): L-140 (inverters programmed with fault signatures so protection is decodable), L-141 (partly done).
+- New leaves: V-1021, T-P50 to T-P54. All links graded maybe as proposals.
