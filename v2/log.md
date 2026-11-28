@@ -91,3 +91,9 @@ One line per session, appended.
 - Owner asked for sweeps to expand the chemistry sections. Run as waves of three Sonnet workers, six single-topic passes each. `briefs/value_short.txt` regenerated first (984 values).
 - Imported the result pass on six synthesis topics: 96 result leaves, 70 link hints. Each note read four to six pages in part; search summaries and memory are marked in the notes.
 - Reported by the worker, unchecked: exact success probability of a synthesis plan is NP-hard; an earlier hardness proof for the assembly index was reported invalid; the chemical programming language's universality is shown for finite tapes only; a Wikipedia page says all twelve missing Hadamard orders below 2000 were constructed in August 2026 with AI assistance.
+
+## 28 November 2026: chemistry sweep, wave 1 (analytical values, synthesis values so far)
+
+- Imported the value pass on six analytical-chemistry topics (58 leaves) and the synthesis value notes finished so far: 112 value leaves, total 1,100.
+- Worker's strongest analytical leaves: separating a thousand components by designing where each elutes (random placement needs twenty times the capacity); a sensor array read out for more substances than it has sensors; quantifying molecules with no reference standard; a structure generator returning all and only the molecules consistent with the spectra; a complete search for every crystal form of a drug.
+- Next workers started as each finished: analytical results, physical-chemistry values.
