@@ -8,7 +8,7 @@ Theory in electronics is mostly about designed systems: circuits, clocks, memori
 - S2 | search result summaries on vectorless power-grid verification (Abdul Ghani and Najm, Toronto group) | read in full: no | summaries of abstracts only | new leaves: 1
 - S3 | https://ar5iv.labs.arxiv.org/html/2402.07443 (Saha and Ye 2024, I/O complexity of attention) plus search summaries on the backward-pass paper (Li, Liang, Shi, Song, Zhou 2024) | read in full: no | read abstract and introduction; proofs not read; backward pass from summary | new leaves: 1
 - S4 | search result summaries on algebraic verification of integer multipliers (Kaufmann, Biere, Kauers; Ritirc; Sayed-Ahmed et al.) | read in full: no | summaries only | new leaves: 1
-- S5 | search result summaries on gradient clock synchronisation (Fan and Lynch; Lenzen, Locher, Wattenhofer) | read in full: no | summaries only | new leaves: 1
+- S5 | https://arxiv.org/html/1005.2894 (Kuhn, Lenzen, Locher, Oshman, optimal gradient clock synchronisation in dynamic networks) plus search summaries on Fan and Lynch and Lenzen, Locher, Wattenhofer | read in full: no | read abstract and introduction; analysis not read | new leaves: 1
 - S6 | https://arxiv.org/html/2605.08973 (Jiang et al. 2026, single-error detection thresholds for analog error-correcting codes) plus search summaries on Roth, Song and Cai | read in full: no | read abstract, introduction and definitions (about the first 7000 of 65000 characters); proofs not read | new leaves: 1
 - S7 | search result summaries on largest defect-free part of a defective crossbar | read in full: no | summaries only | new leaves: 1
 - S8 | search result summaries on circuit lower bounds (Li and Yang 2021; a 2026 claim of 3.5n, unverified) | read in full: no | summaries only | new leaves: 1
@@ -251,7 +251,7 @@ Theory in electronics is mostly about designed systems: circuits, clocks, memori
 ### R: Gradient clock synchronisation: in a network of nodes with drifting clocks and uncertain message delays, the difference between neighbouring nodes cannot be kept below order log D over log log D, where D is the network diameter (Fan and Lynch 2004), and an algorithm achieving order log D exists (Lenzen, Locher, Wattenhofer 2010).
 - topic: ACM-vlsi-design
 - status: partial
-- detail: gap between the two bounds is a factor of log log D; also open is how these bounds change with faults (some results on grids with Byzantine faults exist but not checked here).
+- detail: gap between the two bounds for neighbours is a factor of log log D; Kuhn, Lenzen, Locher, Oshman extend the upper bound to networks whose links appear and disappear: nodes staying at distance d keep skew O(d log(D/d)), stabilising within O(D) time, which they prove optimal in stabilisation time; effect of node faults on these bounds is open (results on grids with Byzantine faults exist but were not checked).
 - type: tight-up-to-small-factor bound for a distributed design
 - used: studied for on-chip clock grids; not in production designs
 - mark: in source
