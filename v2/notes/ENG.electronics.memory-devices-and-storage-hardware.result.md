@@ -129,6 +129,15 @@ Theory about memory and storage hardware is mostly coding theory and queueing-st
 - mark: own
 - source: prior
 
+### R: Sequence reconstruction (Levenshtein): if a word from a code is read several times through independent copies of a channel that deletes or substitutes symbols, the number of distinct noisy copies needed to determine the word exactly is a function of the code's minimum distance and the error count, and it is much smaller than the number needed for a code-free word; in racetrack memory the copies come from heads at fixed distances, so their errors are shifted copies of one another and Levenshtein's general counts do not apply directly.
+- topic: ENG.electronics.memory-devices-and-storage-hardware
+- status: partial
+- detail: The framework is named in S2 and S3 as the model behind multi-head reading; the exact counts are my recollection of Levenshtein 1997 and 2001 and were not checked. Missing: exact reconstruction counts for the correlated shifted-copy channel, and for codes with redundancy below the single-head optimum.
+- type: reconstruction count from several noisy reads
+- used: motivates multi-head reading in racetrack memory and multi-pass reading in DNA storage
+- mark: own
+- source: S2
+
 ## Link hints
 - Stuck-at capacity codes with V-136: dense memory tolerant of drift needs codes for frozen or drifted cells.
 - Balanced codes for threshold-free reading with V-136: drift handled without recalibration.
