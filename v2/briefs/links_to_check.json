@@ -1,0 +1,162 @@
+[
+ {
+  "id": "L-012",
+  "result": "A condition on relay settings and inverter fault behaviour, checkable for a whole network at once, that guarantees every fault is isolated and no healthy line is disconnected, for networks with two-way flow and fault currents close to load currents.",
+  "value": "Protection settings for grids with two-way power flow and weak fault current, proved to isolate every fault and no healthy line",
+  "obstacles": "inverters limit fault current by their own control law, so classical overcurrent logic fails (design question)",
+  "target": "A network-wide protection condition for grids with weak, two-way fault current. Companion to L-005: a grid of inverters alone needs both a stability rule and protection that still works.",
+  "vsource": "prior"
+ },
+ {
+  "id": "L-013",
+  "result": "An explicit circuit construction with small constants that computes correctly when each gate fails with probability between one in a thousand and one in a million, with a proved bound on output error and overhead well under the classical schemes.",
+  "value": "Digital logic on flexible or printed substrates that works at useful gate counts despite defect rates that kill most conventional chips",
+  "obstacles": "device variability and defects (physics, but a design response is in the model); area-heavy circuits (design question)",
+  "target": "Logic constructions with a proved yield as a function of gate count and defect rate, for printed and flexible circuits where a sizeable fraction of devices is dead on arrival. Re-homes L-002 to a technology that exists today.",
+  "vsource": "https://spectrum.ieee.org/plastic-microprocessor"
+ },
+ {
+  "id": "L-014",
+  "result": "For a photonic device layout and a bounded set of geometry errors (width, thickness, etch depth), a computable bound on the worst deviation of its response over the whole set, and a design method that returns layouts meeting a stated bound.",
+  "value": "Photonic chips that work at their designed response despite fabrication variation, with no per-chip heater tuning",
+  "obstacles": "nanometre-scale width and thickness variation shifts resonances (design question: topologies insensitive by construction are few); temperature (physics, partly design)",
+  "target": "A worst-case bound on a photonic circuit over all fabrication errors in a tolerance set, and layouts that meet it, so chips need no per-chip heater tuning. The mathematics extends PHY-071 (bounds on the best possible photonic design) from the nominal device to the worst case. Also serves V-022, V-139 and V-175.",
+  "vsource": "https://arxiv.org/pdf/2603.21313"
+ },
+ {
+  "id": "L-015",
+  "result": "A layout for a programmable mesh of optical interferometers in which the output error caused by imperfect elements stays bounded, or grows more slowly than the square root of depth, as the mesh grows, with a proof and a matching lower bound for meshes without correction.",
+  "value": "Analog optical neural-network meshes whose output error provably shrinks or stays bounded as the mesh grows",
+  "obstacles": "error accumulation through stages, limited ability to measure internal errors, precision of analog devices (design question; some physics in noise); simulation not validated on hardware",
+  "target": "A mesh layout whose error stays bounded as it grows, deciding whether analog optical computing can scale at all.",
+  "vsource": "https://news.mit.edu/2022/scaling-analog-optical-computing-1129"
+ },
+ {
+  "id": "L-016",
+  "result": "How much each home may export to the grid. dynamic operating envelope (DOE) calculation algorithm for unbalanced three-phase distribution networks: robust feasibility of all simultaneous setpoints inside the envelope under network-model and forecast uncertainty, with fair allocation optimal",
+  "value": "Millions of home batteries, heaters and vehicle chargers coordinated as one power plant, with provable feeder limits and market rules that remain honest",
+  "obstacles": "no common protocol across makers and no agreed rules for who may command what (partly design question: protocol with a guarantee); customer willingness and finance (economics, not mathematics)",
+  "target": "Export and import limits for each home that are proved safe for the feeder using local information only, so millions of small devices can be run as one plant.",
+  "vsource": "https://www.utilitydive.com/news/virtual-power-plants-vpp-der-distributed-energy-resources-derms/713282/"
+ },
+ {
+  "id": "L-017",
+  "result": "Scheduling power plants with full network physics. solver for security-constrained unit commitment with AC power flow (SC-UC-ACOPF, MINLP): valid relaxation bound and optimality-gap certificate; worst-case solve time and convergence",
+  "value": "Electricity markets cleared with the true alternating-current network physics at full scale",
+  "obstacles": "nonconvex physics combined with yes/no commitment decisions inside a deadline (design question: algorithm and relaxation quality); pricing of non-convex costs is unsettled (design and economics)",
+  "target": "Electricity market clearing on the full network physics, by a relaxation with a proved gap and a repair step with a stated cost bound. D-A3 and R3-ETO-016 are the companion results.",
+  "vsource": "https://arxiv.org/html/2404.00200v1"
+ },
+ {
+  "id": "L-018",
+  "result": "Failure cases that provably cover the others. an algorithm that returns such a covering set with a proof, and a bound on its size for realistic network structure.",
+  "value": "Study of a new generator's connection to the grid done by a program with a proved-correct answer, not by months of manual case-by-case simulation",
+  "obstacles": "studies repeat many dependent power-flow runs, and the answer for one request changes with others in line (design question: study order and sharing rules); data entry is manual (process, not mathematics)",
+  "target": "A set of study cases proved to cover all others, re-homed from operations to grid connection studies, so a batch of connection requests is cleared by one certified screen.",
+  "vsource": "https://www.energy.gov/cmei/i2x/doe-distributed-energy-resource-interconnection-roadmap"
+ },
+ {
+  "id": "L-020",
+  "result": "A decentralised rule set with a proof that no two vehicles come within a set distance and every vehicle reaches its destination, at a stated density and under stated bounds on sensing and wind.",
+  "value": "Automatic satellite collision avoidance among competing operators without human coordination",
+  "obstacles": "operators use different risk thresholds and data (design of protocol); disagreement on risk estimates 1-in-5 versus 1-in-50 (modelling).",
+  "target": "The air-traffic result of L-007 re-homed to orbit: a manoeuvre rule each operator follows, with proved separation, bounded fuel and no mutual deadlock under bounded position uncertainty.",
+  "vsource": "https://carnegieendowment.org/research/2023/09/promoting-international-cooperation-to-avoid-collisions-between-satellites"
+ },
+ {
+  "id": "L-021",
+  "result": "For the standard model of light in optical fibre, either a transmission scheme whose proved rate keeps growing with power beyond the point where present schemes peak, or an upper bound on capacity that falls below the linear-channel bound.",
+  "value": "Fibre transmission schemes that beat the nonlinear capacity limit in deployed systems (coding and shaping designed for the nonlinear channel)",
+  "obstacles": "signal-noise interaction not invertible (design/theory); decoder power (design)",
+  "target": "A scheme or bound for the nonlinear fibre channel. Every installed fibre would carry more if a scheme existed; a bound would end a stalled line of work. Also serves V-179.",
+  "vsource": "https://arxiv.org/pdf/1802.09120"
+ },
+ {
+  "id": "L-022",
+  "result": "A family of thin shells or lattices whose buckling load, for every imperfection up to a stated amplitude, is proved to stay within a stated fraction of the ideal load.",
+  "value": "Lightweight lattice and shell structures designed from a proved buckling-safe construction with no knockdown factor",
+  "obstacles": "imperfection sensitivity of buckling (physics-in-model, design question).",
+  "target": "Shells and lattices that are provably insensitive to imperfection, removing the empirical knockdown factor in launch vehicles and light structures. Also serves V-020 and V-143.",
+  "vsource": "prior"
+ },
+ {
+  "id": "L-037",
+  "result": "For a grid of switches in which each is defective independently with a stated probability, the largest defect rate at which any circuit of n gates can be laid out on a grid of size proportional to n with high probability, and a fast algorithm that finds the layout.",
+  "value": "A computer built from billions of randomly flawed nanowire or molecular switches, made working by compiling the circuit around each chip's own defect map",
+  "obstacles": "no mapping with guaranteed success below a stated defect rate; compiler search is a hard combinatorial problem and results depend on how the same function is rewritten (design questions, S3); testing every junction to build the defect table at scale (design plus experiment)",
+  "target": "A sharp threshold and a layout algorithm for building circuits on randomly defective switch grids. This is the configure-around-defects route to bottom-up hardware, abandoned after the 2000s; it pairs with L-001 and L-002. Also serves V-288, V-192 and V-284.",
+  "vsource": "https://www.eet.bme.hu/~mizsei/Nanoelektronika,%20nanotechnol%c3%b3gia/Nanoelektronika/nanowirelog.pdf"
+ },
+ {
+  "id": "L-038",
+  "result": "A switching sequence and a sizing rule under which a set of current-limited inverters energises a dead network step by step, with proved bounds on inrush current and proved stability at every step.",
+  "value": "A grid made of inverters from many makers that can restart itself after a total blackout, with the restart sequence shown correct beforehand",
+  "obstacles": "black start today relies on a few large synchronous machines; inverters have current limits, so switching on transformers and lines causes inrush they cannot carry; makers keep control code private (S4); no standard test (design question plus industry practice)",
+  "target": "A proved restart sequence for a grid of inverters after a total blackout. Third member of the inverter-grid group with L-005 (stability) and L-012 (protection).",
+  "vsource": "https://aledan.ece.illinois.edu/files/2022/01/HICSS_2022.pdf"
+ },
+ {
+  "id": "L-039",
+  "result": "A condition each inverter can check at its own terminals that guarantees stability of any network built from such devices, and that practical controllers satisfy.",
+  "value": "A software update to millions of inverters re-certified for grid stability in minutes, not by repeating studies for each plant",
+  "obstacles": "S4 says vendors will not disclose control code, and nonlinear control, machine learning at the grid edge and over-the-air updates \"compound challenges\" for scalable stability certification (design question: a certification that does not need the code)",
+  "target": "The device-level stability condition of L-005, used a second way: an inverter software update that still meets the condition needs no new grid study.",
+  "vsource": "https://aledan.ece.illinois.edu/files/2022/01/HICSS_2022.pdf"
+ },
+ {
+  "id": "L-040",
+  "result": "A condition on relay settings and inverter fault behaviour, checkable for a whole network at once, that guarantees every fault is isolated and no healthy line is disconnected, for networks with two-way flow and fault currents close to load currents.",
+  "value": "A meshed direct-current transmission grid with many terminals, where faults are located and cleared within milliseconds without taking the whole network down",
+  "obstacles": "PSERC report and the 2021 reviews (S6, search only) say DC faults rise faster than any breaker clears them, converters shut down the entire system on a fault, and breaker cost and overvoltage are high (design question: protection coordination and converter fault behaviour; breaker physics is partly physics); no multi-vendor standards (design and industry)",
+  "target": "The protection condition of L-012 carried to direct-current grids, where faults rise faster than breakers act. Also serves V-304 and V-310.",
+  "vsource": "search"
+ },
+ {
+  "id": "L-042",
+  "result": "A theory for circuits that signal by handshake instead of a clock, in which timing correctness and test coverage are proved component by component and carry over to any composition.",
+  "value": "Clockless (asynchronous) processors that are designed, tested and checked with the same push-button tool flow as clocked chips, removing clock-tree power and worst-case timing margins",
+  "obstacles": "test (scan chains and automatic test-pattern tools assume a clock; design question); no standard way to describe clockless logic and tools assume clocked timing (design question); metastability at clock-domain crossings (circuit, partly physics). Intel's Ken Stevens attributes the shelving to cost and schedule of a new methodology (S1)",
+  "target": "Clockless chips with push-button design and test.",
+  "vsource": "https://semiengineering.com/asynchronous-design-is-it-time-yet"
+ },
+ {
+  "id": "L-043",
+  "result": "The best trade-off between extra memory and recomputation when an ordinary program is run reversibly, for the program structures that occur in practice, with schedules that reach it.",
+  "value": "Reversible-logic compiler: ordinary programs turned into reversible circuits with the least extra memory and recomputation",
+  "obstacles": "Bennett's decompute trades memory against time, optimal pebbling-style schedules unknown for real programs (design question)",
+  "target": "A compiler from ordinary programs to reversible circuits at least cost, a precondition for computing that recovers its switching energy (V-281).",
+  "vsource": "https://spectrum.ieee.org/reversible-computing"
+ },
+ {
+  "id": "L-044",
+  "result": "For a network of optical switches with no buffers and a fixed dead time at each change, connection schedules with proved throughput and delay under bursty traffic, and the best possible trade-off between the two.",
+  "value": "Optical switching fabrics for data centres that reconfigure in nanoseconds across a thousand ports and are scheduled so that traffic is never stranded",
+  "obstacles": "roadmap targets under 2 ns switching and over 1000 ports and sub-nanosecond clock recovery (S1, design plus device physics); no optical buffer, so the schedule must avoid contention (design question, mathematical); S1 authors name DSP and CMOS limits",
+  "target": "Schedules for buffer-free optical switching in data centres. Also serves V-243.",
+  "vsource": "https://iopscience.iop.org/article/10.1088/2040-8986/ab0e66"
+ },
+ {
+  "id": "L-045",
+  "result": "A simulation rule for atoms at an electrode held at a chosen voltage and acidity that is proved to sample the correct open-system distribution, as thermostats do for temperature.",
+  "value": "Electrode simulation at a chosen voltage and acidity, with moving ions and solvent, long enough to give reaction rates",
+  "obstacles": "authors (Todorova et al., S1) cite lack of a standard potential-control method for an open system (design), pH control hard in molecular dynamics (design), lateral charge dynamics ignored by periodic boundaries (design), cost of a few dozen picoseconds (physics/cost), water band gap error (method).",
+  "target": "Electrode simulation at fixed voltage and acidity. The object is a new sampling rule, exact by construction, although the energies it runs on are approximate.",
+  "vsource": "https://arxiv.org/html/2411.05925v2"
+ },
+ {
+  "id": "L-046",
+  "result": "Classes where the sign problem can be reduced, with a guarantee. a named class of models and a polynomial-time change of basis with a proved bound on the remaining sign problem.",
+  "value": "Exact simulation of doped, repulsive interacting electrons (the Hubbard model of high-temperature superconductors) at low temperature, at realistic size",
+  "obstacles": "The fermion sign problem makes cost grow exponentially; NP-hard in general; earlier proposed cures failed; no local fix as the sign is topological (S2; authors of S2 attribute it to algorithm design/representation, not physics)",
+  "target": "A wider class of interacting-electron models that can be simulated without the sign problem.",
+  "vsource": "https://ar5iv.labs.arxiv.org/html/1410.8535"
+ },
+ {
+  "id": "L-049",
+  "result": "A way of enclosing the set of states a system can reach whose over-estimate is proved not to grow with time, for a stated class of dynamics.",
+  "value": "Interval and verified computing that gives tight guaranteed enclosures for long-time dynamics (orbits, reactor and fluid models) instead of blowing up",
+  "obstacles": "dependency problem and wrapping effect cause overestimation; iterations may diverge when the spectral radius of |A| is above 1 (S7, Rump and Kashiwagi, design questions about the arithmetic); replacing floats by intervals in existing code overestimates (search summary).",
+  "target": "Guaranteed enclosures that do not blow up over long times. Would also serve V-125 and V-118, where reachable-set growth is the limit.",
+  "vsource": "search"
+ }
+]

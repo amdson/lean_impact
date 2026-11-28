@@ -1,0 +1,430 @@
+# Links (candidates)
+
+Generated from `links.csv`. Grades are the user's unless marked provisional; the comment is in the user's words.
+
+- **L-001** (strong; user, 27 November 2026): Molecular tiles that assemble themselves into a programmed pattern, as a route to building structures below the reach of lithography
+  - Target (`T-S2`): A tile-set construction whose error rate falls exponentially in a redundancy parameter, covering wrong attachments, growth on flat faces and unwanted starts, with tile count growing more slowly than the square of that parameter; or a lower bound on the cost of reliability.
+  - Value leaf: `V-009`
+  - User's comment: excellent
+  - Gates: G1 mostly passes; G2 own; G3 passes; G5 open and quiet (few groups, 2003 to 2019)
+  - From: derived/second_track.md
+- **L-002** (strong; user, 27 November 2026): Circuits that compute correctly from unreliable or defective parts, as needed for self-assembled hardware and for running chips at very low voltage
+  - Target (`T-S3`): An explicit circuit construction with small constants that computes correctly when each gate fails with probability between one in a thousand and one in a million, with a proved bound on output error and overhead well under the classical schemes.
+  - Value leaf: `V-010`
+  - User's comment: excellent
+  - Gates: G1 passes; G2 own; G3 passes for defective hardware, partly for low voltage; G5 theory only, practice thin
+  - From: derived/second_track.md
+- **L-003** (maybe; user, 27 November 2026): Logic circuits made of DNA strands that compute on several molecular signals, for diagnostics
+  - Target (`T-S4`): The optimal trade-off between spurious firing, circuit size and speed for logic circuits made of reacting DNA strands, with a construction that meets it.
+  - Value leaf: `V-011`
+  - User's comment: interesting but probably too biophysics experiment bottlenecked
+  - Gates: G1 mostly passes; G2 in source (search summary); G5 partly covered
+  - From: derived/second_track.md
+- **L-004** (maybe; user, 27 November 2026): Particles with designed sticky patches that assemble into one chosen crystal or shell and nothing else
+  - Target (`T-S5`): The fewest particle types and patch types that make a given target structure the unique product, with a certificate that listed competitors are excluded.
+  - Value leaf: `V-012`
+  - User's comment: interesting
+  - Gates: G1 passes in part; G2 in part; G5 method exists since 2021, minimality open
+  - From: derived/second_track.md
+- **L-005** (strong; user, 27 November 2026): A power grid that runs on inverters alone, with no minimum share of conventional generators kept for stability
+  - Target (`T-R1`): A condition each inverter can check at its own terminals that guarantees stability of any network built from such devices, and that practical controllers satisfy.
+  - Value leaf: `V-013`
+  - User's comment: good
+  - Gates: G1 passes; G2 in source (search summary); G3 passes, testing cannot cover all combinations; G5 open and active
+  - From: derived/second_track_part2.md
+- **L-006** (strong; user, 27 November 2026): Engineering simulation run directly on the design model, with no mesh to build
+  - Target (`T-R2`): For a stated class of solids, an algorithm that always returns a map of the interior with no folds, or a proof of when none exists.
+  - Value leaf: `V-014`
+  - User's comment: sounds good but i don't understand well
+  - Gates: G1 passes; G2 in source (search summary); G3 passes; G5 open, long-standing
+  - From: derived/second_track_part2.md
+- **L-007** (strong; user, 27 November 2026): Dense autonomous air traffic of drones or air taxis without central control
+  - Target (`T-R3`): A decentralised rule set with a proof that no two vehicles come within a set distance and every vehicle reaches its destination, at a stated density and under stated bounds on sensing and wind.
+  - Value leaf: `V-015`
+  - User's comment: medium impact but amazing for realistic advancement
+  - Gates: G1 passes; G2 own; G3 passes, proof is the product; G5 unclear
+  - From: derived/second_track_part2.md
+- **L-008** (strong; user, 27 November 2026): Design models that move between design tools without breaking
+  - Target (`T-R4`): A representation of design geometry and a set of operations with a proved invariant: a valid model stays valid under every operation and under conversion at any stated tolerance.
+  - Value leaf: `V-016`
+  - User's comment: similar to 07 [medium impact but amazing for realistic advancement]
+  - Gates: G1 passes; G2 in source (search summary); G3 passes; G5 open since 1997; adoption needs a few vendors
+  - From: derived/second_track_part2.md
+- **L-009** (no; user, 27 November 2026): Markets where participants bid on combinations, cleared with one public price per good, as wanted for local energy markets
+  - Target (`T-R5`): The market-clearing mechanism with the smallest provable departure from one public price per good, for the all-or-nothing bid types that occur in practice.
+  - Value leaf: `V-017`
+  - User's comment: too much just a proposal for coordination
+  - Gates: G1 passes in part, bidders are not designed; G2 in source; G5 open and active
+  - From: derived/second_track_part2.md
+- **L-010** (no; user, 27 November 2026): Checking an AI computation by running it again on other hardware
+  - Target (`T-R6`): Reproducible arithmetic for parallel sums and products at low cost, so a computation repeated on different hardware gives identical bits.
+  - Value leaf: `V-018`
+  - User's comment: could be useful in principle but isn't really what I want
+  - Gates: G5 probably closing: two 2026 papers claim bit-exact verification without a performance cost
+  - From: derived/second_track_part2.md
+- **L-011** (maybe; user, 27 November 2026): Fold-out structures that cannot jam
+  - Target (`T-R7`): Fold patterns for thick panels with a certified single motion and no branching or self-collision along the whole path.
+  - Value leaf: `V-019`
+  - User's comment: probably wouldn't revolutionize much, but I quite like, so should be included in results
+  - Gates: G4 small
+  - From: derived/second_track_part2.md
+- **L-012** (maybe; proposed by coordinator, link pass 1; lowered from strong after check): Protection settings for grids with two-way power flow and weak fault current, proved to isolate every fault and no healthy line
+  - Target (`T-L03`): A network-wide protection condition for grids with weak, two-way fault current. Companion to L-005: a grid of inverters alone needs both a stability rule and protection that still works.
+  - Value leaf: `V-164`
+  - User's comment: 
+  - Gates: G1 passes (relay logic and inverter fault response are both programmed); G2 in source per worker; G3 passes, faults cannot be tested over all topologies; G4 large; G5 unchecked | checked 2026-11-27: weakened (deep/L-012.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-013** (maybe; proposed by coordinator, link pass 1; lowered from strong after check): Digital logic on flexible or printed substrates that works at useful gate counts despite defect rates that kill most conventional chips
+  - Target (`T-S3`): Logic constructions with a proved yield as a function of gate count and defect rate, for printed and flexible circuits where a sizeable fraction of devices is dead on arrival. Re-homes L-002 to a technology that exists today.
+  - Value leaf: `V-133`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 testing finds defects but does not remove them; G4 moderate, speculative; G5 unchecked | checked 2026-11-27: weakened (deep/L-013.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-014** (maybe; proposed by coordinator, link pass 1; lowered from strong after check): Photonic chips that work at their designed response despite fabrication variation, with no per-chip heater tuning
+  - Target (`T-L01`): A worst-case bound on a photonic circuit over all fabrication errors in a tolerance set, and layouts that meet it, so chips need no per-chip heater tuning. The mathematics extends PHY-071 (bounds on the best possible photonic design) from the nominal device to the worst case. Also serves V-022, V-139 and V-175.
+  - Value leaf: `V-170`
+  - User's comment: 
+  - Gates: G1 passes (Maxwell equations, specified geometry); G2 in source per worker; G3 in part, tuning works at a cost in power and test time; G4 large for data-centre optics; G5 unchecked | checked 2026-11-27: weakened (deep/L-014.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-015** (no; proposed by coordinator, link pass 1; lowered from maybe after check): Analog optical neural-network meshes whose output error provably shrinks or stays bounded as the mesh grows
+  - Target (`T-L02`): A mesh layout whose error stays bounded as it grows, deciding whether analog optical computing can scale at all.
+  - Value leaf: `V-173`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source per worker; G3 passes at scale; G4 speculative; G5 partly covered (error-correcting mesh designs exist), scaling law open | checked 2026-11-27: fails (deep/L-015.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-016** (maybe; proposed by coordinator, link pass 1): Millions of home batteries, heaters and vehicle chargers coordinated as one power plant, with provable feeder limits and market rules that remain honest
+  - Target (`R3-ETO-020`): Export and import limits for each home that are proved safe for the feeder using local information only, so millions of small devices can be run as one plant.
+  - Value leaf: `V-161`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 passes, combinations cannot be tested; G4 large; G5 active field | checked 2026-11-27: weakened (deep/L-016.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-017** (maybe; proposed by coordinator, link pass 1): Electricity markets cleared with the true alternating-current network physics at full scale
+  - Target (`R3-HW-061`): Electricity market clearing on the full network physics, by a relaxation with a proved gap and a repair step with a stated cost bound. D-A3 and R3-ETO-016 are the companion results.
+  - Value leaf: `V-159`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes; G4 large (billions of dollars a year by regulator estimates, from memory); G5 crowded, long record of attempts | checked 2026-11-27: holds, narrowed (deep/L-017.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-018** (maybe; proposed by coordinator, link pass 1): Study of a new generator's connection to the grid done by a program with a proved-correct answer, not by months of manual case-by-case simulation
+  - Target (`D-A4`): A set of study cases proved to cover all others, re-homed from operations to grid connection studies, so a batch of connection requests is cleared by one certified screen.
+  - Value leaf: `V-158`
+  - User's comment: 
+  - Gates: G1 passes; G2 weak, the backlog is partly process; G3 passes; G4 large; G5 unchecked | checked 2026-11-27: weakened (deep/L-018.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-019** (maybe; proposed by coordinator, link pass 1): Real-time certificate that the grid survives any single credible failure, replacing precomputed conservative limits on line flows
+  - Target (`D-A4`): A real-time certificate that the grid survives any single failure, replacing conservative precomputed limits.
+  - Value leaf: `V-165`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 passes; G4 moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-020** (maybe; proposed by coordinator, link pass 1): Automatic satellite collision avoidance among competing operators without human coordination
+  - Target (`T-R3`): The air-traffic result of L-007 re-homed to orbit: a manoeuvre rule each operator follows, with proved separation, bounded fuel and no mutual deadlock under bounded position uncertainty.
+  - Value leaf: `V-080`
+  - User's comment: 
+  - Gates: G1 passes (orbital mechanics is close to exact); G2 own; G3 passes; G4 moderate now, growing; G5 unchecked. Needs operators to adopt it, as L-009 did | checked 2026-11-27: weakened (deep/L-020.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-021** (maybe; proposed by coordinator, link pass 1): Fibre transmission schemes that beat the nonlinear capacity limit in deployed systems (coding and shaping designed for the nonlinear channel)
+  - Target (`T-L04`): A scheme or bound for the nonlinear fibre channel. Every installed fibre would carry more if a scheme existed; a bound would end a stalled line of work. Also serves V-179.
+  - Value leaf: `V-109`
+  - User's comment: 
+  - Gates: G1 passes (the channel equation is well established); G2 in source; G3 passes; G4 large if positive, but the worker reports the field sees little headroom; G5 open for two decades | checked 2026-11-27: weakened (deep/L-021.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-022** (maybe; proposed by coordinator, link pass 1): Lightweight lattice and shell structures designed from a proved buckling-safe construction with no knockdown factor
+  - Target (`T-L05`): Shells and lattices that are provably insensitive to imperfection, removing the empirical knockdown factor in launch vehicles and light structures. Also serves V-020 and V-143.
+  - Value leaf: `V-087`
+  - User's comment: 
+  - Gates: G1 in part (geometry is designed, imperfections are measured); G2 in source; G3 in part, testing plus a knockdown factor works at a mass penalty; G4 moderate; G5 partly covered | checked 2026-11-27: weakened (deep/L-022.check.md)
+  - From: link pass 1, 27 November 2026
+- **L-023** (maybe; proposed by coordinator, link pass 1): Large teams of simple robots (warehouse, farm, construction, search) with decentralised rules and a proved completion time and no deadlock
+  - Target (`R3-ETO-033`): Local rules with proved absence of deadlock and a throughput bound, carried from warehouses to farm, construction and search robots. D-G1 gives the throughput half.
+  - Value leaf: `V-124`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 in part; G4 moderate; G5 active
+  - From: link pass 1, 27 November 2026
+- **L-024** (maybe; proposed by coordinator, link pass 1): Checkpointing and recovery for exascale and beyond supercomputers with a proved overhead bound, so that long jobs finish when machines fail every few hours
+  - Target (`R3-NRT-117`): Checkpoint placement with a proved overhead bound under both kinds of failure, for machines that fail every few hours.
+  - Value leaf: `V-060`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 in part; G4 moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-025** (maybe; proposed by coordinator, link pass 1): Automatic decision of which parts of an application need coordination and which do not, with a generated, correct implementation
+  - Target (`T-L08`): A decision procedure for which operations need coordination, with generated protocols. R3-SYS-086 and R3-SYS-025 are neighbours.
+  - Value leaf: `V-063`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 in part; G4 moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-026** (maybe; proposed by coordinator, link pass 1): Correct-by-construction industrial controller programs generated from a specification, replacing hand writing and month-long commissioning
+  - Target (`T-L09`): Controller programs generated from the specification with proved interlocks, to cut commissioning time. R3-NRT-100 is the checking half; R3-NRT-080 serves the related V-122.
+  - Value leaf: `V-121`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G3 in part, commissioning tests catch most faults at a cost in time; G4 moderate to large; G5 synthesis exists at small scale
+  - From: link pass 1, 27 November 2026
+- **L-027** (maybe; proposed by coordinator, link pass 1): Waveform sets for automotive radar with proved low mutual interference among hundreds of vehicles
+  - Target (`T-L06`): Waveform families with proved low mutual interference for hundreds of radars in view of each other.
+  - Value leaf: `V-111`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 in part, signal processing mitigates today; G4 moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-028** (maybe; proposed by coordinator, link pass 1): Phased arrays built from cheap coarse parts (few-bit phase shifters, drifting elements) with guaranteed null depth and sidelobe level, and calibration that is fast and run in orbit
+  - Target (`T-L10`): Arrays from coarse cheap parts with a proved null depth, for low-cost satellite terminals.
+  - Value leaf: `V-106`
+  - User's comment: 
+  - Gates: G1 in part; G2 in source; G3 in part, calibration works on the ground; G4 moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-029** (maybe; proposed by coordinator, link pass 1): Programmed alignment patterns in liquid crystal elastomers that produce a prescribed 3D shape change, with an exact inverse design
+  - Target (`T-L07`): Exact inverse design of sheets that take a prescribed shape. Same kind of result as L-011.
+  - Value leaf: `V-053`
+  - User's comment: 
+  - Gates: G1 passes in part; G2 own; G4 small; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-030** (maybe; proposed by coordinator, link pass 1): Particle interaction rules that assemble a single target crystal (such as diamond for photonics) with polymorph selection proved
+  - Target (`T-S5`): The unique-product certificate of L-004 applied to a single target crystal, such as diamond for photonics. Also serves V-037 and V-051.
+  - Value leaf: `V-050`
+  - User's comment: 
+  - Gates: G1 in part; G2 in part; G5 a diamond colloidal crystal was reported in 2020 (from memory), so partly an experimental matter
+  - From: link pass 1, 27 November 2026
+- **L-031** (maybe; proposed by coordinator, link pass 1): Large-aperture, high numerical aperture metasurface lenses designed on the full wave model
+  - Target (`NUM-018`): Fast direct solvers with proved stability, re-homed from general wave problems to the design of large lenses made of sub-wavelength structures on the full wave model.
+  - Value leaf: `V-176`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 in part, approximations work for low numerical aperture; G4 moderate; G5 unchecked
+  - From: link pass 1, 27 November 2026
+- **L-032** (no; proposed by coordinator, link pass 1): Real-time onboard trajectory guidance with a guarantee of global optimality or proven feasibility, for landing and low-thrust transfer
+  - Target (`PDE-047`): Trajectory optimisation with a certificate of global optimality, in bounded time on board.
+  - Value leaf: `V-079`
+  - User's comment: 
+  - Gates: G1 passes; G3 fails in part, local methods already land rockets; G4 small; G5 partly proven for powered descent
+  - From: link pass 1, 27 November 2026
+- **L-033** (no; proposed by coordinator, link pass 1): Model predictive control with a certified worst-case solve time and certified feasibility on a cheap chip
+  - Target (`OPT-021`): A worst-case time bound for the solver inside a predictive controller. R2-CTL-012, R2-CTL-013 and D-I1 are the same family.
+  - Value leaf: `V-119`
+  - User's comment: 
+  - Gates: G1 passes; G3 fails in part, testing and margins serve today; G4 small to moderate; G5 partly covered
+  - From: link pass 1, 27 November 2026
+- **L-034** (no; proposed by coordinator, link pass 1): Storage erasure codes that repair a failed disk by reading very little data and tolerate many failures at low overhead
+  - Target (`COD-004`): Storage codes with cheap repair over small alphabets. Already the home application of five result leaves.
+  - Value leaf: `V-067`
+  - User's comment: 
+  - Gates: G1 passes; G3 passes; G4 a constant factor in storage cost; G5 active
+  - From: link pass 1, 27 November 2026
+- **L-035** (no; proposed by coordinator, link pass 1): Provably smallest or fastest arithmetic circuits (adders, multipliers, multiply-accumulate units) for a given cell library
+  - Target (`R3-HW-051`): Provably smallest arithmetic circuits. Already the home application of D-B6, COD-064 and R2-CHP-028.
+  - Value leaf: `V-137`
+  - User's comment: 
+  - Gates: G1 passes; G3 in part, search finds near-best circuits; G4 small
+  - From: link pass 1, 27 November 2026
+- **L-036** (no; proposed by coordinator, link pass 1): Converter control that remains stable no matter which other devices join the grid (plug-in stability rule)
+  - Target (`T-R1`): Same pairing as L-005; V-168 repeats V-013 from the converter side.
+  - Value leaf: `V-168`
+  - User's comment: 
+  - Gates: duplicate of L-005
+  - From: link pass 1, 27 November 2026
+- **L-037** (maybe; proposed by coordinator, link pass 2; lowered from strong after check): A computer built from billions of randomly flawed nanowire or molecular switches, made working by compiling the circuit around each chip's own defect map
+  - Target (`T-M01`): A sharp threshold and a layout algorithm for building circuits on randomly defective switch grids. This is the configure-around-defects route to bottom-up hardware, abandoned after the 2000s; it pairs with L-001 and L-002. Also serves V-288, V-192 and V-284.
+  - Value leaf: `V-185`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source (no mapping with guaranteed success; the worker read the page); G3 in part, each chip must still be tested to find its defects; G4 speculative, large if bottom-up fabrication returns; G5 unchecked | checked 2026-11-27: weakened (deep/L-037.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-038** (maybe; proposed by coordinator, link pass 2; lowered from strong after check): A grid made of inverters from many makers that can restart itself after a total blackout, with the restart sequence shown correct beforehand
+  - Target (`T-M02`): A proved restart sequence for a grid of inverters after a total blackout. Third member of the inverter-grid group with L-005 (stability) and L-012 (protection).
+  - Value leaf: `V-306`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes, a blackout restart cannot be rehearsed on the real grid; G4 large; G5 unchecked | checked 2026-11-27: weakened (deep/L-038.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-039** (maybe; proposed by coordinator, link pass 2): A software update to millions of inverters re-certified for grid stability in minutes, not by repeating studies for each plant
+  - Target (`T-R1`): The device-level stability condition of L-005, used a second way: an inverter software update that still meets the condition needs no new grid study.
+  - Value leaf: `V-307`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes; G4 large; G5 as L-005, active | checked 2026-11-27: holds, narrowed (deep/L-039.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-040** (maybe; proposed by coordinator, link pass 2): A meshed direct-current transmission grid with many terminals, where faults are located and cleared within milliseconds without taking the whole network down
+  - Target (`T-L03`): The protection condition of L-012 carried to direct-current grids, where faults rise faster than breakers act. Also serves V-304 and V-310.
+  - Value leaf: `V-302`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source (search summary only); G3 passes; G4 large for offshore wind; G5 unchecked; breaker hardware cost is a second obstacle | checked 2026-11-27: weakened (deep/L-040.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-041** (maybe; proposed by coordinator, link pass 2): Carbon nanotube logic that works at chip scale because the layout is designed to survive wrong-type and misplaced tubes
+  - Target (`T-S3`): Logic that is correct for any pattern of wrong-type or missing nanotubes up to a stated fraction. Also serves V-186.
+  - Value leaf: `V-287`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G4 speculative; G5 partly covered (layout methods for this exist), general yield theory open
+  - From: link pass 2, 27 November 2026
+- **L-042** (maybe; proposed by coordinator, link pass 2): Clockless (asynchronous) processors that are designed, tested and checked with the same push-button tool flow as clocked chips, removing clock-tree power and worst-case timing margins
+  - Target (`T-M03`): Clockless chips with push-button design and test.
+  - Value leaf: `V-280`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source (tools and test, not physics); G3 passes; G4 moderate (clock power and timing margin); G5 partly covered. May be undone engineering more than a missing idea | checked 2026-11-27: weakened (deep/L-042.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-043** (maybe; proposed by coordinator, link pass 2): Reversible-logic compiler: ordinary programs turned into reversible circuits with the least extra memory and recomputation
+  - Target (`T-M04`): A compiler from ordinary programs to reversible circuits at least cost, a precondition for computing that recovers its switching energy (V-281).
+  - Value leaf: `V-282`
+  - User's comment: 
+  - Gates: G1 passes; G2 in part, the resonator is physics; G4 speculative; G5 partly covered | checked 2026-11-27: weakened (deep/L-043.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-044** (maybe; proposed by coordinator, link pass 2): Optical switching fabrics for data centres that reconfigure in nanoseconds across a thousand ports and are scheduled so that traffic is never stranded
+  - Target (`T-M05`): Schedules for buffer-free optical switching in data centres. Also serves V-243.
+  - Value leaf: `V-334`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes; G4 moderate (network power); G5 partly covered by recent theory | checked 2026-11-27: weakened (deep/L-044.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-045** (maybe; proposed by coordinator, link pass 2): Electrode simulation at a chosen voltage and acidity, with moving ions and solvent, long enough to give reaction rates
+  - Target (`T-M06`): Electrode simulation at fixed voltage and acidity. The object is a new sampling rule, exact by construction, although the energies it runs on are approximate.
+  - Value leaf: `V-197`
+  - User's comment: 
+  - Gates: G1 passes for the rule; G2 in source (page read); G3 passes; G4 moderate to large (electrolysers, batteries, corrosion); G5 partly covered | checked 2026-11-27: weakened (deep/L-045.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-046** (maybe; proposed by coordinator, link pass 2): Exact simulation of doped, repulsive interacting electrons (the Hubbard model of high-temperature superconductors) at low temperature, at realistic size
+  - Target (`D-D5`): A wider class of interacting-electron models that can be simulated without the sign problem.
+  - Value leaf: `V-325`
+  - User's comment: 
+  - Gates: G1 passes (the model is exact by definition); G2 in source; G3 passes; G4 speculative; G5 open for decades, hardness results limit what is possible | checked 2026-11-27: weakened (deep/L-046.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-047** (maybe; proposed by coordinator, link pass 2): A certificate that a large analog quantum simulator is computing the model it was told to, when no classical computer can check it
+  - Target (`T-M08`): A scalable test that an analog quantum simulator ran the model it was given.
+  - Value leaf: `V-346`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes; G4 conditional on such machines being useful; G5 partly covered
+  - From: link pass 2, 27 November 2026
+- **L-048** (maybe; proposed by coordinator, link pass 2): A network that distributes entanglement over hundreds of kilometres with no trusted relay, using a chain whose node spacing and purification schedule are chosen once and known to work
+  - Target (`T-M09`): A provably best repeater chain design for long-distance entanglement.
+  - Value leaf: `V-345`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G4 conditional and speculative; G5 partly covered
+  - From: link pass 2, 27 November 2026
+- **L-049** (maybe; proposed by coordinator, link pass 2): Interval and verified computing that gives tight guaranteed enclosures for long-time dynamics (orbits, reactor and fluid models) instead of blowing up
+  - Target (`T-M07`): Guaranteed enclosures that do not blow up over long times. Would also serve V-125 and V-118, where reachable-set growth is the limit.
+  - Value leaf: `V-253`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 passes; G4 moderate, through verification of vehicles and plants; G5 partly covered, long record of attempts | checked 2026-11-27: weakened (deep/L-049.check.md)
+  - From: link pass 2, 27 November 2026
+- **L-050** (maybe; proposed by coordinator, link pass 2): An all-hexahedral volume mesh generated automatically and reliably for any solid
+  - Target (`R2-CTL-105`): Reliable brick-cell meshing of any solid. Same family as L-006, which the user graded strong.
+  - Value leaf: `V-229`
+  - User's comment: 
+  - Gates: as L-006
+  - From: link pass 2, 27 November 2026
+- **L-051** (maybe; proposed by coordinator, link pass 2): Flat or simply printed pieces that fold, swell or spring into a specified target shape on a trigger, with the target guaranteed reachable
+  - Target (`T-L07`): Printed flat pieces that take a specified shape on a trigger. Same result as L-029.
+  - Value leaf: `V-233`
+  - User's comment: 
+  - Gates: as L-029; G4 small
+  - From: link pass 2, 27 November 2026
+- **L-052** (maybe; proposed by coordinator, link pass 2): Building permit approval by computer checking the design model against the code, instead of people reading 2D drawings
+  - Target (`R3-BLD-001`): Building permits checked by computer against the code. Also serves V-269.
+  - Value leaf: `V-275`
+  - User's comment: 
+  - Gates: G1 passes; G2 weak, sources blame data formats and adoption as much as method; G4 large; G5 unchecked. Needs authorities to adopt it, as L-009 did
+  - From: link pass 2, 27 November 2026
+- **L-053** (maybe; proposed by coordinator, link pass 2): Scaling a working flow reaction up by copying channels, with equal flow in every copy and no re-optimisation
+  - Target (`T-M10`): Scaling flow chemistry by copying channels with provably equal flow.
+  - Value leaf: `V-206`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source; G3 in part; G4 moderate; G5 partly covered
+  - From: link pass 2, 27 November 2026
+- **L-054** (maybe; proposed by coordinator, link pass 2): Multipath transport (a connection using Wi-Fi and cellular, or several network paths, at once) that is fair to ordinary connections by construction
+  - Target (`T-M11`): Multipath transport that is fair by construction. D-E3 is the neighbouring result.
+  - Value leaf: `V-241`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source (page read); G3 in part; G4 moderate; G5 partly covered
+  - From: link pass 2, 27 November 2026
+- **L-055** (maybe; proposed by coordinator, link pass 2): Optical links between and inside processors that run at energy per bit below electrical wiring with no tuning loops
+  - Target (`T-L01`): The tolerance certificate of L-014 applied to optical links inside computers, removing heater loops. Also serves V-342.
+  - Value leaf: `V-337`
+  - User's comment: 
+  - Gates: as L-014
+  - From: link pass 2, 27 November 2026
+- **L-056** (maybe; proposed by coordinator, link pass 2): Differentiating any scientific simulator automatically, including code that calls implicit solvers, with no expert-written rules and bounded memory
+  - Target (`R3-TLL-020`): Checkpoint schedules for differentiating large simulators in bounded memory. Home application of the result.
+  - Value leaf: `V-249`
+  - User's comment: 
+  - Gates: G1 passes; G3 in part; G4 moderate; G5 partly covered
+  - From: link pass 2, 27 November 2026
+- **L-057** (maybe; proposed by coordinator, link pass 2): Coupling independently written physics codes (fluid, structure, chemistry, radiation) at supercomputer scale with a stability and accuracy guarantee for the coupled scheme
+  - Target (`PDE-034`): Stability of coupled simulations built from black-box codes. Home application.
+  - Value leaf: `V-255`
+  - User's comment: 
+  - Gates: G1 passes; G4 moderate; G5 unchecked
+  - From: link pass 2, 27 November 2026
+- **L-058** (no; proposed by coordinator, link pass 2): Automatic mixed-precision: a compiler that picks the lowest safe number format for each variable in a large simulation, with a guarantee on final accuracy
+  - Target (`R2-CTL-067`): Automatic choice of number precision with an accuracy guarantee. Home application.
+  - Value leaf: `V-252`
+  - User's comment: 
+  - Gates: G3 fails in part, trial runs serve today; G4 small to moderate
+  - From: link pass 2, 27 November 2026
+- **L-059** (no; proposed by coordinator, link pass 2): A weather or climate model that gives the identical answer on any computer, compiler and processor count, without a large slowdown
+  - Target (`T-R6`): Identical results on any machine. Same family as L-010, which the user graded no; also V-217 and V-218.
+  - Value leaf: `V-247`
+  - User's comment: 
+  - Gates: as L-010
+  - From: link pass 2, 27 November 2026
+- **L-060** (no; proposed by coordinator, link pass 2): Detecting silently corrupted arithmetic during large training runs cheaply, so that a faulty chip does not poison a month-long run
+  - Target (`R2-CHP-089`): Detecting silent hardware errors in training. Home application.
+  - Value leaf: `V-224`
+  - User's comment: 
+  - Gates: G3 in part; G4 small to moderate
+  - From: link pass 2, 27 November 2026
+- **L-061** (no; proposed by coordinator, link pass 2): One approximate energy formula (density functional) that handles bond breaking, charge transfer and strongly correlated metal centres together, with error known before use
+  - Target (`D-D1`): One energy formula for all bonding situations. Home application; the area shrank under the in-principle check.
+  - Value leaf: `V-202`
+  - User's comment: 
+  - Gates: accuracy comes from fitting
+  - From: link pass 2, 27 November 2026
+- **L-062** (no; proposed by coordinator, link pass 2): A computer algebra system whose every answer comes with a machine-checked proof (integrals, limits, solutions of equations)
+  - Target (`ALG-065`): Computer algebra with checked answers. Home application.
+  - Value leaf: `V-254`
+  - User's comment: 
+  - Gates: G4 small
+  - From: link pass 2, 27 November 2026
+- **L-063** (maybe; proposed by coordinator, link pass 3): Plug-and-play assembly of production lines: proved-compatible machine modules that need no re-engineering when reconfigured
+  - Target (`RP-006`): A theory of component contracts that carries physical quantities (timing, heat, power, flow) through composition. One open result type behind three stalled plug-and-play capabilities: production lines (V-122), buildings assembled from standard components (V-269) and multistep chemistry lines (V-207).
+  - Value leaf: `V-122`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source for buildings and flow chemistry (pages read), own for the theory being the gap; G3 passes; G4 large for construction; G5 unchecked
+  - From: link pass 3, 27 November 2026
+- **L-064** (maybe; proposed by coordinator, link pass 3): A computer built from billions of randomly flawed nanowire or molecular switches, made working by compiling the circuit around each chip's own defect map
+  - Target (`RP-198`): Proven and partial results on circuits with permanently defective parts bear directly on L-037; they suggest the mathematics is further along than L-037 assumed.
+  - Value leaf: `V-185`
+  - User's comment: 
+  - Gates: supports the check verdict on L-037 (weakened)
+  - From: link pass 3, 27 November 2026
+- **L-065** (maybe; proposed by coordinator, link pass 3): Memory and logic made by self-assembly that is tested, addressed and repaired without external reading of every part
+  - Target (`RP-197`): Self-repairing memory from local rules is proven possible; the known construction is far too large to build. The target is a construction with practical size.
+  - Value leaf: `V-192`
+  - User's comment: 
+  - Gates: G1 passes; G2 own; G4 speculative; G5 proven in principle, practical constants open
+  - From: link pass 3, 27 November 2026
+- **L-066** (maybe; proposed by coordinator, link pass 3): Particle interaction rules that assemble a single target crystal (such as diamond for photonics) with polymorph selection proved
+  - Target (`RP-241`): A proven method for showing that a designed lattice model has one stable low-temperature phase, applied to particles with designed interactions. Would turn the unique-product certificate of L-004 into a theorem for a stated interaction design.
+  - Value leaf: `V-050`
+  - User's comment: 
+  - Gates: G1 in part; G2 in part; G5 method proven, application open
+  - From: link pass 3, 27 November 2026
+- **L-067** (maybe; proposed by coordinator, link pass 3): Fold-out structures that cannot jam
+  - Target (`RP-311`): A theorem that a whole fold pattern cannot branch at its flat state. States the open result behind L-011 from a source.
+  - Value leaf: `V-019`
+  - User's comment: 
+  - Gates: as L-011; G4 small
+  - From: link pass 3, 27 November 2026
+- **L-068** (maybe; proposed by coordinator, link pass 3): Architected lattices whose strength and stiffness are guaranteed for any manufacturing defect up to a stated size, so they can be certified without testing every part
+  - Target (`RP-225`): Effective stiffness of a lattice with a bounded density of missing members. A sourced partial result for the L-022 family.
+  - Value leaf: `V-020`
+  - User's comment: 
+  - Gates: as L-022 (weakened by check)
+  - From: link pass 3, 27 November 2026
+- **L-069** (maybe; proposed by coordinator, link pass 3): Routing for low-Earth-orbit satellite constellations that stays stable and low-latency while laser links come and go, with topology and routing designed together
+  - Target (`RP-051`): Demand-independent routing with proved congestion bounds, re-homed to satellite constellations whose links change every few minutes on a known timetable.
+  - Value leaf: `V-244`
+  - User's comment: 
+  - Gates: G1 passes; G2 in source (page read); G3 in part; G4 moderate; G5 unchecked
+  - From: link pass 3, 27 November 2026
+- **L-070** (no; proposed by coordinator, link pass 3): Automatic decision of which parts of an application need coordination and which do not, with a generated, correct implementation
+  - Target (`RP-033`): The coordination question is largely answered by a proven theorem; T-L08 (L-025) is mostly covered.
+  - Value leaf: `V-063`
+  - User's comment: 
+  - Gates: G5 mostly covered
+  - From: link pass 3, 27 November 2026
+- **L-071** (no; proposed by coordinator, link pass 3): Internet-scale routing policy that provably settles on the outcome its author intended, with no oscillation, no unintended stable state and bounded recovery time after failures
+  - Target (`RP-052`): Sufficient conditions for routing convergence are proven; the gap is adoption. Confirms the earlier remark.
+  - Value leaf: `V-240`
+  - User's comment: 
+  - Gates: G2 fails
+  - From: link pass 3, 27 November 2026

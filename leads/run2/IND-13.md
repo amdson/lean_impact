@@ -1,0 +1,101 @@
+# Leads for IND-13 Medical imaging and diagnostics
+
+Retrieved 2026-11-26 (work started 2026-11-25). Source text read via curl + pdftotext unless marked.
+
+Child areas: A MRI reconstruction; B MRI pulse-sequence and sampling design; C CT reconstruction and toolboxes; D Radiotherapy treatment planning; E Ultrasound beamforming; F AI diagnostics and foundation models in radiology.
+
+## 1. Leads
+
+| lead_id | scope | kind | lead | from | retrieved | outcome |
+|---|---|---|---|---|---|---|
+| L-IND13-001 | B | object | Object: automatically designed MRI pulse sequences (RF events, gradient moments, delays) for MRF and quantitative mapping. Properties: shorter scan time at equal T1/T2 precision; within SAR and timing limits. PROVABLE: optimality of a sequence under a stated Bloch-simulation cost; CRLB-type bounds (Lee et al. optimise the CRLB). MEASURED ONLY: in vivo performance. Current: hand-crafted sequences by experts; black-box search (annealing-type) with cost evaluated by simulation. Metric: scan time (fourfold shorter reported, in vivo-tested). Users: MR scanner researchers, vendors. Check: through a model (Bloch equations); source says no cost function predictive of in vivo performance is easy to build ("it is difficult to design an efficiently computable cost function that accurately predicts in vivo performance") | arXiv 2106.04740, Jordan et al., 2021 (status needs checking, >3 yrs), Intro and Sec 3.3 | 2026-11-26 | |
+| L-IND13-002 | B | object | Object: pulse-sequence designer with joint search over sequence structure, RF waveforms and gradients. Properties: current search limited to RF scheduling with at most five RF pulses, instantaneous pulses, infinite TR; "gradient schemes were not explicitly modeled"; finite-TR steady state "substantially increasing computational cost"; results "depend strongly on the loss function"; multiple local optima. PROVABLE: optimality under the Bloch loss; MEASURED ONLY: clinical contrast. Workaround: neural architecture search over restricted space (about 2.2 h compute). Metric: RF energy, contrast, robustness to dB0/B1. Users: sequence developers. Check: through a model | arXiv 2604.14788, Sequence Search, 2026, Sec D "Limitations and extensions" | 2026-11-26 | |
+| L-IND13-003 | B | object | Object: end-to-end automated sequence design workflow from objective to verified executable sequence. Source: "many tools and manual decisions, limiting automation from objective to verifiable sequence"; evaluation interpretation and choice of revisions "remain manual"; high-fidelity Bloch simulation "remains the dominant computational cost". Workaround: agentic framework (about 25 to 165 min per task vs manual). Properties PROVABLE: sequence meets timing/hardware constraints and Bloch-simulated objective; MEASURED ONLY: scan-time and contrast numbers. Check: through a model | arXiv 2611.09413, SmartBloch-Agent, 2026, Intro, Discussion | 2026-11-26 | |
+| L-IND13-004 | A | object | Object: DL MRI reconstruction with worst-case robustness to perturbations and no hallucination. Source: "Robustness to adversarial attacks is still an open issue"; "no conclusive evidence" DL is more sensitive than sparsity methods; "there is a pressing need for techniques to mitigate hallucinations. Currently, the best strategy is to have radiology experts evaluate". PROVABLE: worst-case perturbation bounds, convergence guarantees (local monotone constraint converges when initialised from SENSE), robustness/performance trade-off. MEASURED ONLY: image metrics (SSIM said to miss hallucinations). Workaround: expert review; convex/monotone constrained CNNs lose performance. Metric: reconstruction error under perturbation. Users: vendors, radiologists. Check: through a model (acquisition model) | arXiv 2404.15692, Heckel et al., 2024, Sec 7.3 and 7.4 | 2026-11-26 | |
+| L-IND13-005 | A | object | Object: uncertainty quantification for MRI reconstruction usable downstream. Source: "the optimal utilization of these generated uncertainty maps still remains unclear"; wanted: estimate maximum acceleration without compromising quantitative parameters. PROVABLE: calibration/coverage of voxelwise or downstream-parameter intervals (near-formal). Workaround: Monte Carlo Dropout, posterior sampling. Check: through a model | arXiv 2404.15692, Sec 8 uncertainty | 2026-11-26 | |
+| L-IND13-006 | D | object | Object: automated radiotherapy treatment planner (human-in-the-loop) that produces plans both deliverable and acceptable. Source: trial-and-error planner-TPS loop "requires hours to generate a plan ... days or longer for complex cases"; dose-prediction nets "key challenge remained, the deliverability of the predicted dose"; online adaptive planning must finish "within minutes". PROVABLE: plan meets deliverability constraints (MLC/LINAC limits) and dose-constraint satisfaction under a dose model; optimality of the plan under the optimiser objective. MEASURED ONLY: physician acceptability, "lack of a definitive ground truth for plan quality". Workaround: knowledge-based planning, RL virtual planners (matched humans in planning competitions). Metric: planning time (hours to minutes), plan quality. Users: hospitals, TPS vendors. Check: through a model (dose engine) | arXiv 2510.13062, Jafar and Jia, Oct 2025, Intro, Existing Efforts, Sec on variability | 2026-11-26 | |
+| L-IND13-007 | E | object | Object: real-time adaptive ultrasound beamformer with minimum-variance-quality images. Source: MV beamforming "computationally complex ... real-time implementations remain challenging, to an extent that MV beamforming is almost exclusively used as a research tool"; in advanced adaptive beamsumming "in some cases preventing real-time implementation"; delay-and-sum assumes "linear measurement model and a Gaussian noise profile". PROVABLE: approximation error bound to the adaptive beamformer, complexity bound. MEASURED ONLY: image quality, latency on device. Workaround: DAS; learned fast approximations trained on slow model-based outputs. Metric: reconstruction time per frame, contrast/resolution. Users: ultrasound vendors. Check: exact for algorithmic equivalence, through a model for image quality | arXiv 2204.04466, Luijten et al., 2022 (status needs checking), Sec beamforming, Discussion | 2026-11-26 | |
+| L-IND13-008 | E | object | Object: model-based deep-learning ultrasound pipelines with predictable behaviour. Source: purely data-driven methods are "black box, making it difficult to guarantee the correct behavior"; "ability to predict their performance in the wild"; ground truth for beamforming is not trivial to acquire. PROVABLE: recovery/robustness guarantees for unfolded model-based networks (source notes sparse-recovery guarantees exist for model-based methods). MEASURED ONLY: image metrics. Users: device makers. Check: through a model | arXiv 2204.04466, Luijten et al., 2022, Intro and Conclusion | 2026-11-26 | |
+| L-IND13-009 | C | object | Object: automatic algorithm and parameter selection for iterative CT reconstruction. Source: "it is sometimes complex to know which algorithm to use under specific scanning conditions or how to fine-tune them"; "future work will rely on improving automatic parameter selection". Also source: "defining what makes an algorithm good is not possible" since the diagnostic, radiotherapy and metrology tasks need different quality; commonly used metrics "fail at this task". Workaround: guidelines in repository, 23 standardised algorithms. Metric: image quality for task, scan time (limited-angle scanning cuts 14 h acquisitions). MEASURED ONLY mostly; PROVABLE part: convergence and parameter-selection rules for named algorithms. Users: lab and clinical CT groups. Check: through a model | arXiv 2412.10129, TIGRE v3, 2024/2025, Conclusions | 2026-11-26 | |
+| L-IND13-010 | C | object | Object: native curved-detector (cylindrical, spherical) projectors in the ASTRA toolbox, and float16/mixed-precision projectors. Source: issue 162 "common for CT imaging in the medical sciences"; issue 623 asks for float16 since torch-radon had a "huge" speed difference. PROVABLE: operator correctness (adjointness of projector pair, matched forward/back) for new geometries. MEASURED ONLY: speed. Users: ASTRA users, deep-learning wrappers. Check: exact (software equals specification) | https://github.com/astra-toolbox/astra-toolbox/issues/162 (open since 2018) and /issues/623 (2026-04) via GitHub API | 2026-11-26 | |
+| L-IND13-011 | A | object | Object: reconstruction methods that are unbiased by preprocessed training data; evaluation metric blind to preprocessing. Source: NRMSE and SSIM "could be blind to the preprocessing"; "data crimes". Source says the missing piece is raw k-space data and metric validity, not a guarantee | arXiv 2404.15692, Sec 7.2 (ref 288, Shimron et al.) | 2026-11-26 | |
+| L-IND13-012 | F | object | Object: medical foundation models with "verifiable safety guarantees for high-stakes medical environments", calibrated uncertainty, causal-aware reasoning. Source says missing pieces are prospective outcome validation, standardised safety benchmarks, calibration, i.e. validation and specification, not a proof. Measured only | arXiv 2512.15808, 2025, abstract, Sec on trust and Future | 2026-11-26 | |
+| L-IND13-013 | B | named problem | near-formal: learned joint optimisation of k-space sampling pattern and reconstruction (BJORK, learned under-sampling, active k-space RL). Class, threshold and measure still to be chosen; source reports benefit but no guarantee | arXiv 2404.15692 Sec 4.1; refs [10]-[12] of arXiv 2604.14788 | 2026-11-26 | |
+| L-IND13-014 | D | named problem | near-formal: deliverability of AI-predicted dose (a predicted dose distribution that no LINAC plan can realise); dose prediction vs plan generation | arXiv 2510.13062, Existing Efforts | 2026-11-26 | |
+| L-IND13-015 | A | named problem | "hallucination maps" and "in-distribution hallucinations" for DL reconstruction; theory of hallucination | arXiv 2404.15692 Sec 7.3 (refs 293, 295) | 2026-11-26 | |
+| L-IND13-016 | A | named problem | Robustness vs performance trade-off for reconstruction under adversarially chosen perturbations in measurements | arXiv 2404.15692 Sec 7.4 (Antun et al., ref 297) | 2026-11-26 | |
+| L-IND13-017 | C | named problem | Limited-angle / sparse-view CT reconstruction when physical limits reduce measuring angles (inverse problem community "remains of high interest") | arXiv 2412.10129 Intro | 2026-11-26 | |
+| L-IND13-018 | A | citation | Antun et al., adversarial perturbations in undersampled MRI/CT (robustness-performance trade-off) | cited as [297] in arXiv 2404.15692 | 2026-11-26 | |
+| L-IND13-019 | A | citation | Bhadra, Kelkar, Brooks, Anastasio, "On hallucinations in tomographic image reconstruction" | [293] in arXiv 2404.15692 | 2026-11-26 | |
+| L-IND13-020 | A | citation | Gottschling et al., theory of hallucinations / in-distribution hallucinations | [295] in arXiv 2404.15692 | 2026-11-26 | |
+| L-IND13-021 | A | citation | Shimron et al., "off-label" data use, "data crimes" in MRI reconstruction | [288] in arXiv 2404.15692 | 2026-11-26 | |
+| L-IND13-022 | A | citation | Goujon et al. convex-constrained CNN regularisers; monotone constraint paper [64]; local constraint paper [301] | arXiv 2404.15692 Sec 7.4 | 2026-11-26 | |
+| L-IND13-023 | B | citation | Loktyushin et al., MR-zero (differentiable Bloch for sequence discovery); Zhou et al. [170,171]; Lee et al. [172] CRLB by autodiff | arXiv 2404.15692 Sec 4.2 (refs 170-174) | 2026-11-26 | |
+| L-IND13-024 | B | citation | Jordan et al., automated MRF pulse sequences (PNAS), fourfold shorter scan | arXiv 2106.04740 | 2026-11-26 | |
+| L-IND13-025 | E | citation | Bell, Huang, Hyun, Eldar, van Sloun, Mischi, "Challenge on ultrasound beamforming with deep learning" (CUBDL) | refs in arXiv 2204.04466 (contest record, unsolved quality gap) | 2026-11-26 | |
+| L-IND13-026 | D | citation | Planning competitions where RL virtual planners matched humans, refs [34,35] | arXiv 2510.13062 | 2026-11-26 | |
+| L-IND13-027 | C | citation | refs [73,74] on failure of common image-quality metrics for CT reconstruction | arXiv 2412.10129 | 2026-11-26 | |
+| L-IND13-028 | D | adopter | Hospitals employing planners (minimum one planner per 250 patients annually); TPS vendors | arXiv 2510.13062 Intro | 2026-11-26 | |
+| L-IND13-029 | B | adopter | MR sequence developers and scanner vendors (Pulseq files interpreted by scanner; sequences must be rebuilt per vendor) | arXiv 2611.09413 Intro | 2026-11-26 | |
+| L-IND13-030 | C | adopter | TIGRE users: hundreds of users, data loaders for seven scanner manufacturers; neutron and lab CT facilities (14 h scans) | arXiv 2412.10129 | 2026-11-26 | |
+| L-IND13-031 | E | adopter | Ultrasound device makers still relying on "simple hardware based solutions" | arXiv 2204.04466 Intro | 2026-11-26 | |
+| L-IND13-032 | D | scale | Training cost about $145k per planner, median salary $140k (US, 2023); 18.74 million new cancer cases (2022), RT benefits over two-thirds of patients | arXiv 2510.13062 Intro, Sec on costs | 2026-11-26 | |
+| L-IND13-033 | D | scale | Delay rate: each day of delay raises death risk 2% in high-grade glioma; head and neck RT delay cuts loco-regional control 12-14% per week; 15% more cases gives 22.5% longer waits; planning time hours to days vs target minutes | arXiv 2510.13062 Intro | 2026-11-26 | |
+| L-IND13-034 | B | scale | MRF scan time reduced fourfold (equal precision); SmartBloch-Agent design task about 25 to 165 min vs manual coordination about 100 min human effort | arXiv 2106.04740 abstract; arXiv 2611.09413 Methods, supplementary budgets | 2026-11-26 | |
+| L-IND13-035 | C | scale | Lab CT scan 14 h for 501 projections; 100 s per angle in dynamic cases: acquisition time that sparse-angle algorithms would cut | arXiv 2412.10129 Sec on real data | 2026-11-26 | |
+| L-IND13-036 | D | source | Planning competitions and supplementary tables of the HCITP review (Supplementary Tables 1, 2 list dose-prediction and RL planner studies) | arXiv 2510.13062 | 2026-11-26 | |
+| L-IND13-037 | A | source | fastMRI challenge report on hallucinations missed by SSIM; datasets SKM-TEA, fastMRI+, K2S pairing raw data with downstream labels | arXiv 2404.15692 Sec 7.3, 8 | 2026-11-26 | |
+| L-IND13-038 | A | term | "data crimes", "off-label" data, "hallucination maps", "worst-case optimal estimator" | arXiv 2404.15692 | 2026-11-26 | |
+| L-IND13-039 | E | term | "model-based deep learning", "deep unfolding", "TOF-correction", "minimum variance (MV) beamforming" | arXiv 2204.04466 | 2026-11-26 | |
+| L-IND13-040 | F | source | AI4HI network position on foundation models for radiology; Paschali et al. arXiv 2411.18730 (found only as search snippet) | web search [snippet] | 2026-11-26 | |
+| L-IND13-041 | C | source | ASTRA issue tracker; TIGRE issue tracker (e.g. #98 tilted-axis COR not supported, #238 FDK for V-offset missing, #434 masking backprojection) | https://github.com/CERN/TIGRE/issues via GitHub API titles only | 2026-11-26 | |
+| L-IND13-042 | F | source | MONAI issue 8172 "Add support for ultrasound data" (2024-10): speckle reduction, raw data, streaming; and matRad issue 118 passive scattering beamlines (2017) | https://github.com/Project-MONAI/MONAI/issues/8172 ; https://github.com/e0404/matRad/issues/118 | 2026-11-26 | |
+
+## 2. Coverage by child area
+
+Row counts: A 9 leads (004, 005, 011, 015, 016, 018-022 and 037, 038 counted below). Counting by scope column exactly: A = 004, 005, 011, 015, 016, 018, 019, 020, 021, 022, 037, 038 = 12; B = 001, 002, 003, 013, 023, 024, 029, 034 = 8; C = 009, 010, 017, 027, 030, 035, 041 = 7; D = 006, 014, 026, 028, 032, 033, 036 = 7; E = 007, 008, 025, 031, 039 = 5; F = 012, 040, 042 = 3. Total 42.
+
+| Child area | Documents read | Leads | Status |
+|---|---|---|---|
+| A MRI reconstruction | 2404.15692, 2503.07097 (grep of challenges section) | 12 | covered |
+| B MRI pulse sequence and sampling design | 2106.04740, 2604.14788, 2611.09413, 2404.15692 Sec 4 | 8 | covered |
+| C CT reconstruction and toolboxes | 2412.10129; ASTRA/TIGRE issues | 7 | covered |
+| D Radiotherapy planning | 2510.13062; matRad issue | 7 | touched |
+| E Ultrasound | 2204.04466 | 5 | touched |
+| F AI diagnostics, foundation models | 2512.15808 (grep), MONAI issue | 3 | touched |
+| PET/nuclear, pathology, mammography/screening, DICOM/PACS compression, interventional | none | 0 | not reached |
+
+## 3. Documents read
+
+Own text (pdftotext or API JSON):
+- https://arxiv.org/pdf/2404.15692 Deep Learning for Accelerated and Robust MRI Reconstruction, 2024: Sec 4.2, 7.2-7.4, uncertainty section.
+- https://arxiv.org/pdf/2503.07097 Survey on MRI reconstruction, 2025: Sec 6 challenges (grep-guided, short).
+- https://arxiv.org/pdf/2106.04740 Automated Design of Pulse Sequences for MRF, 2021: intro, cost function.
+- https://arxiv.org/pdf/2604.14788 Sequence Search, 2026: Sec D limitations.
+- https://arxiv.org/pdf/2611.09413 SmartBloch-Agent, 2026: intro, discussion, budgets.
+- https://arxiv.org/pdf/2412.10129 TIGRE v3, 2024: conclusions and real-data section (maintainer limitations/future work).
+- https://arxiv.org/pdf/2510.13062 Towards Human-Centric Intelligent Treatment Planning, 2025: intro, existing efforts, variability.
+- https://arxiv.org/pdf/2204.04466 Ultrasound signal processing review, 2022: beamforming, conclusion.
+- https://arxiv.org/pdf/2512.15808 foundation models perspective, 2025: abstract, grep of limitations.
+- GitHub issue bodies via API: astra #162, #623; TIGRE #98 (empty body); MONAI #8172; matRad #118 (maintainer/user request texts).
+
+Found but not read: arXiv 2402.02704 (downloaded, only text length checked), 2501.14158, 2411.18730, PMC10585385 (Pulseq clinical rebuild by hand, search summary only), Core Imaging Library 2102.04560, regulator or standards documents (FDA, IEC), matRad and BART roadmaps, the Frontiers ultrasound survey.
+
+## 4. Not reached
+
+With more budget: PET reconstruction and dose; pathology whole-slide analysis; mammography screening; DICOM/lossless compression and PACS; FDA/IEC requirements for AI devices (to test B2 criteria); MRI hardware (coil design, gradient design); CT dose and photon-counting detectors; BART/SigPy roadmaps; fastMRI challenge report; adaptive RT dose-engine speed (Monte Carlo).
+
+Neighbouring nodes meeting a node of their own: radiotherapy and proton therapy planning (separate from imaging); differentiable physics simulation / Bloch simulation tools; clinical AI software regulation.
+
+### Inferred wants (not leads)
+- A fast surrogate with a proved error bound for Bloch simulation, which the sequence-design sources say dominates cost (2611.09413, 2106.04740: minutes per evaluation).
+- A projector pair with certified adjointness for new detector geometries (ASTRA issue 162).
+- A planner whose output is checkably deliverable and meets stated dose constraints (2510.13062).
+
+## 5. Yield signal
+
+The sources state about ten wanted objects (sequence designers, robust or hallucination-free reconstruction, calibrated uncertainty, treatment planner, real-time adaptive beamformer, parameter-selection rule, geometry projectors); most reconstruction items are guarantees for methods already in use. Candidate (object, property) categories: roughly seven, strongest being (sequence design under Bloch model, optimality/constraint satisfaction), (treatment planner, deliverability and dose-constraint satisfaction), (adaptive beamformer approximation, error and complexity bound), and (DL reconstruction, worst-case robustness). Several sources say the real obstacle is validation data, ground truth for plan quality, or metric validity, so many measured-only items would fail the checker test; confidence is moderate, six areas touched but only about ten documents.
+
+## 6. Run stats
+
+Start 22:07:46; end 00:10 (clock changed date mid-run). Web searches: 6 (plus 2 more counted: total 7 including GitHub API calls not counted). Downloads: 9 PDFs plus about 8 GitHub API calls. Summarising fetches: 0 (web-search snippets used for L-IND13-040). Failed or refused: 2 (arXiv API empty; one Bash call without classifier verdict, retried). Documents read in own text: 9 PDFs plus GitHub issue bodies.

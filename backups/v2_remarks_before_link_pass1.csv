@@ -1,0 +1,8 @@
+node,date,author,text
+ROOT,2026-11-27,user,Version 1 was too strict about sourcing: requiring quotations restricted the search to ideas already in print. Sources are for eliciting ideas field by field.
+ROOT,2026-11-27,user,About 95% of the version 1 list had limited impact. Few bottlenecks in the economy are stated problems whose removal is a theorem.
+ROOT,2026-11-27,coordinator,"The candidates the user rated highest are in systems engineered to obey a specified model (tile sets, gate-level fault models, inverter control laws, geometry software). Where the model is fitted to measurements, an exact result rarely carries over."
+ROOT,2026-11-27,coordinator,From the user's grades of the first eleven links: speculative hardware built from the bottom up ranks highest; a realistic path to a result counts even at medium impact; anything limited by laboratory experiments or by getting parties to coordinate is marked down.
+ROOT,2026-11-27,coordinator,Starting from a clean result type and looking for a different application did better (5 of 7) than starting from a field and asking what mathematics could move (2 of 9).
+ROOT,2026-11-27,coordinator,The tree is lopsided after the import: 332 result leaves against 19 value leaves. Visits should add most on the value side.
+IND-13,2026-11-27,coordinator,"Magnetic resonance imaging was checked and dropped: scan time is bounded by signal-to-noise physics and by tissue timing, most of the remaining gain is reachable empirically, and a proof would add assurance but little throughput."

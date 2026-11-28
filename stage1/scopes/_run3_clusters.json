@@ -1,0 +1,56 @@
+{
+ "energy-transport-ops": [
+  "IND-19",
+  "IND-20",
+  "IND-21",
+  "IND-22",
+  "IND-23"
+ ],
+ "finance-ml-retrieval": [
+  "IND-24",
+  "IND-25",
+  "ARX-q-fin-econ",
+  "ACM-information-retrieval",
+  "ACM-machine-learning"
+ ],
+ "engineering-health": [
+  "IND-26",
+  "IND-27",
+  "IND-28",
+  "IND-29",
+  "IND-30",
+  "IND-31"
+ ],
+ "systems-software": [
+  "INF-15",
+  "INF-16",
+  "INF-17",
+  "INF-18",
+  "ACM-distributed-concurrent-computing",
+  "ACM-parallel-computing"
+ ],
+ "networks-realtime": [
+  "INF-19",
+  "INF-20",
+  "ACM-network-algorithms-performance",
+  "ACM-real-time-systems",
+  "ACM-embedded-cyber-physical",
+  "ACM-dependable-fault-tolerant"
+ ],
+ "hardware": [
+  "INF-21",
+  "INF-22",
+  "ACM-vlsi-design",
+  "ACM-integrated-circuits-power",
+  "ACM-hardware-robustness-test"
+ ],
+ "theory-languages-libraries": [
+  "INF-23",
+  "INF-24",
+  "INF-25",
+  "ACM-design-and-analysis-of-algorithms",
+  "ACM-logic-semantics",
+  "ACM-formal-languages-models",
+  "ACM-software-notations-tools"
+ ]
+}

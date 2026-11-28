@@ -1,0 +1,122 @@
+# Leads: ACM-artificial-intelligence (ACM 10010147.10010178)
+
+Retrieved 2026-11-25. Download folder: /var/folders/rg/kkkf24fs4rn9lbn7nk_cjqgh0000gn/T/tmp.8xcDdDEzOq
+
+Abbreviations in `from`: KR22282 = arXiv 2308.04161 (Dagstuhl manifesto on KR); DAG25441 = Dagstuhl Report 15(10) 25441; ZYB = arXiv 1911.10635; VNN25 = arXiv 2512.19007; DGF = arXiv 2202.11762; ASS = arXiv 2208.07464; PLAN-LLM = arXiv 2503.18971; SERV = arXiv 2504.19720. All read in own text unless marked.
+
+## 1. Leads
+
+| lead_id | scope | kind | lead | from | retrieved | outcome |
+|---|---|---|---|---|---|---|
+| L-AI-001 | Distributed artificial intelligence | named problem | "even the cooperative task [Dec-POMDP] is NEXP-complete and difficult to solve"; the open step is generalising "centralized-learning-decentralized-execution" to partially observed stochastic games (POSGs). Status needs checking (2019 source). | ZYB, https://arxiv.org/pdf/1911.10635, Zhang, Yang, Basar, 2019, Sec. 6 "Partially observed settings" | 2026-11-25 | |
+| L-AI-002 | Distributed artificial intelligence | named problem | "Convergence of policy gradient methods": vanilla policy gradient in general MARL "may avoid even the local NE points"; proposed start is global convergence for general-sum LQ games. Status needs checking (2019). | ZYB Sec. 6 | 2026-11-25 | |
+| L-AI-003 | Distributed artificial intelligence | named problem | "Deep MARL theory": global convergence of neural TD and neural policy optimisation exist single-agent with overparameterised nets; extension to multi-agent open. Status needs checking (2019). | ZYB Sec. 6 | 2026-11-25 | |
+| L-AI-004 | Distributed artificial intelligence | named problem | "Model-based MARL": only R-MAX-type algorithms (zero-sum Markov games) exist; sample-efficiency results for general MARL open. Status needs checking (2019). | ZYB Sec. 6 | 2026-11-25 | |
+| L-AI-005 | Distributed artificial intelligence | named problem | near-formal: "MARL with robustness/safety concerns": provably safe learning in constrained multi-agent MDPs / Markov games ("relatively uncharted territory"). Class: constrained Markov games; threshold and measure to be chosen. Status needs checking (2019). Note B2/T2 screening needed (safety vs adversarial). | ZYB Sec. 6 | 2026-11-25 | |
+| L-AI-006 | Control methods | named problem | near-formal: "Scalable verification": "no effective solution to the certificate verification problem that scales to networks involving > 100 neurons" (neural Lyapunov/barrier/contraction certificates). Object: verifier for neural CLF/CBF; property: sound verification at practical network size. Status needs checking (2022). | DGF, https://arxiv.org/pdf/2202.11762, Dawson, Gao, Fan, 2022 (T-RO), Sec. VII.A.2 | 2026-11-25 | |
+| L-AI-007 | Control methods | named problem | "Data requirements & Generalization": no theory predicts the data needed to train a neural certificate; consistency proven only for systems known a priori stable; "remains to extend this theory to ... general nonlinear systems, or systems where the controller is learned alongside a certificate". Status needs checking (2022). | DGF Sec. VII.A.1 | 2026-11-25 | |
+| L-AI-008 | Control methods | named problem | "what conditions must the reward function satisfy so that the value function implies a Lyapunov function? Is it always possible to construct such a reward" (RL value function as Lyapunov function). Stated as open question. Status needs checking (2022). | DGF Sec. VII.B.1 | 2026-11-25 | |
+| L-AI-009 | Control methods | named problem | "Heterogeneous multi-agent certificates": certificate learning for fleets covers only agents with identical dynamics and constraints. Status needs checking (2022). | DGF Sec. VII.B.2 | 2026-11-25 | |
+| L-AI-010 | Control methods | term | "certificate learning"; "neural Lyapunov, barrier, and contraction"; "almost-Lyapunov theory" (probabilistic alternative to exhaustive verification, "yet to be fully developed ... all existing applications are post hoc"); "SoS methods" scalability concern | DGF Secs. II, V-E, VII | 2026-11-25 | |
+| L-AI-011 | Computer vision | named problem | "it appears to remain an open problem to derive optimization-based methods for general (non-ReLU) activations that are tight enough to yield meaningful guarantees while being computationally tractable enough to scale to large benchmarks like ImageNet". Status needs checking (2022). | ASS, https://arxiv.org/pdf/2208.07464, Anderson, Gautam, Sojoudi, 2022, Sec. 5 | 2026-11-25 | |
+| L-AI-012 | Computer vision | named problem | "the problem of exactly optimizing the smoothing distribution in a manner scalable to large datasets such as ImageNet appears to remain open" (randomized smoothing; input-dependent smoothing). Status needs checking (2022). Note: robustness certification may fall under T2 exclusion (adversarial); screen. | ASS Secs. 4-5 | 2026-11-25 | |
+| L-AI-013 | Computer vision | named problem | near-formal: SMT/LP/branch-and-bound neural network verification at scale: VNN-COMP 2025 benchmark includes a network with 138 million parameters; best tools "converge to GPU-enabled linear bound propagation methods using a branch-and-bound framework". | VNN25, https://arxiv.org/pdf/2512.19007, Kaulen et al., 2025, Sec. 6 and benchmark section | 2026-11-25 | |
+| L-AI-014 | Computer vision | named problem | near-formal: tools must "produce UNSAT proofs" for neural network verification, a stated "longer term goal" (proof generation for NN verification). Object: verifier output with checkable proof; property: proof of UNSAT. | VNN25 Sec. 6 | 2026-11-25 | |
+| L-AI-015 | Computer vision | named problem | Floating-point soundness gap: a counter-example "violates the property on some hardware but does not violate the property on some other"; tool disagreement; table of incorrect results (SobolBox 437, CORA 20, NNV 19, NeuralSAT 17, PyRAT 2). Motivates research on "counter-examples that are robust across different hardware platforms". | VNN25 Sec. 6, Table 19 | 2026-11-25 | |
+| L-AI-016 | Computer vision | category | (neural network verifiers, floating-point soundness and cross-hardware counter-example validity); (NN verification, proof certificates) | VNN25 Sec. 6; Sec. 4.13 "SoundnessBench" | 2026-11-25 | |
+| L-AI-017 | Knowledge representation and reasoning | named problem | "generalising planners to incorporate the generality of KR theories of reasoning about action or ... computational models of reasoning about action [of] the same order of efficiency as current planning systems". Problem statement is prose; status needs checking (2023). | KR22282, https://arxiv.org/pdf/2308.04161, Delgrande et al., 2023, Sec. 2.4 | 2026-11-25 | |
+| L-AI-018 | Knowledge representation and reasoning | named problem | "there is no comprehensive account of plausible reasoning in general, nor any substantial understanding of how different approaches relate"; qualification problem; "long tail phenomenon" in commonsense reasoning. Prose, probably not near-formal (needs a new definition). Status needs checking (2023). | KR22282 Sec. 3.1 | 2026-11-25 | |
+| L-AI-019 | Knowledge representation and reasoning | named problem | "knowledge acquisition and maintenance": learned schema axioms "may be inconsistent"; reasoning with inconsistent knowledge; source says work "generally requires empirical evaluations, rather than establishing theoretical foundations". Evidence for low yield (bottleneck is specification/validation). | KR22282 Sec. 3.2 | 2026-11-25 | |
+| L-AI-020 | Knowledge representation and reasoning | term | "linear temporal logic on finite traces" (LTLf); "planning with temporally extended goals"; "strategy logic"; "generalised planning" (solutions as programs/policies with branches and loops) | KR22282 Sec. 2.4 | 2026-11-25 | |
+| L-AI-021 | Knowledge representation and reasoning | source | Dagstuhl Perspectives Workshop 22282 manifesto, Sec. 2.1-2.13 per-area challenges (non-monotonic, ASP, belief revision, DL/ontologies, argumentation, uncertainty, KR+ML); only 2.4, 2.9, 3 read in full. | KR22282 | 2026-11-25 | |
+| L-AI-022 | Knowledge representation and reasoning | source | Dagstuhl Seminar 25441 "Competitions and Empirical Evaluations in Automated Reasoning" (2025): lists CASC, SAT Competition, MaxSAT Evaluation, SMT-COMP, SV-COMP, MiniZinc Challenge, Model Counting, PB, HWMCC, termComp, SYNTCOMP, ASP Challenge, ICCMA, IPC; finding that "no universal methodology ... guarantees robust, fair, and durable" benchmarking. Evidence that field's validation is empirical, not theorem-based. | DAG25441, https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue10/25441/DagRep.15.10.135/DagRep.15.10.135.pdf, Fichte et al., 2025 | 2026-11-25 | |
+| L-AI-023 | Knowledge representation and reasoning | source | Competition result pages and solver-description proceedings cited there: SAT Competition 2025 (satcompetition.github.io/2025), MaxSAT Evaluation 2024, SV-COMP 2025 report (Beyer, Strejcek, TACAS 2025), HWMCC 2024, Model Counting Competition 2021-2023 report. Mine for solver correctness / proof-checking requirements and scale. | DAG25441 reference list, refs 2-14 | 2026-11-25 | |
+| L-AI-024 | Planning and scheduling | named problem | near-formal: LLM-generated PDDL models: "LLMs excel at syntax correction but are less reliable with semantic inconsistencies" (Patil 2024); semantic errors in generated domain models "remain a significant challenge". Property: semantic equivalence of generated PDDL to intended model; needs a spec, likely bottleneck=specification. Status 2025. | PLAN-LLM, https://arxiv.org/html/2503.18971, 2025, Summary and Future Directions boxes | 2026-11-25 | |
+| L-AI-025 | Planning and scheduling | named problem | Benchmark contamination: Hu et al. 2025 report "high contamination rates" in evaluation domains; future work "dynamic benchmark" construction. Likely validation-data obstacle, not a guarantee gap. | PLAN-LLM Sec. on evaluation | 2026-11-25 | |
+| L-AI-026 | Planning and scheduling | term | "NL2Search"-style use: LLMs generating "successor and goal state Python functions" so classical solvers explore efficiently (Katz et al., 2024; Cao et al., 2024); "Language-to-Plan (L2P)" library; "plan verification" / "cost-optimal planning" in PlanBench | PLAN-LLM Secs. 3-4 | 2026-11-25 | |
+| L-AI-027 | Planning and scheduling | source | Planning primer/survey (preliminary report) on AP vs RL, generalisation in planning, learning structure from unstructured inputs; read only intro, not its open-problem content (none found by grep). | https://arxiv.org/pdf/2412.05528, 2024, Introduction | 2026-11-25 | |
+| L-AI-028 | Search methodologies | term | "StarExec" (shared evaluation platform; "sustainability challenges of centralized evaluation platforms"); "portfolios", "benchmark selection", "overfitting to benchmark sets" | DAG25441 Outcomes | 2026-11-25 | |
+| L-AI-029 | Search methodologies | category | (SAT / SMT / MaxSAT / model-counting solvers, correctness certificates and proof checking at competition scale); tied to VNN-COMP stated plan to require UNSAT proofs. Only the competition structure was read, not solver internals. | DAG25441; VNN25 Sec. 6 | 2026-11-25 | |
+| L-AI-030 | Natural language processing | term | LLM inference serving: "instance-level" and "cluster-level" methods, KV-cache management, prefill/decode disaggregation, speculative decoding, MoE inference, LoRA serving, "energy"/carbon (Sec. 6.5), "latency challenges"; the primary challenge "stems from the significant memory requirements caused by the scale of parameters and the computational load associated with attention mechanisms". | SERV, https://arxiv.org/html/2504.19720, 2025, Secs. 3-8 (survey structure; Future Works section is a list of recommendations I did not extract) | 2026-11-25 | |
+| L-AI-031 | Natural language processing | category | (LLM serving schedulers / KV-cache policies, performance guarantees, e.g. latency/throughput bounds under length uncertainty); candidate only. Papers named: Sarathi-Serve (Agrawal et al., OSDI 24), Vidur simulator (Agrawal et al. 2024), "generation length prediction" batch serving (Cheng et al. 2024a). Survey names no stated guarantee gap. | SERV reference list and Secs. 4-5 | 2026-11-25 | |
+| L-AI-032 | Philosophical/theoretical foundations of artificial intelligence | named problem | "why deep architectures are vulnerable to such adversarial examples still remains open"; "unified theory explaining the vulnerability as well as ... cross-model transferability". Prose; adversarial (T2 exclusion likely). Status needs checking (2022). | ASS Sec. 5 | 2026-11-25 | |
+| L-AI-033 | Philosophical/theoretical foundations of artificial intelligence | term | "neuro-symbolic" (DeepProbLog, ASP + NN, Markov Logic Networks), "knowledge injection", "Concept Bottleneck Models", faithfulness of LLM explanations, "proof tree" construction | KR22282 Sec. 2.9 | 2026-11-25 | |
+| L-AI-034 | Control methods | citation | Boffi et al. (cited as [44] in DGF): certificate learning "asymptotically consistent", the best known result on data requirements, restricted to a-priori stable systems. | DGF Sec. VII.A.1 (reference list entry [44]) | 2026-11-25 | |
+| L-AI-035 | Planning and scheduling | citation | Asai and Muise: end-to-end learning of STRIPS representations from images; Geffner: symbolic target languages preferred for learning to act and plan | KR22282 Sec. 2.4 (refs [16], [136]) | 2026-11-25 | |
+| L-AI-036 | Planning and scheduling | citation | De Giacomo et al. (controller synthesis from situation calculus in manufacturing, ref [142]) and Cui et al. (generalised planning by abstraction, ref [91]) | KR22282 Sec. 2.4 | 2026-11-25 | |
+| L-AI-037 | Planning and scheduling | citation | Kambhampati et al. 2024 "Mystery Blocksworld"; Valmeekam et al. 2023a PlanBench; Katz et al. 2024 and Cao et al. 2024 (LLM-written search components) | PLAN-LLM Secs. 3-4 | 2026-11-25 | |
+| L-AI-038 | Knowledge representation and reasoning | citation | Brachman and Levesque (ref [49], commonsense definition, long-tail exceptions) and Davis (ref [99], survey of commonsense reasoning from a KR view) | KR22282 Sec. 3.1 | 2026-11-25 | |
+| L-AI-039 | Search methodologies | citation | Fichte and Hecher, "The model counting competitions 2021-2023", arXiv 2504.13842 (2025) | DAG25441 reference 11 | 2026-11-25 | |
+| L-AI-040 | Distributed artificial intelligence | citation | Papers named in ZYB Sec. 6 as the base for open problems: Nonconvex-(non)concave optimisation advances (refs [380, 33, 314]), LQ zero-sum policy gradient (refs [34, 306]), R-MAX for zero-sum Markov games (ref [377]) | ZYB Sec. 6 | 2026-11-25 | |
+| L-AI-041 | Computer vision | citation | VNN-COMP 2025 refs on "proof generation for neural network verification" (ref list entries [49], [39], [33]); also Bak et al. VNN-COMP 2021 (arXiv 2109.00498) | VNN25 Sec. 6; ASS reference list | 2026-11-25 | |
+| L-AI-042 | Computer vision | adopter | VNN-COMP 2025 funded by CEA-List and MathWorks (compute costs); participants include tools CORA, NNV, NeuralSAT, PyRAT, SobolBox. Whose method choice would change if a verifier had proofs or scaled: users of ONNX/VNN-LIB tools. | VNN25 Acknowledgements and Sec. 2-3 | 2026-11-25 | |
+| L-AI-043 | Computer vision | adopter | DARPA "Assured Neuro Symbolic Learning and Reasoning (ANSR)" program and AFOSR / NSF grants support NN verification. Funder-as-adopter lead only. | VNN25 Acknowledgements | 2026-11-25 | |
+| L-AI-044 | Knowledge representation and reasoning | adopter | Organisers and users of SAT Competition, SMT-COMP, SV-COMP, HWMCC, SYNTCOMP, IPC: competitions "set standards for formats and experimental evaluations"; solvers underpin "ground-breaking success for vast applications of formal methods". | DAG25441 p.136 | 2026-11-25 | |
+| L-AI-045 | Knowledge representation and reasoning | adopter | Wikidata (community-built knowledge graph) and Protege (ontology editor) named as deployed KR artefacts; patent mention (Fujitsu, US20180144252A1). Adopter of knowledge graph completion. | KR22282 Sec. 3.2 | 2026-11-25 | |
+| L-AI-046 | Natural language processing | adopter | LLM inference serving systems named: DeepSpeed Inference (Aminabadi et al. 2022), Sarathi-Serve (OSDI 24), Vidur (simulator), Petals-style distributed inference (Borzunov et al. 2023). Serving operators would change scheduling policy. | SERV reference list | 2026-11-25 | |
+| L-AI-047 | Control methods | scale | Real-world deployment evidence for learned certificates: hardware robot experiments with CBF-based perception-feedback controller (Fig. 13), drone delivery / driving fleets named as motivation. No quantified scale. | DGF Sec. VI, VII.B.2 | 2026-11-25 | |
+| L-AI-048 | Natural language processing | scale | Energy and carbon of LLM serving: Nguyen et al. (2024) study LLaMA operational and embodied carbon across parameter scales and batch sizes. Use for value proxy (energy per token). | SERV Sec. 6.5 | 2026-11-25 | |
+| L-AI-049 | Computer vision | scale | VNN-COMP 2025 benchmark scales: networks 1.7M parameters (SoundnessBench) up to 138 million parameters (single-network benchmark); scoring: incorrect result costs -150 points. | VNN25 benchmark sections, Sec. 2 | 2026-11-25 | |
+| L-AI-050 | Distributed artificial intelligence | people | Zhang, Yang, Basar (MARL theory); Delgrande, Glimm, Meyer, Truszczynski, Wolter (KR manifesto); Fichte, Jarvisalo, Niemetz, Niskanen, Tack (AR competitions); Dawson, Gao, Fan (certificates); Kaulen, Bak, Johnson, Brix (VNN-COMP); Anderson, Sojoudi (certification) | the respective documents above | 2026-11-25 | |
+| L-AI-051 | Distributed artificial intelligence | source | Other MARL surveys with open-problem sections found by search, not read: Papoudakis et al. (arXiv 1906.04737, non-stationarity); DiGiovanni and Zell (arXiv 2107.02850, self-play); Cheruiyot et al. (arXiv 2507.06278, 2025: "convergence guarantees for asynchronous MARL algorithms is a major open problem") [snippet] | search result snippets, 2026-11 | 2026-11-25 | |
+| L-AI-052 | Planning and scheduling | source | Planning in the LLM Era (arXiv 2605.21902, 2026) and Lifted Planning survey (IJCAI 2024, ijcai.org/proceedings/2024/886) and Graph Learning for Planning (arXiv 2412.02136, "5 open challenges") [snippet] | search result snippets | 2026-11-25 | |
+| L-AI-053 | Control methods | source | Kushwaha and Biron, review of safe RL with Lyapunov and barrier functions (arXiv 2508.09128, 2025) [snippet] | search result snippet | 2026-11-25 | |
+| L-AI-054 | Computer vision | source | VNN-COMP reports 2021-2024 (arXiv 2109.00498, 2301.05815, 2312.16760, 2412.19985) as a series [snippet] | search result snippets | 2026-11-25 | |
+
+## 2. Coverage by child area
+
+Row counts below are from the table above (54 rows). A lead mentioned under a child counts for the scope listed in its row.
+
+| child area | documents bearing on it | leads (rows with that scope) | status |
+|---|---|---|---|
+| Natural language processing | SERV (read lightly; Future Works not extracted) | 4 | touched |
+| Knowledge representation and reasoning | KR22282, DAG25441 | 10 | covered |
+| Planning and scheduling | PLAN-LLM, 2412.05528 (intro), KR22282 Sec. 2.4 | 8 | covered |
+| Search methodologies | DAG25441 | 3 | touched |
+| Control methods | DGF | 8 | covered |
+| Philosophical/theoretical foundations of AI | KR22282 Secs. 2.9, 2.12 (skimmed), ASS Sec. 5 | 2 | touched |
+| Distributed artificial intelligence | ZYB | 8 | covered |
+| Computer vision | ASS, VNN25 | 11 | covered |
+
+Totals (machine-counted from the table): 54 rows. By kind: named problem 20, source 8, citation 8, term 6, adopter 5, category 3, scale 3, people 1. By child: NLP 4, KR 10, Planning 8, Search 3, Control 8, Philosophy 2, DAI 8, Vision 11.
+
+## 3. Documents read
+
+Read in own text (pdftotext of the downloaded PDF):
+
+1. https://arxiv.org/pdf/2308.04161, "Current and Future Challenges in Knowledge Representation and Reasoning" (Dagstuhl Perspectives Workshop 22282), 2023. Read Secs. 2.4, 2.9, 3.1, 3.2, part of 4. Not read: 2.1-2.3, 2.5-2.8, 2.10-2.13.
+2. https://drops.dagstuhl.de/storage/04dagstuhl-reports/volume15/issue10/25441/DagRep.15.10.135/DagRep.15.10.135.pdf, Dagstuhl Report 25441, 2025. Whole summary and start of reference list.
+3. https://arxiv.org/pdf/1911.10635, "Multi-Agent Reinforcement Learning: A Selective Overview of Theories and Algorithms", 2019. Sec. 6 in full; rest not read.
+4. https://arxiv.org/pdf/2512.19007, VNN-COMP 2025 report, Dec 2025. Sec. 6 in full, grep of benchmarks and soundness; results tables not mined.
+5. https://arxiv.org/pdf/2202.11762, "Safe Control with Learned Certificates", 2022. Sec. VII in full, parts of V.
+6. https://arxiv.org/pdf/2208.07464, "An Overview and Prospective Outlook on Robust Training and Certification of ML Models", 2022. Sec. 5 in full.
+7. https://arxiv.org/pdf/2503.18971, "LLMs as Planning Formalizers" survey, 2025. The Summary and Future Directions boxes only.
+8. https://arxiv.org/pdf/2504.19720, "Taming the Titans" LLM serving survey, 2025. Sections 6.5, 7, 8 only; Future Works list not extracted (column layout).
+9. https://arxiv.org/pdf/2412.05528, planning primer, 2024. Introduction only.
+
+Documents 7-9 are thin reads. Documents 1-6 count as full-section reads.
+
+Documents found but not read: arXiv 1906.04737, 2107.02850, 2507.06278, 2312.10256 (MARL); arXiv 2605.21902, 2412.02136, IJCAI 2024 lifted planning survey; arXiv 2508.09128; arXiv 2109.00498, 2301.05815, 2312.16760, 2412.19985; arXiv 2404.14294, 2503.23077; Dagstuhl 21361 report (SAT and description logics) and Dagstuhl manifesto DagMan.10.1 (these appeared in search; known only from snippets); NDSS patch-defense survey.
+
+## 4. Not reached
+
+- NLP proper (parsing, MT, text generation beyond serving cost): no source read on tokenizer, decoding or evaluation guarantees; read the Future Works list of the serving survey and a speculative-decoding source for lossless-ness guarantees.
+- Philosophical/theoretical foundations: no source on learning theory, computability or AGI formal frameworks was read.
+- Search methodologies: heuristic search, SAT, constraint solving internals; read SAT Competition 2025 report, MiniZinc Challenge report, and the 2021 Dagstuhl report on SAT and description logics.
+- Planning: IPC 2023 report, lifted planning survey, 2026 LLM-era planning position paper; scheduling not touched at all.
+- Computer vision beyond certification (3D reconstruction, detection pipelines, medical imaging, perception for autonomous driving) not touched.
+- Control: no practitioner source (automotive, aerospace) was read.
+- KR: ASP, description logics (OWL reasoners), ontologies sections 2.1-2.3, 2.5-2.8 of the manifesto.
+
+## 5. Yield signal
+
+Candidate targets that could pass the checker test exist but are few and concentrated. The strongest are (1) neural network verification with proofs and floating-point soundness (VNN-COMP states the exact gap: tools disagree and 437 incorrect results in 2025, and says UNSAT proofs are a goal), (2) scalable verification of learned Lyapunov/barrier certificates beyond about 100 neurons (stated as having no effective solution), (3) convergence and sample-complexity guarantees in partially observed or general-sum multi-agent learning (stated as open, but with no adopter named and a 2019 source), and (4) near-formal soundness of LLM-generated planning models, which the source itself places on specification rather than proof. About 6 distinct (object, property) categories were seen. Most of KR, planning and NLP material points to validation data, benchmark contamination and specification as the obstacle, not a missing guarantee, so yield there is low; the scale and adopter evidence is thin throughout (no spend or deployment numbers read). Confidence is low to moderate: 4 of 8 child areas were covered with section-level reads, 3 only touched, and no practitioner source from industry was read beyond competition reports and a serving survey.
+
+## 6. Run stats
+
+- Start time: 15:56:14. End time: 15:57:14 (as reported by the `date` command; clock reading is as given).
+- Web searches: 6 (WebSearch standard mode; snippets from these are marked [snippet]).
+- Downloads: 9 PDFs via curl (arXiv x8, Dagstuhl x1), all succeeded.
+- Summarising fetches: 0 (WebSearch results only).
+- Failed or refused requests: 0.
+- Documents read in own text: 9 (6 substantive, 3 thin).

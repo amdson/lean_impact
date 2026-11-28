@@ -1,0 +1,24 @@
+# Session log
+
+One line per session, appended.
+
+- 2026-11-27: import of version 1 material by `import_v1.py`. 136 topics (7 groups, 129 scopes, all `imported`), 332 result leaves (281 version 1 categories, 40 derived targets, 11 second-track targets), 19 value leaves (8 area briefs, 11 second-track capabilities), 11 links. No topic visited under the version 2 procedure yet.
+- 2026-11-27: the user graded the eleven links (6 strong, 3 maybe, 2 no). Added `build_viewer.py` and `viewer.html`.
+- 2026-11-27: added remarks (`remarks.csv`); re-parented the tree under 12 fields and 70 subfields by `restructure_taxonomy.py`; added `tags`. Backup of the earlier topics file in `backups/v2_topics_before_taxonomy_2026-11-27.csv`.
+- 2026-11-27: added depth-three topics under all 70 subfields from memory (`add_topics.py`).
+
+## 27 November 2026: value pass 1 and link pass 1
+
+- **Value pass.** Twelve Sonnet workers, one per subfield (ENG.power, ENG.electronics, ENG.mechanical, ENG.control, ENG.chemical, ENG.aerospace, ENG.comms, CHEM.nano, CHEM.materials, CHEM.soft, PHYS.optics, COMP.systems), under `v2/briefs/value_pass.md`. Notes in `v2/notes/<subfield>.value.md`. 165 value leaves (V-020 to V-184) loaded by `import_value_notes.py`. Each worker ran for about a minute, three to six searches, summaries only; no page was read in full. Worth figures are unchecked. This was a value-only pass at subfield level, not a visit under section 5.1a, so topic statuses are unchanged.
+- **Link pass.** The coordinating model read all result and value leaves and wrote 25 links (L-012 to L-036) and 10 result leaves (T-L01 to T-L10) by `link_pass1.py`. Grades are proposals. Statuses of the new result leaves are from memory. 62 value leaves carry a remark saying why no link was made; 69 designed-model value leaves have neither link nor remark and await the backstop.
+
+## 27 November 2026: value pass 2 and link pass 2
+
+- **Value pass 2.** Sixteen Sonnet workers under `v2/briefs/value_pass_2.md` (must read pages in full; aimed at stalled and abandoned technologies). Twelve new subfields (ENG.civil, ENG.energy, ENG.biomedical, COMP.graphics, COMP.networks, COMP.ai, COMP.scientific, PHYS.quantum, PHYS.condensed, CHEM.physical, CHEM.synthesis, MED.devices) and four revisits (ENG.power, ENG.electronics, PHYS.optics, CHEM.nano). Notes in `v2/notes/<subfield>.value2.md`. 171 value leaves (V-185 to V-355). About eight minutes of run time; most workers read three to five pages in full, three fell short of four and said so.
+- **Link pass 2.** 26 links (L-037 to L-062) and 11 result leaves (T-M01 to T-M11) by `link_pass2.py`. Grades are proposals; statuses of new result leaves are from memory.
+
+## 27 November 2026: result pass 1, link checks, link pass 3
+
+- **Result pass.** Twelve Sonnet workers under `v2/briefs/result_pass.md` (eight mathematics subfields, COMP.theory, COMP.formal, ENG.control, COMP.systems). 367 result leaves (RP-001 to RP-367: 223 proven, 111 partial, 33 open) loaded by `import_result_notes.py`; 265 link hints in `v2/link_hints.csv`.
+- **Link checks.** Twenty Sonnet workers under `v2/briefs/link_check.md`, one link each; notes in `v2/deep/L-xxx.check.md`. 1 fails, 2 hold narrowed, 17 weakened. All five links graded strong were lowered to maybe. Many checkers ran out of search budget and say so.
+- **Link pass 3.** Nine links (L-063 to L-071) from the hints, by `link_pass3.py`. The 367 new result leaves were not all read by the coordinator; a full pass over them is still owed.

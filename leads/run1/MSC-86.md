@@ -1,0 +1,78 @@
+# Leads for MSC-86 (Geophysics), leads pass run1
+
+Retrieved 2026-11-25. Sources over three years old (before 2023-11-25) are marked "status needs checking".
+URLs are listed under Documents read; short names below: NWP = arXiv 2407.03787; STRAT = ECMWF Strategy 2025-2034; SKETCH = arXiv 2108.03961; BNET = arXiv 2011.12413; CLIM = arXiv 2404.13227; UQ = arXiv 2411.17997; WF = arXiv 2001.06444; DCE = arXiv 2111.06223.
+
+## 1. Leads
+
+| lead_id | scope | kind | lead | from | retrieved | outcome |
+|---|---|---|---|---|---|---|
+| L-86-001 | 86Axx | named problem | near-formal: "cycle-skipping", FWI converging to "spurious local minima" when low-frequency data are scarce. Object: FWI misfit/optimisation; property: convergence to the global minimum (or a stated sufficient condition on starting model/frequency). Choice needed: class of models, misfit | BNET (Li, Demanet, Zepeda-Nunez, 2021), Introduction p.5. Source 2021, status needs checking | 2026-11-25 | |
+| L-86-002 | 86Axx | named problem | "quantifying the resolution limits of FWI remains an open problem": the finest details recoverable and their scaling with the shortest wavelength available | BNET Intro p.5, citing its ref [38]. 2021, status needs checking | 2026-11-25 | |
+| L-86-003 | 86Axx | citation | BNET ref [38] (source of the FWI resolution-limit open problem); fetch BNET reference list to identify it | BNET reference list, 2021 | 2026-11-25 | |
+| L-86-004 | 86Axx | scale | FWI cost: gradient needs "a large amount of wave solves", per-iteration complexity "quadratic" in the number of unknowns, "numerous iterations"; "gold standard in geophysical exploration" | BNET Intro p.4-5 (cites refs [10], [84]). 2021 | 2026-11-25 | |
+| L-86-005 | 86Axx | category | (randomized source sketching / source encoding for multisource PDE-constrained inversion, convergence rate vs number of super-sources). Paper reports "at least one order of magnitude" cost reduction on 2D benchmarks and names two open difficulties: cross-talk noise and slow convergence when source dimension is cut hard. No guarantee stated | SKETCH (Aghazade, Aghamiry, Gholami, Operto, 2021), Abstract, Intro, Conclusion. 2021, status needs checking | 2026-11-25 | |
+| L-86-006 | 86Axx | citation | Pilanci and Wainwright, "Randomized sketches of convex programs with sharp guarantees" (cited as the sketching theory basis; guarantee is for convex programs, FWI is non-convex) | SKETCH ref [41]. 2021 | 2026-11-25 | |
+| L-86-007 | 86Axx | term | "source encoding", "source blending", "super-sources", "cross-talk noise", "plane-wave encoding", "IR-WRI" (iteratively refined wavefield reconstruction inversion), "extended search-space" | SKETCH Intro and Sec. 2. 2021 | 2026-11-25 | |
+| L-86-008 | 86Axx | citation | SKETCH refs [27]-[31], [19]: random-projection source encoding papers; [19] states random encoding may explore model-space areas "not accessible to the deterministic counterpart" (a claim to check against the paper) | SKETCH Intro p.2. 2021 | 2026-11-25 | |
+| L-86-009 | 86Axx | adopter | WIND consortium (sponsored by Chevron, Shell, Total) funds frequency-domain FWI sketching work; would adopt a cheaper FWI with guaranteed convergence | SKETCH Acknowledgements. 2021 | 2026-11-25 | |
+| L-86-010 | 86Axx | adopter | Petrobras (CENPES) and COPPE/UFRJ HPC centre: oil-and-gas decision-making uses seismic images with uncertainty; Bayesian tomography + RTM workflow | WF (Barbosa et al., 2020), Abstract, Acknowledgements. Status needs checking | 2026-11-25 | |
+| L-86-011 | 86Axx | category | (Monte Carlo reverse time migration under Bayesian tomography uncertainty; property: cost, stability under CFL condition, effect of lossy ZFP compression on uncertainty maps). Paper says results "suggest" lossy compression does not hamper the uncertainty analysis; no guarantee | WF Abstract, Intro p.2. 2020, status needs checking | 2026-11-25 | |
+| L-86-012 | 86Axx | term | "Bayesian Evolutionary Tomography (BET)", "rtmUq2D", Marmousi2 benchmark; open code at github Uncertainty-Quantification-Project | WF Sec. 2-3, Code Availability. 2020 | 2026-11-25 | |
+| L-86-013 | 86Axx | source | Review of Bayesian traveltime tomography with PINNs and propagation of velocity-model uncertainty into earthquake source inversion; Section 5 "Summary and Future Prospects" (3D extension, ensemble velocity models per seismogenic zone, pretrained PINNs). Gives MCMC, HMC, reversible-jump MCMC, Stein variational methods and their difficulty with high-dimensional posteriors | UQ (arXiv 2411.17997, 2024), Sec. 3, 5 | 2026-11-25 | |
+| L-86-014 | 86Axx | category | (velocity-structure uncertainty in earthquake source inversion; property: correctness of uncertainty propagation / posterior sampling in high dimension). Source says ignoring model uncertainty biases source estimates; no formal guarantee is posed | UQ Abstract, Sec. 2, 5. 2024 | 2026-11-25 | |
+| L-86-015 | 86Axx | named problem | near-formal: ML subgrid-scale parameterization and emulators lack guarantees of conservation and stability: "there is no guarantee that its predictions are physically sound (e.g., conserve mass, energy)"; "numerical stability and satisfaction of global energy conservation constraints remain a challenge". Object: ML parameterization coupled to a dynamical core; property: online stability and global conservation. Choice needed: core, norm, horizon | CLIM (Lai et al., Annual Review, 2024), Sec. 3.1, 3.3. 2024 | 2026-11-25 | |
+| L-86-016 | 86Axx | named problem | near-formal: ML weather emulators "produce unstable or unphysical atmospheric circulations beyond 10 days"; small scales (500 km to 25 km) poorly learned ("spectral bias") yet ~99% anomaly correlation at one step | CLIM Sec. 3.2, 4.1 and Fig. 4. 2024 | 2026-11-25 | |
+| L-86-017 | 86Axx | citation | Beucler et al. (CLIM ref 115): conservation of mass and energy enforced as hard constraints in an architecture-constrained NN for moist convection; best known constructive result for conservation by construction | CLIM Sec. 3.3, ref (115). 2024 | 2026-11-25 | |
+| L-86-018 | 86Axx | citation | Chattopadhyay and Hassanzadeh 2023 (CLIM ref 112): spectral bias and blow-up of ML weather emulators, Fourier-regularised loss | CLIM Fig. 4 caption, ref (112). 2023 | 2026-11-25 | |
+| L-86-019 | 86Axx | citation | Kashinath et al. (CLIM ref 114): review of physics-informed ML for weather and climate modelling | CLIM Sec. 3.3, ref (114). 2024 | 2026-11-25 | |
+| L-86-020 | 86Axx | citation | CLIM ref (68): Google Research atmospheric dynamical core learning subgrid-scale statistics from reanalysis (differentiable model, energy conservation still a challenge) | CLIM Sec. 3.1, ref (68). 2024 | 2026-11-25 | |
+| L-86-021 | 86Axx | term | "online stability", "differentiable modeling", "EKI" (ensemble Kalman inversion) for training SGS schemes on climate statistics, "architecture-constrained NN", "equivariances" | CLIM Sec. 3.1, 3.3. 2024 | 2026-11-25 | |
+| L-86-022 | 86Axx | source | Bauer, "What if? Numerical weather prediction at the crossroads": operational NWP cost limits, km-scale ensembles unaffordable on next two supercomputer generations, ML data assimilation and forecasts; Table 2 gives node counts and durations per task | NWP (2024), Sec. 1, 2, 3, Table 2 | 2026-11-25 | |
+| L-86-023 | 86Axx | scale | NWP compute: operational analysis and forecast 1,000-5,000 CPU nodes (hours); numerical reanalyses 500 CPU nodes (years); km-scale simulations 1,000 GPU nodes (months) today, 1,000-10,000 GPU nodes (months) projected; resolution and observation volumes "grown by a million times in the past 20 years" | NWP Sec. 1 and Table 2, citing Michalakes 2020. 2024 | 2026-11-25 | |
+| L-86-024 | 86Axx | citation | Michalakes 2020 (computing-power growth of NWP) and Shalf 2020 (end of Moore's law and Dennard scaling), cited for the cost wall | NWP Sec. 1. 2024 | 2026-11-25 | |
+| L-86-025 | 86Axx | adopter | ECMWF: strategy commits to 4D-Var at higher resolution with extended windows, ensemble-variational for land, ocean, ice, composition, a new nonhydrostatic core (Finite Volume Module, FVM), km-scale modelling, GPU adaptation, and ML directly on observations | STRAT (2024, Council approved Dec 2024), Sec. 2.1, 2.3 | 2026-11-25 | |
+| L-86-026 | 86Axx | named problem | near-formal: "learning directly from observations" instead of reanalysis for initial conditions and training: STRAT says "no guarantee of what will be possible". Also "assess at what point the extra costs associated with a non-hydrostatic representation justify the increased costs" | STRAT Sec. 2.1, 2.3, 2.4 | 2026-11-25 | |
+| L-86-027 | 86Axx | term | "Destination Earth", "Digital Twin Engine", "Anemoi" framework, "AIFS", "FVM", "PMAP" (portable atmospheric dynamical core) | STRAT Sec. 2.3, 2.4; PMAP seen as a [snippet] (ECMWF HPC2025 slides, not read) | 2026-11-25 | |
+| L-86-028 | 86Axx | adopter | National weather services (NMSs) and WMO members: NWP centres would shift time-critical production to ML inference if guarantees on skill and physical consistency were met | NWP Sec. 3; STRAT Sec. 2.4. 2024 | 2026-11-25 | |
+| L-86-029 | 86Axx | citation | Carrassi et al. 2018, "Data assimilation in the geosciences"; Navon, "Data assimilation for numerical weather prediction: a review"; Ghil and Malanotte-Rizzoli, "Data assimilation in meteorology and oceanography" | DCE (arXiv 2111.06223, 2021) reference list for the last two; Carrassi seen as a [snippet] in a search result only. 2021 | 2026-11-25 | |
+| L-86-030 | 86Axx | source | Data-Centric Engineering report: Sec. 5 "Discussions and vision challenges" on integrating simulation, ML and statistics, including data assimilation as the Bayesian-updating bridge | DCE (2021), Sec. 5 (grep of headings and DA passage only). Status needs checking | 2026-11-25 | |
+| L-86-031 | 86Axx | category | (4D-Var / ensemble-variational data assimilation at km scale; property: cost and validity for nonlinear processes across scales). Search snippets say today's DA methods "are not equipped for dealing with non-linear processes" at km scale; not confirmed in a document I read | [snippet] search result citing arXiv 2407.03787-related papers; STRAT Sec. 2.1 for the planned work | 2026-11-25 | |
+| L-86-032 | 86Axx | people | Operto, Aghamiry, Gholami (FWI with extended search space, IR-WRI); Demanet (inverse scattering and FWI resolution); the author of UQ (see its author line); Hassanzadeh, Chattopadhyay (ML emulator stability); Bauer (NWP computing) | SKETCH, BNET, UQ, CLIM, NWP author lines | 2026-11-25 | |
+| L-86-033 | 86Axx | category | (ML weather emulators and parameterizations; property: provable long-horizon stability and conservation). Strongest candidate here, since both review text and practice (AIFS operational) say the guarantee is absent | CLIM Sec. 3.3, 4.1; NWP Fig. 1 | 2026-11-25 | |
+
+## 2. Coverage by child area
+
+Row count of the table: 33 leads. By kind: term 4 (007, 012, 021, 027), named problem 5 (001, 002, 015, 016, 026), source 3 (013, 022, 030), people 1 (032), citation 9 (003, 006, 008, 017, 018, 019, 020, 024, 029), category 5 (005, 011, 014, 031, 033), adopter 4 (009, 010, 025, 028), scale 2 (004, 023). Total 4+5+3+1+9+5+4+2 = 33.
+
+| child area | documents read bearing on it | leads | status |
+|---|---|---|---|
+| 86Axx Geophysics (seismic imaging and inversion, NWP and data assimilation, climate ML) | 8 (NWP, STRAT, SKETCH, BNET, CLIM, UQ, WF; DCE partly) | 33 | touched (sub-areas of 86Axx not reached: see section 4) |
+
+## 3. Documents read
+
+Own text (downloaded, converted, read with grep and file reader):
+1. https://arxiv.org/html/2407.03787v1, "What if? Numerical weather prediction at the crossroads", Bauer, 2024. Intro, Sec. 3, Table 2.
+2. https://www.ecmwf.int/sites/default/files/elibrary/2025/81641-ecmwf-strategy-2025-2034.pdf, "ECMWF Strategy 2025-2034", 2024. Sec. 2.1, 2.3, 2.4. Practitioner source.
+3. https://arxiv.org/pdf/2108.03961, "Randomized source sketching for full waveform inversion", 2021. Abstract, Intro, conclusion.
+4. https://arxiv.org/pdf/2011.12413, "Wide-band butterfly network", 2021. Intro, challenges paragraph, extrapolation remark.
+5. https://arxiv.org/pdf/2404.13227, "Machine Learning for Climate Physics and Simulations" (Annual Review), 2024. Sec. 3.1-3.3, 4.1. Academic review.
+6. https://arxiv.org/pdf/2411.17997, "Quantification of Uncertainty and Its Propagation in Seismic Velocity Structure and Earthquake Source Inversion", 2024. Intro, Sec. 5. Academic review.
+7. https://arxiv.org/pdf/2001.06444, "A workflow for seismic imaging with quantified uncertainty", 2020. Abstract, Intro, code availability. Practitioner-linked (Petrobras).
+8. https://arxiv.org/pdf/2111.06223, "Data-Centric Engineering", 2021. Only headings and grep hits (about 15 percent); counted as partial own text.
+
+Summaries only: none used. Snippets: web search results (FWI cycle-skipping statements, DA challenges, ECMWF PMAP slides) used only where marked [snippet].
+
+Documents found but not read: https://www.ecmwf.int/en/about/media-centre/news/2025/new-10-year-ecmwf-strategy-emphasises-collaboration-and-machine ; https://events.ecmwf.int/event/460/contributions/5206/attachments/3289/5496/HPC2025_Faghih-Naini%20for%20publication.pdf (PMAP) ; https://arxiv.org/html/2408.11438 (benchmark for AI data assimilation) ; https://arxiv.org/pdf/2309.16433 (observation impact in convection-permitting NWP) ; https://arxiv.org/pdf/2409.09746 (Bayesian FWI in 3D) ; https://arxiv.org/html/2407.00124v4 (stable ML parameterization) ; https://arxiv.org/html/2406.03920v1 (physically consistent DL parameterizations) ; https://arxiv.org/pdf/2407.05224 (non-local dynamics and stability).
+
+## 4. Not reached
+
+Reservoir simulation and geostatistics (86A32), earthquake forecasting and hazard (86A15, 86A17 global dynamics, geodynamics and mantle convection 86A60), ocean models and sea ice, hydrology, geodesy and gravity inversion, electromagnetic and potential-field inversion, climate-model dynamical-core conservation theory (search found nothing), time-stepping and semi-Lagrangian scheme stability, ensemble Kalman filter convergence theory. With more budget: a dedicated FWI review (Geophysics, Geophysical Prospecting) for stated open problems; ECMWF IFS release notes and dycore papers; a reservoir-simulation roadmap; Carrassi et al. 2018 read in full; the 8 unread papers above.
+
+## 5. Yield signal
+
+Moderate. The sources name two near-formal (object, property) candidates that pass the checker test as far as these texts go: ML parameterizations and emulators with provable online stability and global conservation (adoption by operational centres is gated, and AIFS shows the incumbent is already moving), and FWI with convergence or resolution-limit guarantees, where the cost and cycle-skipping are stated by the field and the adopter is the exploration industry. Distinct categories seen: about five (ML emulator stability and conservation, FWI convergence, FWI resolution limit, randomized source-encoding convergence, Bayesian uncertainty propagation in inversion), and the first is strongest. Several FWI statements are 2020-2021 so need status checks, and much of the cost story (NWP) is about hardware and data rather than a missing theorem, which lowers yield there. Confidence is low to moderate because only one child (86Axx) exists and I covered three of its many sub-areas (seismic, NWP, climate ML), and no FWI-specific review was read.
+
+## 6. Run stats
+
+Start 15:49:32. End 15:52. Web searches 5. Downloads 8 (one HTML, seven PDFs). Summarising fetches 0. Failed or refused requests 0. Documents read in own text 8 (7 substantially, 1 partially).

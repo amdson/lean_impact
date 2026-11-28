@@ -1,0 +1,157 @@
+# Does an empirical method already in practice get the benefit the result would give?
+# M = most or all of it (set aside in the reading list). P = part of it. Rows not listed = none: without the result the benefit is not obtained.
+# Judged 26 November 2026 by the coordinating model from the row and its own knowledge; no source re-read. Format: id|class|what practice does today
+# --- Part 1
+ALG-024|P|Optimisers estimate costs and pick a join order; this works on most queries and fails badly on some.
+NUM-001|M|Libraries already ship small sketch sizes chosen by experiment, and they work; the proof would justify defaults already in use.
+NUM-002|M|Cheap sketch families are already used by default on benchmark evidence.
+NUM-009|M|Users run the solver in low precision and watch the residual; if it stalls they raise precision.
+NUM-034|P|Hand-tuned recipes are in use; a better recipe would be a real gain, a proof of optimality would not.
+OPT-046|M|The standard code works on almost all inputs, and users perturb degenerate data when it does not.
+PDE-016|P|Codes add limiters and fall back to low order near shocks, which works but gives up accuracy.
+PDE-040|P|Practitioners compute the sensitivities anyway and check them by finite differences; this fails for strongly chaotic cases.
+PHY-071|M|Numerical optimisation already produces the designs; the bound only says when to stop searching.
+STA-003|M|Fast samplers and distilled models already generate in a handful of steps, well below what theory can justify.
+STA-016|P|Sponsors run large simulation studies that regulators accept; they are costly and limited to simple designs.
+R2-CTL-106|P|Current methods produce valid maps on many inputs and fail on hard ones.
+R2-DAT-066|P|Epoch-based schemes are deployed and work unless a thread stalls.
+R2-OPS-012|M|The heuristic step rule converges on nearly all problems in practice, with a fallback solver for the rest.
+R2-ENG-014|P|Heuristics and commercial global solvers give plans without a quality measure.
+R2-ENG-056|P|Low-frequency recording and manual model building get usable images at high cost.
+R3-ETO-016|M|Operators solve the simplified problem and check afterwards whether the answer is physically achievable, which it usually is.
+R3-FMR-014|P|Fitted stand-in models, validated each period, give the figure.
+R3-HW-051|M|Search already finds very good adders; a proof of optimality would change little in the circuits built.
+R3-NRT-067|P|Semi-partitioned and global schedulers tested per system use more than half the capacity.
+R3-NRT-104|P|Backup rules are computed per network and cover single and double failures.
+R3-SYS-002|M|The existing rule is within a factor of two and is deployed.
+R3-TLL-007|P|Solvers either switch symmetry handling off when proofs are needed or use a stronger proof format.
+# --- Part 2
+EBR-057|P|Experts restart and tune runs until they converge.
+PHY-019|P|Automated restarts with different mixing settings rescue most failed runs.
+PHY-060|P|Smoothing, filtering and small time steps keep runs stable at extra cost.
+R2-CHP-001|P|Vendors use overlapping tiles and repair mismatches after the fact.
+R2-CTL-009|P|Controllers are tuned with safety margins and tested in simulation.
+R2-CTL-079|M|The cheap estimate is right to within a small factor on essentially all practical matrices.
+R2-DAT-052|P|Shadow testing on recorded workloads gives some confidence, not a worst-case assurance.
+R2-DAT-096|M|Prediction-based placement is already deployed and tuned on traces; bounds would only say what to expect.
+R2-NET-012|P|Operators hedge with spare capacity and robust heuristics.
+R2-NET-026|P|Candidate codes are compared by simulation, which is how standards choose them.
+R2-OPS-051|M|Heuristic screens are in production and missed failures are caught by a final check.
+R2-OPS-091|P|Simple queue rules and periodic netting recover part of the saving.
+R2-ENG-048|P|The simulator cuts the time step and retries, which gets there at extra cost.
+R2-ENG-082|M|Limiters and fallbacks keep production runs alive, and research schemes with proofs exist.
+R2-ENG-085|P|Experienced engineers build meshes by hand and run refinement studies.
+R2-ENG-086|P|Case-by-case fixes for each gas law work for the fluids in use.
+R3-ETO-003|P|Operators use steady-state bounds and simulation.
+R3-ETO-004|P|Planners compare a small set of scenarios with heuristics.
+R3-ETO-017|P|Utilities pick settings from feeder simulation studies.
+R3-ETO-020|P|Limits are set from a simplified model with a safety margin.
+R3-ETO-033|P|Gridlock is rare and is cleared by operators or ad hoc rules.
+R3-ETO-047|M|Platforms tune forecast-driven dispatch by live experiments and fall back when forecasts degrade.
+R3-FMR-001|P|Simple queue rules and periodic netting recover part of the saving.
+R3-FMR-004|P|Commercial netting services run heuristics and optimisation today.
+R3-FMR-045|M|The faster scheme can already be used and checked against the slow one on test portfolios.
+R3-FMR-095|M|Standard diagnostics catch most failures and are trusted in practice.
+R3-FMR-096|M|Samplers tuned for the stand-in measure already perform well.
+R3-NRT-117|M|Intervals from the crash-only formula, adjusted by simulation, are close to the best.
+R3-SYS-065|P|A soft limit with headroom avoids most kills.
+R3-TLL-020|P|Experts place the saves by hand and get most of the speed-up.
+R3-TLL-038|P|The unproved method is right on most sketches.
+# --- Part 3
+R2-CTL-084|M|Users turn on lower precision and check the final residual in double precision.
+R2-CTL-085|M|Users factorise in single precision and watch whether refinement converges.
+R2-CTL-088|M|The measured error of the single-precision path is already documented and acceptable to users.
+PHY-043|M|Practitioners run convergence studies in interface width and calibrate against experiments.
+R2-CHP-068|P|Random testing gives high confidence for polynomial operators only.
+R3-FMR-110|M|Comparing against a high-precision reference over the input range finds the errors.
+R3-NRT-023|M|The rule works well in the player on measured traces without the extended theorem.
+R3-NRT-085|P|Pessimistic sound bounds are used; the cost is over-provisioning.
+R3-NRT-100|P|Bounded checking and testing find most faults.
+R3-SYS-082|P|Model checking of small configurations gives fair confidence.
+R3-TLL-008|P|Modellers test on small instances.
+R3-TLL-009|P|Modellers test on small instances.
+# --- Part 4
+COD-033|P|Decoders are benchmarked on hardware; none yet meets every budget together.
+COD-043|M|Heuristic compilers improve steadily and are judged by benchmark.
+PHY-020|M|Database projects choose settings from convergence studies.
+R2-CHP-008|P|Serial preconditioners work but do not scale.
+R2-CHP-028|P|Heuristics give good, not minimal, circuits.
+R2-CHP-063|M|Greedy extraction gives nearly all of the code-quality gain.
+R2-CHP-082|M|Reported solved in 2026.
+R2-CTL-012|M|A 2025 solver claims the bound; the rest is measured speed.
+R2-CTL-013|P|Offline certification on a cluster works for small problems.
+R2-CTL-067|P|Tools validate on test inputs.
+R2-DAT-104|P|Heuristics with time limits repack part of the cluster.
+R2-DAT-110|P|Fast learned methods are used with post-hoc repair.
+R2-NET-011|P|Fast heuristics are used and sometimes meet much less demand.
+R2-NET-020|P|Vendor compiler heuristics plus manual restructuring.
+R2-NET-024|M|Code design for standards is done by simulation and chip measurement.
+R2-OPS-058|P|Blanket line derating.
+R2-ENG-005|P|Conservative charging limits from testing.
+R2-ENG-032|P|Tabulation and reduced mechanisms.
+R2-ENG-035|M|Reduced mechanisms are validated case by case and used in production.
+R2-ENG-052|P|Very fine grids on small domains.
+R2-ENG-083|P|Low-step pseudo-time marching.
+R3-ETO-002|M|Existing relaxations already close 7,672 of 8,320 instances.
+R3-ETO-021|P|Small networks and few scenarios.
+R3-ETO-052|M|Heuristic planners are in use at every carrier.
+R3-ETO-053|M|Heuristic planners are in use at every carrier.
+R3-ETO-056|P|A model that often does not finish in the turnaround time.
+R3-ETO-060|M|Two-stage heuristics produce the networks that are operated today.
+R3-ETO-078|M|Heuristics give workable recoveries.
+R3-FMR-002|P|Trials at small batch sizes only.
+R3-FMR-017|M|Simulated annealing gives good structures in minutes.
+R3-FMR-061|M|Pruning methods are compared by benchmark and improving quickly.
+R3-HW-007|P|Simulation and function-only checking.
+R3-HW-022|P|The aggressive optimisations are switched off.
+R3-HW-031|P|Hand layout and exact methods for small cells.
+R3-HW-061|P|Simplified network model with corrections afterwards.
+R3-HW-073|P|Commercial compaction.
+R3-HW-074|P|Hand-designed tests.
+R3-NRT-007|P|Fast learned methods are used with post-hoc repair.
+R3-NRT-014|P|Vendor compiler heuristics plus manual restructuring.
+R3-NRT-051|P|Backup tunnels with spare capacity.
+R3-NRT-079|M|Heuristic timetabling is standard and the exact problem is proved intractable.
+R3-SYS-077|M|Reported solved in 2026.
+R3-SYS-103|M|Heuristic placement with model checking is the working practice.
+# --- Part 5
+R2-CHP-062|P|Testing on a few random inputs.
+R2-CHP-089|P|Application-level heuristics and restarts.
+R2-CTL-024|P|Penalty costs that usually hold the constraint.
+R2-DAT-037|M|A guessed 20% reserve works.
+R2-DAT-053|M|Manual tuning already brings waste down to 5% to 7%.
+R2-DAT-087|P|A watchdog kills a misbehaving scheduler.
+R3-ETO-054|P|The learned planner is checked and repaired afterwards.
+R3-HW-072|M|Fleet testing at an empirically chosen cadence already reaches about 93% coverage.
+R3-NRT-119|P|Redundancy and periodic verification.
+R3-SYS-008|P|Deferred release with timeouts, patched as bugs appear.
+R3-SYS-048|M|Best-fit allocation is close enough in practice.
+# --- Part 7
+ALG-076|M|Designers run the slow path-based analysis on critical paths to recover the margin.
+COD-038|M|Resource estimates already use numerically measured errors, which are far below the proved bounds.
+EBR-010|M|Forecast centres validate single precision by running forecasts and comparing skill.
+EBR-015|P|Practitioners check results against well data and experience.
+EBR-027|M|Accuracy is judged against benchmark sets of molecules.
+EBR-056|P|Mesh refinement studies and wind-tunnel comparison.
+NUM-003|M|Tests on hard matrices show the solvers are stable, and libraries are already adopting them.
+NUM-018|M|Users check the residual after the solve.
+NUM-023|M|Users check the residual after the solve.
+NUM-025|M|Vendors test accuracy against true double precision.
+NUM-026|M|Vendors test accuracy against true double precision.
+NUM-027|M|Loss of orthogonality is measured at run time.
+NUM-066|M|The solvers converge on nearly all benchmark problems.
+OPT-019|M|Controllers are validated in simulation and on hardware.
+OPT-021|P|Execution time is measured over many trials; certification wants a bound.
+PDE-010|P|Comparison with a classical solver on test cases.
+PDE-013|P|Mesh refinement studies and wind-tunnel comparison.
+PDE-034|P|Step sizes are tuned by trial.
+PDE-047|M|Global search heuristics find the trajectories that missions fly.
+PDE-055|P|Expert tuning of solver settings.
+PDE-061|M|Users tune coupling parameters until the run is stable.
+PHY-016|P|Convergence tests on a sample of materials.
+PHY-023|M|Accuracy is judged against benchmark sets of molecules.
+PHY-027|P|Short test runs before long ones.
+PHY-037|M|The buffer is set from an estimate and the drift is monitored.
+PHY-038|M|Time steps are chosen by convention and validated on test systems.
+PHY-069|P|Users rerun with a smaller time step after a blow-up.
+R2-CTL-068|M|Users check the residual after the solve.
