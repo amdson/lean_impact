@@ -276,7 +276,7 @@ CHEM.nano.programmable-colloids-and-patchy-particl,CHEM.nano,Programmable colloi
 CHEM.nano.nanoparticle-synthesis,CHEM.nano,Nanoparticle synthesis,3,queued,,,23,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-machines-and-motors,CHEM.nano,Molecular machines and motors,3,queued,speculative,,24,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-programming-and-chemical-react,CHEM.nano,Molecular programming and chemical reaction networks,3,queued,speculative,,31,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.nano.nanofabrication-beyond-lithography,CHEM.nano,Nanofabrication beyond lithography,3,queued,speculative,,19,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.nano.nanofabrication-beyond-lithography,CHEM.nano,Nanofabrication beyond lithography,3,queued,speculative,,21,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.two-dimensional-materials,CHEM.nano,Two-dimensional materials,3,queued,,,23,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.atomically-precise-manufacturing,CHEM.nano,Atomically precise manufacturing,3,queued,speculative,,17,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 EARTH,,Earth and environmental sciences,1,queued,,,0,0,,
@@ -473,10 +473,10 @@ INF-21,ENG.electronics,FPGA mapping and hardware compilers,3,imported,,,4,2,,"re
 ENG.electronics.analog-and-mixed-signal-design,ENG.electronics,Analog and mixed-signal design,3,queued,,,20,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.electronics.memory-devices-and-storage-hardware,ENG.electronics,Memory devices and storage hardware,3,queued,,,18,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.electronics.photonic-and-radio-frequency-integrated,ENG.electronics,Photonic and radio-frequency integrated circuits,3,queued,,,2,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-ENG.electronics.packaging-three-dimensional-integration,ENG.electronics,"Packaging, three-dimensional integration and thermal design",3,queued,,,2,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+ENG.electronics.packaging-three-dimensional-integration,ENG.electronics,"Packaging, three-dimensional integration and thermal design",3,queued,,,3,15,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.electronics.device-physics-and-transistor-design,ENG.electronics,Device physics and transistor design,3,queued,,,1,9,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.electronics.printed-and-flexible-electronics,ENG.electronics,Printed and flexible electronics,3,queued,speculative,,1,12,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-ENG.electronics.sensors-and-micro-electromechanical-syst,ENG.electronics,Sensors and micro-electromechanical systems,3,queued,,,1,10,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+ENG.electronics.sensors-and-micro-electromechanical-syst,ENG.electronics,Sensors and micro-electromechanical systems,3,queued,,,1,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.electronics.accelerators-for-machine-learning,ENG.electronics,Accelerators for machine learning,3,queued,,,6,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.comms,ENG,Communications and signal processing,2,queued,,6,0,0,2026-11-27,value pass only: notes/ENG.comms.value.md
 ARX-eess,ENG.comms,Electrical engineering and systems science,3,imported,,,2,0,,"read under version 1, run 1; leads in leads/run1/ARX-eess.md"
