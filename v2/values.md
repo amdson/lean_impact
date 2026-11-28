@@ -2412,3 +2412,203 @@ Generated from `values.csv`.
   - Obstacles: atomic scales differ by orders of magnitude from plasma scales and multiscale coupling loses information (S7); scarce secondary electron emission data (S7); only a few machine-learned potential works for plasma so far (S7); authors blame data and method adaptation, not fundamental physics
   - Practice today: separate atomistic studies and reactor-scale models; empirical recipe tuning
   - From: https://arxiv.org/pdf/2307.00131 (in source). Note: wants: chip makers; plasma-processing equipment makers; plasma-catalysis developers | math: an error-controlled coupling of atomistic surrogates to reactor-scale models, with proved propagation of surrogate error
+- **V-520. Enzymes designed from scratch that match natural catalytic speed for a reaction chosen in advance** (`IND-31`, Protein and biologics design)
+  - State: works at toy scale. Model: fitted. Worth: speculative: industrial biocatalysis is a market in the tens of billions of dollars; new reactions without natural enzymes would be new products
+  - Obstacles: OVERTURNED IN PART by S7 (read): the 2025 serine hydrolase designs reach 4.3 thousand per molar per second with atomic-accuracy structures and no directed evolution, against 210 for the earlier best design (which needed four rounds of directed evolution to reach about 3 thousand); this is inside the range of natural proteases on activated esters but more than four orders below the best natural esterase; the authors attribute the gap to catalytic geometry, preorganisation and active-site complexity, so it is a design question; the older claim that design handles only 3 to 4 catalytic elements (S1) is out of date for this case
+  - Practice today: directed evolution of weak designs, which an expert team runs for months; large-scale generative design plus neural-network filtering now gives the first working catalysts in low-throughput screens
+  - From: De (in source). Note: wants: chemical and pharmaceutical makers, green chemistry, plastic recycling | math: a transition-state energy model with proved error bound, or a search method that places many catalytic elements with a certificate of feasibility
+- **V-521. Proteins designed to switch between chosen shapes on a signal, including allosteric action inside one domain** (`IND-31`, Protein and biologics design)
+  - State: stalled. Model: fitted. Worth: speculative: logic-gated biologics would be a drug class; no figure read
+  - Obstacles: energy gaps between states are too small for current design to capture (S2, summary only); S11 (read in part) adds that deep-learning design models are trained mostly on static structures and cannot represent functional motion; a modelling question; large hinge switches already work
+  - Practice today: manual design plus screening of many variants
+  - From: Gao (in source). Note: wants: biosensor and therapeutic makers, biologic drug developers (drugs that act only in diseased tissue) | math: a design objective for several states with a proved margin on state populations
+- **V-522. Protein building blocks that self-assemble into large specified structures with a proved low error rate** (`IND-31`, Protein and biologics design)
+  - State: works at toy scale. Model: designed. Worth: speculative: the molecular-assembly case at protein scale, programmable nanomaterials
+  - Obstacles: assemblies of a few dozen to a few hundred subunits exist; error-free growth to large sizes is a design question about competing misfolded structures
+  - Practice today: screen designs and keep the few that form well
+  - From: prior (own). Note: wants: vaccine makers (designed particles), materials makers, nanofabrication | math: proofs that a tile or subunit set forms the target as the unique stable product, with error rate bounds
+- **V-523. Recovering the whole range of shapes of a flexible molecule from cryo-electron microscope images, with a guarantee that the recovered range matches the real one** (`LIFE.biophysics.structure-determination-by-electron-micr`, Structure determination by electron microscopy and crystallography)
+  - State: works at cost. Model: fitted. Worth: speculative: most drug targets are flexible and today are seen as a few snapshots
+  - Obstacles: discrete classes cannot describe continuous motion, and flexible methods handle simple or large motions (S3, S12 summaries); S12 (discussion read) says continuous heterogeneity analysis is now widely seen as a breakthrough with several software tools, so the capability exists without a guarantee; whether freezing changes the distribution of shapes is experiment; the missing piece is a statement of when the recovered landscape is correct
+  - Practice today: 3D variability analysis, 3DFlex, Zernike3D and similar methods, checked by eye
+  - From: Zernike3D (in source). Note: wants: drug discovery teams (moving targets, drug binding), structural biologists | math: identifiability theory: when does a noisy set of projections of a continuous family of shapes determine the family
+- **V-524. Structures of small proteins and membrane proteins routinely, through designed image-collection and grid strategies** (`LIFE.biophysics.structure-determination-by-electron-micr`, Structure determination by electron microscopy and crystallography)
+  - State: works at cost. Model: fitted. Worth: speculative: unlocks targets now outside reach
+  - Obstacles: little signal from few atoms is physics; preferred orientation and sample damage at the air-water interface are experiment (S3)
+  - Practice today: graphene supports, fiducial scaffolds, fast grid-making (10 milliseconds), case-by-case
+  - From: Cryo-EM (in source). Note: wants: drug makers, since most drug targets are small or in membranes | math: optimal tilt and collection schedules for missing views, with proved reconstruction error; modest
+- **V-525. Man-made molecular motors that pull, pump or lift against a load and are linked into working systems** (`LIFE.biophysics.molecular-motors-and-mechanics`, Molecular motors and mechanics)
+  - State: works at toy scale. Model: designed. Worth: speculative: the 2016 chemistry Nobel prize recognised the machines; no commercial use yet
+  - Obstacles: Aprahamian (S8, read in part) says the pumps and information ratchets built so far need to be coupled to a load before they do work, and lists the missing pieces: control of catalytic rates, synchronised motion through communication, fuelled out-of-equilibrium systems with feedback, compartments, self-replacement of worn parts; Brownian motion and heat loss (S4, summary) are physics, linking components is design
+  - Practice today: ad hoc synthesis of one switch at a time; a pump was made in 2015; efficiency above 75 percent reported for a few machines doing work
+  - From: Aprahamian (in source). Note: wants: materials and nanotechnology makers; long term, drug delivery and energy conversion | math: a design principle (ratchet and energy landscape) that proves directed motion and bounds efficiency at given dissipation
+- **V-526. Molecular machines made from DNA that assemble correctly and cheaply, so they can be produced by the gram** (`LIFE.biophysics.molecular-motors-and-mechanics`, Molecular motors and mechanics)
+  - State: stalled. Model: designed. Worth: speculative: nanorobotic therapeutics; S9 (read) estimates a human dose at about 300 nanomoles, over 300,000 dollars at laboratory prices, before pharmaceutical-grade manufacture
+  - Obstacles: CORRECTED by S9 (read): the review does not name assembly error as the main problem; it names controlling stability, loading and release, binding and switching together, because stability fixes block switching (a design trade-off), and cost and manufacturing rules (chemistry and process); earlier summaries (S5) name low yield and purification
+  - Practice today: trial-and-error folding conditions
+  - From: Hu (in source). Note: wants: drug delivery developers, sensor makers | math: sequence and staple-set design with proved yield under competing structures
+- **V-527. Man-made water channels with the selectivity of aquaporin, packed densely and stable at industrial pressure and salt** (`LIFE.biophysics.membranes-and-transport`, Membranes and transport)
+  - State: stalled. Model: designed. Worth: CORRECTED by S10 (read in part): in seawater reverse osmosis about half of operating cost is electricity, about 6 percent is membranes and 37 percent is labour and chemicals for cleaning, so a better membrane saves less than first assumed unless it also resists fouling; the authors see first markets in niches (dialysis water, space water, solute-critical reuse)
+  - Obstacles: S10 (read in part) says the aquaporin protein is not yet a commodity, which it calls the major challenge in scale-up, and that membrane protein production is hard to scale; earlier summaries name low packing density, instability and no inhibitors to close defects (S6); mostly engineering and market barriers, with packing and channel geometry as the design part
+  - Practice today: aquaporin-polymer membranes are already sold by one firm for selected applications and report superior flux and rejection (S10, written by that firm's authors)
+  - From: Perry (in source). Note: wants: desalination and water treatment, chemical separation | math: channel geometry constructions that prove selective transport rates, and packing patterns that avoid defects
+- **V-528. Designed pumps and transporters that move a chosen molecule across a membrane, built from scratch** (`LIFE.biophysics.membranes-and-transport`, Membranes and transport)
+  - State: works at toy scale. Model: fitted. Worth: speculative: transport is the missing part of programmable cells
+  - Obstacles: membrane proteins are hard to model and to make; the search found nothing direct, so this is my guess
+  - Practice today: modifying natural transporters
+  - From: prior (own). Note: wants: drug delivery, bioreactors, biosensors, synthetic cells | math: none seen
+- **V-529. Designed beta-sheet proteins (barrels, large sheets) of arbitrary topology that fold to the target** (`IND-31`, Protein and biologics design)
+  - State: stalled. Model: fitted. Worth: speculative: beta-rich folds are most of the shapes not yet designed; transmembrane pores and many binders need them
+  - Obstacles: S11 (read) says natural beta sheets use bulges, twists and edge defects, and that with more strands locally reasonable rules produce global backbone strain so the target is not the lowest-energy state and strands swap; a geometry and design question
+  - Practice today: all-helical and mixed alpha-beta designs dominate; beta designs are screened in bulk
+  - From: Gao (in source). Note: wants: designers of binders, pores and sensors that need beta structure; membrane pore designers | math: a theory of how local geometric rules sum into global strain, with a design rule whose total strain is bounded
+- **V-530. Molecular switches and motors in solution that talk to each other and move in step, turning many small motions into a chemical gradient** (`LIFE.biophysics.molecular-motors-and-mechanics`, Molecular motors and mechanics)
+  - State: works at toy scale. Model: designed. Worth: speculative: S8 says solution machines remain "toys" until their actions are passed on and organised
+  - Obstacles: S8 (read in part) lists synchronised motion through intermolecular communication, molecular clocks and fuelled out-of-equilibrium assemblies with feedback as undone; a systems design question
+  - Practice today: single pumps and ratchets studied one at a time
+  - From: Aprahamian (in source). Note: wants: builders of molecular pumps and of materials that do work | math: synchronisation and control results for populations of noisy molecular oscillators or ratchets, with a bound on net transport
+- **V-531. DNA nanodevices that are stable in blood and still switch on command, binding and releasing cargo** (`LIFE.biophysics.molecular-motors-and-mechanics`, Molecular motors and mechanics)
+  - State: stalled. Model: designed. Worth: speculative: S9 calls this the most eminent challenge; cost per human dose is over 300,000 dollars at laboratory prices
+  - Obstacles: S9 (read in full): stabilising chemistry (cross-linking, mineralisation) tends to block dynamic switching; a design trade-off that a model could characterise; cost is chemistry
+  - Practice today: trial of stabilisation methods per device
+  - From: Hu (in source). Note: wants: drug delivery developers | math: a bound on the trade-off between resistance to degradation and switching speed for a given DNA structure family
+- **V-532. Light-driven shape-changing materials built from molecular switches, with the final shape specified in advance and printed** (`LIFE.biophysics.molecular-motors-and-mechanics`, Molecular motors and mechanics)
+  - State: works at toy scale. Model: designed. Worth: speculative: the nearest route from molecular switches to a product
+  - Obstacles: S8 says this direction is the most developed in linking scales; remaining work is designing a molecular orientation pattern that gives a prescribed shape change, which is a geometry question
+  - Practice today: photoswitchable liquid crystal polymers made into small actuators, patterned by hand
+  - From: Aprahamian (own). Note: wants: soft robotics, actuators; the author of S8 bets this will be the first real application of molecular machines | math: inverse design of an orientation field that morphs a flat sheet into a target surface, with proved existence conditions
+- **V-533. A virtual cell that predicts what a never-tested gene knockout or drug does, and beats simple baselines** (`LIFE.molecular.gene-regulation-and-cell-signalling-mode`, Gene regulation and cell signalling models)
+  - State: stalled. Model: fitted. Worth: speculative: replaces large screening campaigns; failed drug candidates cost tens to hundreds of millions of dollars each
+  - Obstacles: Arc's 2025 challenge reportedly found models not consistently beating naive baselines for unseen perturbations (S3, summary only); PerturBench (read in part) finds no single architecture clearly ahead, simple ones competitive and improving with more data, and mode collapse (predicting a blurred average); a modelling question about what structure the model should have, plus data scale
+  - Practice today: large screens of every perturbation in a cell type
+  - From: Wiley (in source). Note: wants: drug discovery teams, cell engineers, funders of virtual-cell programmes | math: a model class whose parameters are provably identifiable from the perturbations measured, with generalisation guarantees to new ones
+- **V-534. Regulatory network wiring recovered from single-cell data that matches the true wiring, with a statement of what the data cannot tell** (`LIFE.molecular.gene-regulation-and-cell-signalling-mode`, Gene regulation and cell signalling models)
+  - State: stalled. Model: fitted. Worth: speculative: target discovery; no figure read
+  - Obstacles: a 2018 benchmark (S2, read in part) found most methods performed poorly on real and simulated single-cell data, and better once the simulated drop-out was removed, so noise handling matters; later methods are not covered by that paper; summaries add that mRNA levels report regulatory activity poorly; identifiability is a mathematical question
+  - Practice today: correlation networks with weak benchmark performance; manual follow-up experiments
+  - From: Chen (in source). Note: wants: biologists and drug developers looking for targets | math: identifiability conditions for stochastic regulatory models from snapshot data; which perturbations make the network determined
+- **V-535. Experiments chosen by a design rule so that a regulatory model is guaranteed to be pinned down in few measurements** (`LIFE.molecular.gene-regulation-and-cell-signalling-mode`, Gene regulation and cell signalling models)
+  - State: works at toy scale. Model: designed. Worth: speculative: cuts the number of measurements needed
+  - Obstacles: needs theory of which perturbation sets suffice; a design question
+  - Practice today: all-gene screens or intuition
+  - From: prior (own). Note: wants: groups running perturbation screens | math: minimal intervention sets that make a network identifiable under stochastic, partly observed dynamics
+- **V-536. Prediction of how any mutation changes a protein's stability and shape distribution, accurate enough to replace laboratory measurement** (`LIFE.molecular.protein-folding-and-structure`, Protein folding and structure)
+  - State: stalled. Model: fitted. Worth: speculative: variant interpretation and protein engineering; no figure read
+  - Obstacles: structure predictors give static snapshots and the change in confidence score correlates only about -0.17 with measured stability change (S4); stability data are scarce relative to possible mutations; modelling question with data limits
+  - Practice today: laboratory stability measurements of each variant; fine-tuned predictors on small data sets
+  - From: AlphaFold (in source). Note: wants: biologic drug and enzyme developers, genetic-variant interpretation | math: none seen; possibly a physical energy model with proved error bound
+- **V-537. Predicting the set of shapes a flexible or disordered protein takes, and the folding pathway and rate** (`LIFE.molecular.protein-folding-and-structure`, Protein folding and structure)
+  - State: stalled. Model: fitted. Worth: speculative: disordered regions are large share of the human proteome and mostly untargeted
+  - Obstacles: structure predictors yield one structure and low confidence on disordered regions; no source on kinetics found (S4); the learned model is a design choice, data are experiment
+  - Practice today: NMR and small-angle X-ray measurements combined with simulation
+  - From: AlphaFold (in source). Note: wants: drug developers (disordered targets), neurodegeneration researchers | math: ensemble-level objectives with proved properties for equilibrium sampling
+- **V-538. Atom-level simulation of drug binding and folding that is accurate enough to trust, with a force field built to a stated error** (`LIFE.molecular.molecular-simulation-of-biomolecules`, Molecular simulation of biomolecules)
+  - State: works at cost. Model: fitted. Worth: speculative: predicted binding strength at scale would replace part of the screening cost
+  - Obstacles: summaries (S1) say force fields are too hydrophobic and wrong for disordered proteins and that longer runs will not fix that; the one chapter read says microsecond runs are within reach, millisecond for a few systems, and names accessibility, data handling and validation as challenges; force field design is a modelling question
+  - Practice today: special hardware and enhanced sampling for a few systems; per-project checks against experiment
+  - From: Mouhib (in source). Note: wants: drug discovery teams, enzyme designers | math: sampling methods with certified error for rare events; force field functional forms whose errors can be bounded
+- **V-539. Dynamics of cell-state change recovered from one-time single-cell snapshots, with stated assumptions that are checked** (`LIFE.molecular.single-cell-analysis`, Single-cell analysis)
+  - State: stalled. Model: fitted. Worth: speculative: reprogramming protocols; no figure read
+  - Obstacles: S5 (abstract read): RNA velocity is "not yet reliable enough to be actionable" because of arbitrary hyperparameters and "fundamental incompatibilities" between transcription biophysics and the models used; the authors propose a Markovian stochastic framework; a modelling and identifiability question
+  - Practice today: time-course experiments and lineage barcodes
+  - From: Gorin, (in source). Note: wants: developmental and cancer biologists, cell therapy developers (differentiation protocols) | math: theorems on when snapshot distributions determine dynamics (optimal transport and stochastic process identifiability)
+- **V-540. Every cell followed through a whole embryo or tissue for days with no tracking errors, replacing days of manual correction** (`LIFE.molecular.cell-imaging-and-tracking`, Cell imaging and tracking)
+  - State: works at cost. Model: fitted. Worth: speculative: lineage maps of whole organisms; one mouse study needed 12 hours of imaging and 3 to 6 days of analysis (S6)
+  - Obstacles: errors compound over time in dense, dividing tissue; scattering in thick tissue is physics (S6); linking algorithms are a design question
+  - Practice today: automatic tracking followed by human correction; Ultrack (S6, discussion read) picks among candidate segmentations by integer linear programming and does well on embryo data over long periods, but may fail when segmentation errors are systematic and persist, or cells move far between frames; its authors propose sparse dual-channel labelling for validation
+  - From: Bragantini (in source). Note: wants: developmental biologists, drug testing in organoids | math: tracking as a global optimisation with bounded error propagation and a certificate for corrections
+- **V-541. Genome-scale kinetic models of metabolism, with identifiable parameters, that predict dynamic response and not only steady state** (`LIFE.molecular.metabolism-and-metabolic-networks`, Metabolism and metabolic networks)
+  - State: works at toy scale. Model: fitted. Worth: speculative: feeds strain design and process control; no figure read
+  - Obstacles: S7 (read in part) reports that generative machine learning now parametrises large and near-genome-scale kinetic models consistent with omics data, so the old tractability barrier is easing; what remains is a fixed mechanism assumption, algebraic identifiability methods that may not scale, and missing benchmarks and curated data; identifiability is mathematical, data are experiment
+  - Practice today: constraint-based steady-state models and small detailed kinetic models
+  - From: Review (in source). Note: wants: fermentation firms, drug metabolism teams, personalised nutrition | math: model forms that stay consistent with thermodynamics while parameters are identifiable and the problem is convex enough to fit
+- **V-542. Kinetic models whose reaction mechanisms are discovered from time-series data together with their parameters, at the scale of a whole network** (`LIFE.molecular.metabolism-and-metabolic-networks`, Metabolism and metabolic networks)
+  - State: works at toy scale. Model: fitted. Worth: speculative: removes the need to guess rate laws
+  - Obstacles: S7 (read in part) says methods that predict the mathematical structure from a library of putative mechanisms are limited to small systems because the number of possible model configurations expands fast; a search and design question
+  - Practice today: rate laws chosen by hand from a library, then parametrised
+  - From: Review (in source). Note: wants: metabolic engineers and systems biologists | math: structure search with convex relaxation or pruning that has a proved guarantee of finding the right mechanism class
+- **V-543. Cell lineages from microscope movies with an error bar on every link, so a biologist knows which parts need checking** (`LIFE.molecular.cell-imaging-and-tracking`, Cell imaging and tracking)
+  - State: works at toy scale. Model: fitted. Worth: speculative: cuts the days of correction per embryo noted in S6
+  - Obstacles: S6 (read in part) says tracking can fail when segmentation errors are systematic and persist and gives no per-link guarantee; the dual-channel ground truth helps validation after the fact; a modelling and optimisation question
+  - Practice today: integer linear programming over candidate segmentations; human correction
+  - From: Bragantini (own). Note: wants: developmental biologists, organoid screens | math: dual or probabilistic bounds from the optimisation giving a certified confidence for each link
+- **V-544. Simulation that reaches millisecond-to-second biological timescales for large complexes with a proved bound on the error of the reduced model** (`LIFE.molecular.molecular-simulation-of-biomolecules`, Molecular simulation of biomolecules)
+  - State: works at toy scale. Model: fitted. Worth: speculative: S1 says about 10 to the 12th timesteps are needed to reach the shortest biologically relevant times; millisecond runs exist for only a few systems
+  - Obstacles: the cost of timesteps is computing; the reduced (coarse-grained) models are fitted, so errors are unbounded; a modelling question
+  - Practice today: special hardware, enhanced sampling, coarse-grained models validated against experiment case by case
+  - From: Mouhib (in source). Note: wants: drug discovery, vaccine and enzyme designers | math: model-reduction results for molecular dynamics with a bound on the error in rates and populations
+- **V-545. Gene circuits of dozens of parts that work first time in a new cell, predicted from the parts' specifications, and keep working as the cell grows and evolves** (`LIFE.synthetic.genetic-circuit-design`, Genetic circuit design)
+  - State: stalled. Model: designed. Worth: speculative: programmable cells that sense disease and act would be a platform for therapies and sensors; no market figure found
+  - Obstacles: Xiang et al. (S1, read) say part behaviour is unpredictable once parts are joined, and name context dependence, retroactivity (a downstream part loading an upstream one) and burden; they also name "fundamental gaps in our knowledge on basic biological processes", so this is partly missing biology and not only design; the largest circuits in 2017 had about 7 parts, with a 12-input RNA circuit the exception
+  - Practice today: expert trial and error, then retuning each circuit in its host
+  - From: Xiang (in source). Note: wants: biotech firms, cell-therapy developers (sensing and decision circuits), biosensor makers | math: a composition theorem for circuit models that share a limited pool of cell resources, giving conditions under which parts keep their behaviour when joined
+- **V-546. A design method that tells you before building whether a circuit will overburden the cell, with burden-proof circuit architectures** (`LIFE.synthetic.genetic-circuit-design`, Genetic circuit design)
+  - State: works at toy scale. Model: designed. Worth: speculative: avoids failed builds across every strain engineering programme
+  - Obstacles: burden is modelled from fitted resource-competition models, so the model is partly fitted; the design question is a feedback architecture whose output is independent of load
+  - Practice today: measurement of growth rate after the fact; a few resource-aware controllers shown in the lab
+  - From: Xiang (own). Note: wants: any group putting a large pathway or circuit in one cell | math: control-theory guarantee of load-independence for networks sharing resources
+- **V-547. Strains designed on a computer, including their regulation, that reach target yield without many rounds of build-and-test** (`LIFE.synthetic.metabolic-engineering-and-fermentation`, Metabolic engineering and fermentation)
+  - State: works at cost. Model: fitted. Worth: speculative: strain development often runs years and tens of millions of dollars; no source figure read
+  - Obstacles: static stoichiometric models miss transcriptional, allosteric and other regulation, and each fix creates a new bottleneck (search summary of S-related reviews); mostly a modelling question, data quality is experiment
+  - Practice today: design-build-test-learn loops, with machine learning on measured strain data (one study reported up to 74 percent more tryptophan); Amyris (S4, read) reports it invested over 500 million dollars industrialising this loop and says strain engineering is "no longer the rate limiting step" for its yeast products, so the value of a one-shot design is lower than first stated
+  - From: prior (in source). Note: wants: chemical, food and drug makers using fermentation | math: a model class that includes regulation yet allows exact optimisation, with a certificate that a design reaches a rate
+- **V-548. Strains whose performance is guaranteed to survive the oxygen, nutrient and pH swings of a 100,000-litre tank** (`LIFE.synthetic.metabolic-engineering-and-fermentation`, Metabolic engineering and fermentation)
+  - State: stalled. Model: designed. Worth: speculative: many fermentation start-ups failed at scale-up; no figure read
+  - Obstacles: Crater and Lievense (S4) attribute failure to mixing, oxygen and heat gradients that lab flasks do not have; the gradients are physics, but a strain's response to a fluctuating environment can be designed and verified in a model
+  - Practice today: OVERTURNED IN PART by S4 (read): Amyris reports that scaled-down lab runs, in three tiers that mimic gas, mixing and outage conditions, match commercial performance at 100 to 250 cubic metres for nine products, mostly in yeast, and that environmental heterogeneity "does not appear" to hurt; so for yeast this is largely done by testing, and the leaf survives only for organisms and processes where scale-down has failed (not shown by any source read)
+  - From: Hill (in source). Note: wants: commodity-chemical and fuel fermentation companies | math: a robustness certificate for a metabolic and control model under a family of time-varying environment trajectories drawn from a fluid-mixing model
+- **V-549. Cell-free mixtures that regenerate their own energy and cofactors, making chemicals at fermentation cost without a living cell** (`LIFE.synthetic.cell-free-systems`, Cell-free systems)
+  - State: works at toy scale. Model: designed. Worth: speculative: removes the cell's growth and toxicity limits
+  - Obstacles: cofactor regeneration cost, protein folding, batch variability (S5); regeneration cycle design is a design question, variability is partly experiment
+  - Practice today: freeze-dried kits and expensive batch reactions
+  - From: Bottom-up (in source). Note: wants: makers of high-value proteins and chemicals, field diagnostics | math: a reaction-network design that sustains steady flux with proved stability under load
+- **V-550. A self-reproducing synthetic cell built from parts, whose life cycle is specified before it is built** (`LIFE.synthetic.cell-free-systems`, Cell-free systems)
+  - State: stalled. Model: designed. Worth: speculative: a programmable chassis with no unknown biology, the biggest platform in the field
+  - Obstacles: the bottom-up challenge has been open since the 2011 grand-challenge list (S6, summary only). A bottom-up review (S5, read) adds that efficient DNA replication coupled to protein synthesis in one mix is hard (only phi29 genomic DNA and plasmids replicated so far), that parasitic DNA which copies faster out-competes the template unless compartments impose selection, and that effects emerge which parts alone do not predict; replicator and compartment dynamics are design questions, yields are experiment
+  - Practice today: partial modules shown separately; no complete system
+  - From: Bottom-up (in source). Note: wants: basic science first; later programmable factories | math: a model of a minimal reproducing chemical system with a proof that growth, division and information copying close up
+- **V-551. Cheap DNA storage where one file can be read without reading the whole pool, using cheap low-accuracy synthesis** (`LIFE.synthetic.dna-data-storage`, DNA data storage)
+  - State: works at toy scale. Model: designed. Worth: the 800 million dollars per terabyte estimate (S2, read) assumes 1 bit per nucleotide at about 0.0001 dollars per nucleotide, against about 16 dollars for tape, a gap of 7 to 8 orders of magnitude; one cited projection of 2 to 3 orders of magnitude fall from better synthesis still leaves about a million dollars per terabyte, so the archive market depends on coding that tolerates very cheap synthesis
+  - Obstacles: synthesis cost is chemistry; the authors (S2, read) say error-correcting codes may allow cheaper, less reliable synthesis, and that nanopore reading has about 10 percent error per base against about 0.5 percent for Illumina-style reading, so clustering and coverage are needed; the code and retrieval side is a design question
+  - Practice today: error-correcting codes with many redundant copies
+  - From: Doricchi (in source). Note: wants: archives, cloud and tape-replacement buyers | math: codes for pools of unordered, noisy, partly wrong strands that allow selective access at a proved rate and minimum redundancy
+- **V-552. Engineered organs with a full vessel tree that feeds every cell, laid out by a design rule** (`LIFE.synthetic.tissue-engineering`, Tissue engineering)
+  - State: stalled. Model: designed. Worth: speculative: tens of thousands of patients wait for organs yearly; a CMU perspective projected approved printed organs around 2042 (S3)
+  - Obstacles: CORRECTED by S3 (read in part): the 2023 and 2025 reviews put the obstacle mainly in biology and regulation (sourcing angiogenic bioinks, stem-cell-derived endothelial cells, immune tolerance, large-animal evidence, 12 to 24 months of regulatory follow-up) and say better resolution "does not guarantee functional success"; a layout rule would help only the geometric part, so this leaf is weak
+  - Practice today: simple tissues (skin, cartilage) and thin constructs, vessels grown by cells
+  - From: Biofabrication (in source). Note: wants: patients on transplant waiting lists; drug-testing firms | math: branching-tree constructions that fill a volume, deliver oxygen everywhere, and respect printable resolution
+- **V-553. Tissue that builds itself to a target shape from programmed cell rules, as molecular tiles build a pattern** (`LIFE.synthetic.tissue-engineering`, Tissue engineering)
+  - State: works at toy scale. Model: designed. Worth: speculative: replaces printing with growth; the owner-style model case at cell scale
+  - Obstacles: cell behaviours are noisy and cell-based models are fitted; whether a local rule set can guarantee a global shape is a design question
+  - Practice today: organoids grown by recipe, with large batch-to-batch variation
+  - From: prior (own). Note: wants: regenerative medicine, organoid makers | math: local rule sets with proved convergence to a target shape and a proved error rate under noise
+- **V-554. Biologic and cell-therapy batches steered in real time so that they stay inside specification, with a model that is checked rather than trusted** (`LIFE.synthetic.biomanufacturing-process-control`, Biomanufacturing process control)
+  - State: works at toy scale. Model: fitted. Worth: batches can cost over 500,000 dollars each, and losing a personalised batch can mean losing the patient (S7)
+  - Obstacles: models are fragmented and weak outside the range of data (S7), partly a modelling question and partly experiment
+  - Practice today: end-of-run testing, bench-scale digital twins
+  - From: GEN (in source). Note: wants: cell and gene therapy makers, biologic makers | math: certified bounds on prediction error and a controller that keeps the process in a safe set under those bounds
+- **V-555. Gene circuits spread across a consortium of cell types that talk to each other, computing a specified function with a proved composition rule** (`LIFE.synthetic.genetic-circuit-design`, Genetic circuit design)
+  - State: works at toy scale. Model: designed. Worth: speculative: lifts the size limit set by burden in one cell; S1 says load reduction in single parts "cannot decrease indefinitely", so consortia are likely to become common
+  - Obstacles: communication channels between cell types are few, slow and leaky; population ratios drift; both design questions with biology underneath
+  - Practice today: small two- and three-strain consortia built case by case
+  - From: Xiang (in source). Note: wants: biosensor and living-therapy developers who need circuits too large for one cell | math: a compilation theorem from a logic specification to a consortium design with proved correctness under noise, delay and population drift
+- **V-556. Large sets of regulators and parts that provably do not interfere with each other, so circuits can be assembled from them** (`LIFE.synthetic.genetic-circuit-design`, Genetic circuit design)
+  - State: works at toy scale. Model: designed. Worth: speculative: removes one of the three named barriers to larger circuits
+  - Obstacles: libraries of tens exist (16 orthogonal TetR-family repressors, 20 sigma factors, per S1); growing to hundreds without crosstalk is a design question (sequence and protein interaction), checked today by measurement
+  - Practice today: screening large libraries for crosstalk
+  - From: Xiang (in source). Note: wants: every circuit builder; the review calls orthogonality one of four key principles | math: constructions of sequence or protein sets with guaranteed minimum interaction distance, like a code with a distance bound
+- **V-557. A DNA archive that can be edited, rewritten and searched in place, without copying or re-synthesising it** (`LIFE.synthetic.dna-data-storage`, DNA data storage)
+  - State: works at toy scale. Model: designed. Worth: speculative: turns write-once DNA into a database; no figure
+  - Obstacles: authors (S2, read) say reconfiguration kinetics of DNA structures are well known but rarely used for storage and need full characterisation; design questions on data layout, plus enzyme chemistry
+  - Practice today: nick-based and structure-based storage demonstrated in small amounts
+  - From: Doricchi (in source). Note: wants: archive operators; the authors argue it would cut synthesis cost and avoid storing multiple copies | math: encoding schemes where updates and queries are cheap operations on molecules, with proved error behaviour after many edits
+- **V-558. Replicators that copy themselves faithfully inside compartments and cannot be taken over by faster-copying parasites** (`LIFE.synthetic.cell-free-systems`, Cell-free systems)
+  - State: stalled. Model: designed. Worth: speculative: a precondition for any self-sustaining synthetic cell
+  - Obstacles: S5 (read) says parasitic DNA that copies faster out-competes the template unless selection through compartments is applied; efficient coupled replication and protein synthesis is not achieved; a design question about replicator and compartment dynamics
+  - Practice today: reseeding by hand and short experiments
+  - From: Bottom-up (in source). Note: wants: builders of synthetic cells; origin-of-life researchers | math: population dynamics of replicators in compartments with proved resistance to parasites and a bound on information loss
+- **V-559. Purification and product-recovery processes designed from a model so that a fermentation product reaches market without years of downstream development** (`LIFE.synthetic.biomanufacturing-process-control`, Biomanufacturing process control)
+  - State: works at cost. Model: fitted. Worth: Amyris (S4, read) says that with strain engineering no longer limiting, "downstream processing and analytics development" and the regulatory path are the critical capabilities to speed products to market; technology transfer de-risking can cost about two million dollars or more per product
+  - Obstacles: separation steps are specific to each product; modelling and experiment mixed; no obstacle statement about mathematics
+  - Practice today: pilot-scale testing of each step
+  - From: Hill (in source). Note: wants: fermentation product companies | math: none seen

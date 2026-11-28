@@ -320,12 +320,12 @@ EARTH.hazards.volcanic-hazards,EARTH.hazards,Volcanic hazards,3,queued,,,0,0,,"a
 EARTH.hazards.flood-risk,EARTH.hazards,Flood risk,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE,,Life sciences,1,queued,,,0,0,,
 LIFE.molecular,LIFE,Molecular and cell biology,2,queued,,,0,0,,
-LIFE.molecular.gene-regulation-and-cell-signalling-mode,LIFE.molecular,Gene regulation and cell signalling models,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.molecular.protein-folding-and-structure,LIFE.molecular,Protein folding and structure,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.molecular.molecular-simulation-of-biomolecules,LIFE.molecular,Molecular simulation of biomolecules,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.molecular.single-cell-analysis,LIFE.molecular,Single-cell analysis,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.molecular.cell-imaging-and-tracking,LIFE.molecular,Cell imaging and tracking,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.molecular.metabolism-and-metabolic-networks,LIFE.molecular,Metabolism and metabolic networks,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.gene-regulation-and-cell-signalling-mode,LIFE.molecular,Gene regulation and cell signalling models,3,queued,,,0,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.protein-folding-and-structure,LIFE.molecular,Protein folding and structure,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.molecular-simulation-of-biomolecules,LIFE.molecular,Molecular simulation of biomolecules,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.single-cell-analysis,LIFE.molecular,Single-cell analysis,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.cell-imaging-and-tracking,LIFE.molecular,Cell imaging and tracking,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.molecular.metabolism-and-metabolic-networks,LIFE.molecular,Metabolism and metabolic networks,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.genomics,LIFE,Genetics and genomics,2,queued,,,0,0,,
 LIFE.genomics.sequence-alignment-and-assembly,LIFE.genomics,Sequence alignment and assembly,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.genomics.variant-calling-and-genotyping,LIFE.genomics,Variant calling and genotyping,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -334,10 +334,10 @@ LIFE.genomics.population-and-statistical-genetics,LIFE.genomics,Population and s
 LIFE.genomics.association-studies-and-polygenic-predic,LIFE.genomics,Association studies and polygenic prediction,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.genomics.sequencing-technology-and-base-calling,LIFE.genomics,Sequencing technology and base-calling,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.biophysics,LIFE,Biophysics and structural biology,2,queued,,,0,0,,
-IND-31,LIFE.biophysics,Protein and biologics design,3,imported,,,0,0,,"read under version 1, run 3; leads in leads/run3/IND-31.md"
-LIFE.biophysics.structure-determination-by-electron-micr,LIFE.biophysics,Structure determination by electron microscopy and crystallography,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.biophysics.molecular-motors-and-mechanics,LIFE.biophysics,Molecular motors and mechanics,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.biophysics.membranes-and-transport,LIFE.biophysics,Membranes and transport,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+IND-31,LIFE.biophysics,Protein and biologics design,3,imported,,,0,4,,"read under version 1, run 3; leads in leads/run3/IND-31.md"
+LIFE.biophysics.structure-determination-by-electron-micr,LIFE.biophysics,Structure determination by electron microscopy and crystallography,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.biophysics.molecular-motors-and-mechanics,LIFE.biophysics,Molecular motors and mechanics,3,queued,,,0,5,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.biophysics.membranes-and-transport,LIFE.biophysics,Membranes and transport,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.neuro,LIFE,Neuroscience,2,queued,,,0,0,,
 LIFE.neuro.neural-recording-and-spike-sorting,LIFE.neuro,Neural recording and spike sorting,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.neuro.brain-imaging-analysis,LIFE.neuro,Brain imaging analysis,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -358,12 +358,12 @@ LIFE.systems.biological-network-inference,LIFE.systems,Biological network infere
 LIFE.systems.stochastic-simulation-of-cellular-proces,LIFE.systems,Stochastic simulation of cellular processes,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.systems.bioinformatics-algorithms-and-pipelines,LIFE.systems,Bioinformatics algorithms and pipelines,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.synthetic,LIFE,Bioengineering and synthetic biology,2,queued,,,0,0,,
-LIFE.synthetic.genetic-circuit-design,LIFE.synthetic,Genetic circuit design,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.metabolic-engineering-and-fermentation,LIFE.synthetic,Metabolic engineering and fermentation,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.cell-free-systems,LIFE.synthetic,Cell-free systems,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.dna-data-storage,LIFE.synthetic,DNA data storage,3,queued,speculative,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.tissue-engineering,LIFE.synthetic,Tissue engineering,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.biomanufacturing-process-control,LIFE.synthetic,Biomanufacturing process control,3,queued,,,0,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.genetic-circuit-design,LIFE.synthetic,Genetic circuit design,3,queued,,,0,4,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.metabolic-engineering-and-fermentation,LIFE.synthetic,Metabolic engineering and fermentation,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.cell-free-systems,LIFE.synthetic,Cell-free systems,3,queued,,,0,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.dna-data-storage,LIFE.synthetic,DNA data storage,3,queued,speculative,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.tissue-engineering,LIFE.synthetic,Tissue engineering,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.biomanufacturing-process-control,LIFE.synthetic,Biomanufacturing process control,3,queued,,,0,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MED,,Medicine and health,1,queued,,,0,0,,
 MED.imaging,MED,Medical imaging and diagnostics,2,queued,,,0,0,,
 IND-13,MED.imaging,Medical imaging and diagnostics,3,imported,,,1,0,,"read under version 1, run 2; leads in leads/run2/IND-13.md"

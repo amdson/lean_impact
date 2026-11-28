@@ -35,3 +35,4 @@ One line per session, appended.
 - **Imported.** 348 result leaves (RP-368 to RP-715) and 210 link hints; 121 value leaves from nine value notes (V-362 onward). The three LIFE notes were held back until their worker finishes revising them.
 - **Patch 4** (`patches/patch_04_assembly_theory.md`): new CHEM.nano result note against the value tree; links L-085 to L-087.
 - **Patch 5** (`patches/patch_05_local_rule_seed.md`): wide patch seeded by one result type against ten values chosen by title and read in full; links L-088 to L-091.
+- **LIFE notes imported (28 November 2026).** The biology worker finished its reading step; 40 value leaves from the three LIFE notes loaded. All 24 notes of pass 3 are now in the tree.
