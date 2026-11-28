@@ -220,7 +220,7 @@ A mass spectrometer weighs charged molecules or their fragments, so its mathemat
 - source: prior
 
 ## Link hints
-- Substring composition reconstruction with V-36: error-correcting codes for molecular data storage matched to what a mass readout gives
+- Substring composition reconstruction with V-036: error-correcting codes for molecular data storage matched to what a mass readout gives
 - Prefix-suffix composition codes with V-924: data stored in the histogram of short molecules is read as a mass multiset
 - Substring composition reconstruction with V-565: information-bearing polymers copied in bulk whose sequence is read by fragment masses
 - Substring composition reconstruction with V-576: sequencing single proteins when only masses of pieces are available

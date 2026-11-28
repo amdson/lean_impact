@@ -213,7 +213,7 @@ A chemical sensor turns the presence of a molecule into a signal. The theory tha
 - Screening and relaxation theory with V-969: reaching clinically useful sensitivity without a separate amplification step
 - Structural identifiability by differential algebra with V-535: a design rule that pins down model parameters before the experiment
 - Proofreading specificity with V-607: a driven receptor mechanism for low leak in strand-displacement circuits
-- Staggered-affinity array capacity with V-35: molecular classifiers that read many concentrations with a stated error bound
+- Staggered-affinity array capacity with V-035: molecular classifiers that read many concentrations with a stated error bound
 
 ## Impressions
 The strongest material is the information-theoretic body: Berg-Purcell and its refinements, bits per receptor, and optimal receptor statistics. It is all stated for cells or abstract receptors and has not reached the design of gas, electrode or acoustic sensors. The sparse and one-bit recovery theorems are the natural bridge, and the missing piece is a guarantee for saturating, non-negative, drifting responses; that is a precise open problem, not undone engineering. On the electronic side the obstacle really is a missing idea: the Poisson-Boltzmann picture is known to be too crude and no reduced model predicts the coated and driven interfaces. I found a page (S7) that overturns the belief that Berg-Purcell is the last word. Reviews of real sensors (S6) describe obstacles as materials and data problems, but the calibration-transfer obstacle has a mathematical core (identifiability of unit variation).

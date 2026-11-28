@@ -114,3 +114,9 @@ One line per session, appended.
 
 - Imported the physical-chemistry value pass (62 leaves over six topics); the worker read no page in full. Remarks added on V-195 and V-196.
 - Worker's findings, unchecked: designed control of nuclear spins by computed pulses works while the same mathematics for lasers acting on molecules has stalled at the design step; on real spectra a structure-from-spectrum model scored 0 percent untuned; a valid false-discovery rate for identifying small molecules is missing because no one knows what a decoy molecule is.
+
+## 28 November 2026: chemistry sweep, wave 2 (analytical results)
+
+- Imported the analytical-chemistry result pass (114 leaves over six topics, 70 link hints) and finished notes from the materials lanes.
+- Worker's findings, unchecked: a theory of which receptor arrays carry the most information exists; reconstruction of a string from the masses of its substrings is a worked-out coding problem; the efficiency limit of magnetisation transfer under relaxation has an exact formula; the Rayleigh limit does not bound how well two light sources can be separated; a January 2024 single-author preprint claims the Pisot substitution conjecture (marked claimed, proofs not read).
+- One page's figures (a comparison of separation energies) could not be reconciled with the Fenske equation and are flagged unverified in the note.

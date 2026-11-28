@@ -176,10 +176,10 @@ Separation science asks how to pull a mixture apart into its components, in a co
 - source: prior
 
 ## Link hints
-- Minimum work of separation and the isomer process open problem with V-88: a separation system with provably minimal energy
-- Fenske and minimum-work ceilings with V-98: heat integration and utility networks proved optimal
-- Directional locking theory and the beyond-dilute open problem with V-27: separators whose pore network or obstacle geometry is designed from a specification
-- Bed dispersion lower bound with V-89: multiscale models of separation in porous systems with controlled error
+- Minimum work of separation and the isomer process open problem with V-088: a separation system with provably minimal energy
+- Fenske and minimum-work ceilings with V-098: heat integration and utility networks proved optimal
+- Directional locking theory and the beyond-dilute open problem with V-027: separators whose pore network or obstacle geometry is designed from a specification
+- Bed dispersion lower bound with V-089: multiscale models of separation in porous systems with controlled error
 - Bed dispersion lower bound with V-153: shapes generated with proved pressure drop and transfer
 - Kinetic limit and Golay law with V-206: scaling a flow process by copying channels
 - Statistical overlap with designed retention with V-575: predicting retention from structure so that a separation method is designed in advance

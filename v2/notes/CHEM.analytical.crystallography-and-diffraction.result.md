@@ -159,10 +159,10 @@ Crystallography is the inverse problem of recovering atom positions from scatter
 
 ## Link hints
 - Theta series result and the isospectral crystal conjecture with V-212: automatic identification of phases from powder line positions and multiplicities
-- Isospectral crystals with V-50: particle interaction rules that assemble one target crystal and not an isospectral rival
+- Isospectral crystals with V-050: particle interaction rules that assemble one target crystal and not an isospectral rival
 - Homometry and model sets with V-816: an icosahedral quasicrystal assembled from programmed particles and verified by diffraction
 - Pisot substitution conjecture with V-815: designed aperiodic or diamond-type photonic structures with sharp diffraction
-- Crystallographic group counts with V-5: crystal structure prediction with a guarantee that no stable form was missed (enumerating symmetry classes)
+- Crystallographic group counts with V-005: crystal structure prediction with a guarantee that no stable form was missed (enumerating symmetry classes)
 - Crystallographic group counts with V-199: a complete list of the crystal forms a drug molecule can adopt
 - Indexing as closest vector problem with V-572: single-molecule imaging from coherent X-ray pulses needs orientation recovery of sparse patterns
 - Caratheodory-Toeplitz inversion with V-571: recovery from diffraction intensities by an algorithm with a proof
