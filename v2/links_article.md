@@ -529,7 +529,7 @@ Each link pairs a capability that does not work yet with the mathematical result
 - Stops it: when structures share parts, mixed hybrids form once too many are stored (design)
 - Target: Capacity of one pot of parts that builds any of many structures on demand, and a designed library reaching it.
 - Result leaf (partial): The largest number of structures of size M that N shared part types can store with each one retrievable, as a formula, with an explicit non-random library that reaches it.
-- Screen: search: question posed 2015, estimates for random and one designed scheme, no converse; partly asked already
+- Check: Pass 4: a worker read the founding paper (Murugan et al.) and reports a capacity formula of about (N/M)^(N(z-2)/z); the guarantee is open. This replaces the coordinator's counting estimate in patch 2.
 - Grade: **maybe, user: "28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list."**
 
 **L-079. A computer built from billions of randomly flawed nanowire or molecular switches, made working by compiling the circuit around each chip's own defect map** (`V-185` with `T-P08`)
@@ -679,7 +679,7 @@ Each link pairs a capability that does not work yet with the mathematical result
 - Now: stalled. Worth: very large: how far renewable generation can go
 - Stops it: no way to show a grid of devices from different makers stays stable; the classical condition is violated by the standard controller (search summary)
 - Target: A condition each inverter can check at its own terminals that guarantees stability of any network built from such devices, and that practical controllers satisfy.
-- Screen: G1 passes; G2 in source (search summary); G3 passes, testing cannot cover all combinations; G5 open and active
+- Check: Pass 4: a 2023 paper proves global stability for a newer inverter control law for one converter on a grid; the many-vendor mesh is open, and classical droop control has only local stability proofs in general. Supports the target as stated.
 - Grade: **strong, user, 27 November 2026: "good"**
 
 **L-012. Protection settings for grids with two-way power flow and weak fault current, proved to isolate every fault and no healthy line** (`V-164` with `T-L03`)
@@ -781,7 +781,7 @@ Each link pairs a capability that does not work yet with the mathematical result
 - Now: works at toy scale. Worth: speculative: patterns of billions of elements as templates for circuits and photonic materials
 - Stops it: error rates from wrong attachments, face growth and unwanted starts (own; search summary agrees on face errors)
 - Target: A tile-set construction whose error rate falls exponentially in a redundancy parameter, covering wrong attachments, growth on flat faces and unwanted starts, with tile count growing more slowly than the square of that parameter; or a lower bound on the cost of reliability.
-- Screen: G1 mostly passes; G2 own; G3 passes; G5 open and quiet (few groups, 2003 to 2019)
+- Check: Pass 4: the field has largely moved from tiles to crisscross slats, which bind at many weak points. A 2024 result proves slats can simulate tile systems; a proved error bound in the slat redundancy parameter is the open gap and may be the better-posed form of this target. See ...
 - Grade: **strong, user, 27 November 2026: "excellent"**
 
 **L-086. Molecular tiles that assemble themselves into a programmed pattern, as a route to building structures below the reach of lithography** (`V-009` with `RP-368`)
@@ -835,6 +835,7 @@ Each link pairs a capability that does not work yet with the mathematical result
 - Target: A compiler from ordinary programs to reversible circuits at least cost, a precondition for computing that recovers its switching energy (V-281).
 - Result leaf (partial): The best trade-off between extra memory and recomputation when an ordinary program is run reversibly, for the program structures that occur in practice, with schedules that reach it.
 - Check: weakened. The mathematics is largely settled for the clean models (line graphs, trees; general graphs are provably hard), and what remains is engineering heuristics, not a crisp open theorem. The cited source (IEEE Spectrum) names hardware, not compilers, as the obstacle to reversible computing, so ...
+- Check: Pass 4: a review read by a worker says reversible circuits do not remove thermodynamic cost on their own (cleaning scratch bits doubles size and depth), and that the minimum erasure energy is not a floor for a machine tuned to its input distribution. Weakens this link.
 - Grade: **maybe, proposed by coordinator, link pass 2**
 
 **L-107. Analog co-processors that solve linear systems and convex problems at a fraction of digital energy, with convergence time and accuracy certified for every chip within tolerance** (`V-563` with `T-P32`)

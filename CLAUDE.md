@@ -59,6 +59,14 @@ Do not rerun `import_v1.py`, `restructure_taxonomy.py`, `link_pass1.py`, `link_p
 
 Instructions are in `v2/briefs/link_check.md`. The test is negative. A link is hurt only if the result is already solved, sources put the failure outside the designed model, testing or heuristics already get most of the benefit, or it is undone work. That nobody has asked for the result does not count against it. Run the cheap screen first: one search for "is this already done?".
 
+## Web access in cloud sessions
+
+- `WebFetch` does not work. Read pages with one plain `curl -sL <url>` per page, piped to a text extractor (`pdftotext` for PDFs).
+- Only the hosts allowed in the `lean_impact` cloud environment open: arXiv (`arxiv.org/html/<id>`, `arxiv.org/pdf/<id>`, `export.arxiv.org`), Europe PMC full text (`www.ebi.ac.uk/europepmc/webservices/rest/<PMCID>/fullTextXML`), Wikipedia, `www.osti.gov`, `drops.dagstuhl.de`, `hal.science`. Publisher sites return bot checks; do not try to get around them.
+- The web-search allowance is 200 per turn, shared by all workers. Cap workers at four searches per unit and point them at the arXiv query interface (`export.arxiv.org/api/query`, requests about 20 seconds apart).
+- Workers finish six units in 15 to 25 minutes whatever time is budgeted. For a longer run, send waves.
+- Single-topic passes (note file `<topic id>.value2.md` or `<topic id>.result.md`) gave better-sourced leaves than whole-subfield passes.
+
 ## Writing for the owner
 
 - Plain language; a reader outside the field should follow every sentence. Expand abbreviations.
