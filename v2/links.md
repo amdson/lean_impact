@@ -1250,3 +1250,111 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: No search run | worker's rating: low; a derivation about materials that already work, not a new object
   - From: patch 41 (J-17), 28 November 2026
+- **L-209** (maybe; proposed by patch worker K (Opus), patch 42): Designed beta-sheet proteins (barrels, large sheets) of arbitrary topology that fold to the target
+  - Target (`T-P95`): A Kawasaki-type closure rule for beta sheets: decide which strand topologies can be built without backbone strain, and place the fewest bulges and kinks that cancel the loop mismatch, with a bound on residual strain.
+  - Value leaf: `V-529`
+  - User's comment: 
+  - Gates: search: Design papers say ideal barrel geometry fails and kinks and bulges are 'typically necessary for closure', placed by inspection; no closure theorem or minimum-defect algorithm found. | worker's rating: mid-high; a new design rule for the unconquered part of protein design, but the energy that picks the winner is fitted
+  - From: patch 42 (K-1), 28 November 2026
+- **L-210** (maybe; proposed by patch worker K (Opus), patch 42): Many-species assembly of shells, tubes and toroids with spatially varying curvature, at good yield without seeds or very slow cooling
+  - Target (`T-P96`): Self-closing shells, tubes and toroids whose joints are floppy while open (so curvature errors are absorbed) and rigid only at closure, with the stiffness window and the bracing needed for non-convex targets proved.
+  - Value leaf: `V-796`
+  - User's comment: 
+  - Gates: search: Fraden and Rogers groups report that judicious bond flexibility gives error tolerance (experiments and simulation, 2024-2025); no rigidity-based window or theorem found. | worker's rating: mid; the owner's model case at a new shape class, but close to existing assembly links and moving fast
+  - From: patch 42 (K-2), 28 November 2026
+- **L-211** (maybe; proposed by patch worker K (Opus), patch 42): Motor-driven gels and polymers that store work reversibly and give it back against a load, not just a one-way contraction
+  - Target (`T-P97`): Artificial muscle from molecular motors placed as length-changing cables in a certified prestressed (tensegrity) network, so motor work goes into reversible prestress instead of irreversible tangles, with a proved return fraction.
+  - Value leaf: `V-599`
+  - User's comment: 
+  - Gates: search: DNA tensegrities (up to 14 pN) and tensegrity models of cell stress fibres exist; no engineered motor-driven tensegrity designed for reversible work found. | worker's rating: mid; a new object on the route from single motors to a working material, but the attachment chemistry is laboratory work
+  - From: patch 42 (K-3), 28 November 2026
+- **L-212** (maybe; proposed by patch worker K (Opus), patch 42): Proteins designed to switch between chosen shapes on a signal, including allosteric action inside one domain
+  - Target (`RP-1120`): A compiler from two binding sites and a wanted relative motion to a contact network whose molecular framework has exactly one branch-free mechanism coupling the sites, with the capacity of a network of n bodies for independent couplings.
+  - Value leaf: `V-521`
+  - User's comment: 
+  - Gates: search: Pruned spring networks with allosteric response (2017) and Maxwell-frame networks with several specified zero modes (2018) exist; the protein compiler and capacity theorem not found. | worker's rating: low-mid; the network half is largely done and the protein half rests on fitted energies
+  - From: patch 42 (K-4), 28 November 2026
+- **L-213** (maybe; proposed by patch worker K (Opus), patch 43): Provably minimum-energy separation systems (choice of columns, membranes, heat coupling) for a given mixture
+  - Target (`T-P98`): Separation by proofreading: a fuel- or electrode-driven carrier that rechecks each bound molecule, giving selectivity beyond equilibrium in one pass, with the fuel-for-selectivity bound, a scheme that meets it, and the condition under which it beats staging (rare earths, isotopes, lithium).
+  - Value leaf: `V-088`
+  - User's comment: 
+  - Gates: search: Proofreading in membrane transport is modelled only for biological transporters (2020-2021); no application to man-made membranes or extractants and no comparison with staging found. | worker's rating: high; a new molecular object for close mixtures where only long cascades work, from biology's energy-for-accuracy trade, though carrier chemistry is lab work
+  - From: patch 43 (K-5), 28 November 2026
+- **L-214** (maybe; proposed by patch worker K (Opus), patch 43): Carbon capture contactors and cycles (shape, flow, timing) designed for provably minimal pressure drop and energy
+  - Target (`RP-1118`): For a sorbent bed with stated isotherm and heat-transfer model, the metric for excess dissipation, a bound excess energy >= L^2 / cycle time over all swing schedules, and the geodesic schedule attaining it.
+  - Value leaf: `V-096`
+  - User's comment: 
+  - Gates: search: Entropy-generation analyses of swing cycles exist (second-law efficiency 10-20 percent); equal-thermodynamic-distance ideas known for distillation; no geodesic schedule for swing adsorption found. | worker's rating: low-mid; a schedule guarantee for a process that already works, and sensible heat dominates losses
+  - From: patch 43 (K-6), 28 November 2026
+- **L-215** (maybe; proposed by patch worker K (Opus), patch 43): Reactor networks with a proved best structure and operating profile
+  - Target (`T-P99`): The attainable selectivities with n reactors for first-order chemistry from phase-type distribution theory, the smallest network reaching a target, and what survives for nonlinear kinetics.
+  - Value leaf: `V-090`
+  - User's comment: 
+  - Gates: search: One arXiv query: a recent paper 'Attainable Regions of Dynamical Systems' exists (title only); the phase-type link not found. | worker's rating: low; first-order is the easy case and it certifies designs engineers already make
+  - From: patch 43 (K-7), 28 November 2026
+- **L-216** (maybe; proposed by patch worker K (Opus), patch 44): Networks of cell-sized compartments with selective membranes that exchange chosen molecules with each other and the surroundings and compute a stated function
+  - Target (`T-P100`): A compiler from a locally checkable pattern (spaced leaders, colouring, domains) to a chemical signalling rule for identical synthetic compartments with designed noise as the tie-breaker, proved time and per-site error, and a classification of which patterns no local rule can make.
+  - Value leaf: `V-968`
+  - User's comment: 
+  - Gates: search: Beeping-model MIS algorithms, their lower bounds and the fly-bristle analogy are established in computer science; no implementation or classification for droplets, compartments or cell-free chemistry found. | worker's rating: high; bottom-up hardware, a new compiled object with a known theory behind it, though selective compartment membranes are still chemistry in progress
+  - From: patch 44 (K-8), 28 November 2026
+- **L-217** (maybe; proposed by patch worker K (Opus), patch 44): Swarms of molecular machines (microtubule gliding, DNA swarms) steered along chosen paths and delivered to chosen addresses
+  - Target (`T-P101`): How many classes of molecular shuttles a few global fields can steer independently given designed differences (charge, stiffness, curvature), the construction that achieves it, and the delivery error under random direction changes.
+  - Value leaf: `V-602`
+  - User's comment: 
+  - Gates: search: Two-class sorting of microtubule shuttles by designed charge and stiffness with one field shown (2017, about 80 percent); ensemble control established in robotics; no count or theory for molecular shuttles found. | worker's rating: mid; a clean tie-breaking design question, but direction noise is large and microfluidics may serve the use
+  - From: patch 44 (K-9), 28 November 2026
+- **L-218** (maybe; proposed by patch worker K (Opus), patch 44): DNA robots that perform a long sequence of different tasks (walk, pick up, put down, decide) with a stated error rate and in minutes, not a day
+  - Target (`T-P102`): Track designs and many-robot rules for DNA cargo-sorting robots with completion time linear in distance and a stated error per delivery, replacing the undirected random walk.
+  - Value leaf: `V-601`
+  - User's comment: 
+  - Gates: search: The random-walk sorting robot (300 steps, about a day) is documented; a thesis chapter on track design exists unseen; no scaling theory for directed tracks or many robots found. | worker's rating: low-mid; DNA-experiment-bound and partly undone work since burnt-bridge walkers exist
+  - From: patch 44 (K-10), 28 November 2026
+- **L-219** (maybe; proposed by patch worker K (Opus), patch 45): A catalytic ratchet that drives a reaction past its equilibrium conversion, with the energy input accounted for
+  - Target (`RP-2096`): For a surface reaction network with stated scaling relations and a stimulus of bounded swing, a lower bound on work per molecule converted beyond equilibrium, the maximum conversion at given work, a waveform attaining the bound within a stated factor, and a test separating ratcheting from heating.
+  - Value leaf: `V-1223`
+  - User's comment: 
+  - Gates: search: 2024 catalytic resonance theory gives a directionality metric and cutoff frequency; a 2024 paper gives closed-form limits to supra-equilibrium conversion; no minimum-work bound found (the 2024 limits need reading). | worker's rating: high; a designed catalytic machine with a fully stated model and a clean thermodynamic target
+  - From: patch 45 (K-11), 28 November 2026
+- **L-220** (maybe; proposed by patch worker K (Opus), patch 45): Deracemisation that converts a 50:50 mixture of almost any chiral compound fully into one enantiomer, with a design rule for catalyst and driving cycle
+  - Target (`RP-1811`): For a phase set (racemic compound, metastable conglomerate or salt) with stated free-energy gaps and rates, the condition under which a driving cycle makes the homochiral state an attractor despite a more stable racemic phase, the time window before the stable phase takes over, the best cycle, and the stability gap below which no cycle works.
+  - Value leaf: `V-1125`
+  - User's comment: 
+  - Gates: search: Routes for racemic-compound formers reported one by one (seeded metastable phase 2017, dissolution-limited conversion, conglomerate salts 2016, additives, eutectic cycling 2021); no general theory of the window found. | worker's rating: mid-high; driven chemistry breaking an exact mirror tie for the 90-95 percent of compounds current deracemisation excludes
+  - From: patch 45 (K-12), 28 November 2026
+- **L-221** (maybe; proposed by patch worker K (Opus), patch 45): A synthetic hydrogel with the fatigue resistance, water content and softness of cartilage (millions of load cycles a year), designed from its network and crystalline domains and carried through to a durable implant or soft machine
+  - Target (`RP-2341`): A topology-optimisation formulation with a fatigue-threshold constraint for patterned crystalline regions in a gel, the optimal pattern class, and a bound on reachable fatigue threshold at given average stiffness and water content.
+  - Value leaf: `V-1335`
+  - User's comment: 
+  - Gates: search: Not searched; the leaf says only the static elastic part has a formal statement and hand-drawn patterns reached 236-290 J/m2 from 15. | worker's rating: mid; a design rule with a clear margin, but fatigue laws are partly fitted and implant use is decided by biology
+  - From: patch 45 (K-13), 28 November 2026
+- **L-222** (maybe; proposed by patch worker K (Opus), patch 45): Identifying a molecule from the time pattern of its landing on and leaving a single sensor, instead of from an array of different films
+  - Target (`RP-1857`): An identifiability theorem for a stochastic adsorption model: the number of gases separable from a single film's Lorentzian noise spectrum at given time and noise, and the film site-energy distribution that maximises it.
+  - Value leaf: `V-1032`
+  - User's comment: 
+  - Gates: search: Fluctuation-enhanced sensing is an experimental line since about 2002 with a few gases told apart by one sensor; no formal identifiability limit or designed site distribution found. | worker's rating: low-mid; old idea in practice, fitted rates, and arrays already work
+  - From: patch 45 (K-14), 28 November 2026
+- **L-223** (maybe; proposed by patch worker K (Opus), patch 45): A synthetic molecular motor that keeps pulling a real load in solution (pushing a chemical gradient or a mechanical load) for many cycles, not only turning freely
+  - Target (`RP-1365`): For a motor with several cycles in its state graph, a rate condition or set of blocked transitions under which flux runs mainly through the most efficient cycle at every load up to stall, with the guaranteed efficiency.
+  - Value leaf: `V-596`
+  - User's comment: 
+  - Gates: search: Not searched. | worker's rating: low-mid; clean design statement, but synthetic motors are not yet coupled to loads at all
+  - From: patch 45 (K-15), 28 November 2026
+- **L-224** (maybe; proposed by patch worker K (Opus), patch 46): Cell-free mixtures that regenerate their own energy and cofactors, making chemicals at fermentation cost without a living cell
+  - Target (`T-P103`): Self-balancing cell-free factories: a compiler adding the fewest helper enzymes to any pathway so cofactor ratios are fixed by structure and no energy carrier can run out, whatever the enzyme amounts or batch.
+  - Value leaf: `V-549`
+  - User's comment: 
+  - Gates: search: Hand-designed purge valve (2014) and cofactor rheostat patent exist; absolute concentration robustness theory exists; no link between them and no compiler found. | worker's rating: mid-high; an exact, transferable guarantee for a fitted system because it uses no rate constants, though enzyme decay and non-mass-action kinetics sit outside
+  - From: patch 46 (K-16), 28 November 2026
+- **L-225** (maybe; proposed by patch worker K (Opus), patch 46): A cell-free extract whose behaviour is predicted by a model from its recipe, with no recalibration for each batch or each laboratory
+  - Target (`T-P104`): Calibration-free diagnostics: compile the decision into a rate-independent network so the call is set by stoichiometry against a packaged reference and is the same for every extract batch, with a leak bound.
+  - Value leaf: `V-964`
+  - User's comment: 
+  - Gates: search: Rate-independent CRN theory is substantial (2019-2025 titles, incl. graphical conditions and robust predicates); no title concerns diagnostics or cell-free kits. | worker's rating: mid-low; much of the theory is done and end-point assays with internal standards already exist
+  - From: patch 46 (K-17), 28 November 2026
+- **L-226** (maybe; proposed by patch worker K (Opus), patch 46): Intensified and modular plants (several steps fused in one device, built in factories) designed with guaranteed behaviour
+  - Target (`RP-1167`): Extend injectivity tests to reaction networks with vapour-liquid exchange and flow, giving structural conditions for a unique steady state of reactive separation units for all rates and feeds, and design rules satisfying them.
+  - Value leaf: `V-091`
+  - User's comment: 
+  - Gates: search: Reactive distillation multiplicity well studied by bifurcation and continuation; injectivity criteria mature; no source applies one to the other. | worker's rating: low; a guarantee for a control problem operators already handle
+  - From: patch 46 (K-18), 28 November 2026

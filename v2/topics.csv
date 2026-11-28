@@ -271,10 +271,10 @@ CHEM.soft.liquid-crystals,CHEM.soft,Liquid crystals,3,queued,,,29,10,,"added fro
 CHEM.soft.gels-foams-and-emulsions,CHEM.soft,"Gels, foams and emulsions",3,queued,,,24,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.soft.polymer-recycling-and-degradation,CHEM.soft,Polymer recycling and degradation,3,queued,,,24,15,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano,CHEM,Nanoscience and self-assembly,2,queued,speculative,13,0,0,2026-11-27,value pass only: notes/CHEM.nano.value.md; notes/CHEM.nano.value2.md
-CHEM.nano.dna-nanotechnology-and-algorithmic-self,CHEM.nano,DNA nanotechnology and algorithmic self-assembly,3,queued,speculative,,37,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.nano.dna-nanotechnology-and-algorithmic-self,CHEM.nano,DNA nanotechnology and algorithmic self-assembly,3,queued,speculative,,38,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.programmable-colloids-and-patchy-particl,CHEM.nano,Programmable colloids and patchy particles,3,queued,speculative,,26,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.nanoparticle-synthesis,CHEM.nano,Nanoparticle synthesis,3,queued,,,23,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-CHEM.nano.molecular-machines-and-motors,CHEM.nano,Molecular machines and motors,3,queued,speculative,,19,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+CHEM.nano.molecular-machines-and-motors,CHEM.nano,Molecular machines and motors,3,queued,speculative,,22,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.molecular-programming-and-chemical-react,CHEM.nano,Molecular programming and chemical reaction networks,3,queued,speculative,,31,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.nanofabrication-beyond-lithography,CHEM.nano,Nanofabrication beyond lithography,3,queued,speculative,,17,13,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 CHEM.nano.two-dimensional-materials,CHEM.nano,Two-dimensional materials,3,queued,,,23,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -334,7 +334,7 @@ LIFE.genomics.population-and-statistical-genetics,LIFE.genomics,Population and s
 LIFE.genomics.association-studies-and-polygenic-predic,LIFE.genomics,Association studies and polygenic prediction,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.genomics.sequencing-technology-and-base-calling,LIFE.genomics,Sequencing technology and base-calling,3,queued,,,0,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.biophysics,LIFE,Biophysics and structural biology,2,queued,,,0,0,,
-IND-31,LIFE.biophysics,Protein and biologics design,3,imported,,,0,4,,"read under version 1, run 3; leads in leads/run3/IND-31.md"
+IND-31,LIFE.biophysics,Protein and biologics design,3,imported,,,1,4,,"read under version 1, run 3; leads in leads/run3/IND-31.md"
 LIFE.biophysics.structure-determination-by-electron-micr,LIFE.biophysics,Structure determination by electron microscopy and crystallography,3,queued,,,11,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.biophysics.molecular-motors-and-mechanics,LIFE.biophysics,Molecular motors and mechanics,3,queued,,,9,5,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.biophysics.membranes-and-transport,LIFE.biophysics,Membranes and transport,3,queued,,,6,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -360,7 +360,7 @@ LIFE.systems.bioinformatics-algorithms-and-pipelines,LIFE.systems,Bioinformatics
 LIFE.synthetic,LIFE,Bioengineering and synthetic biology,2,queued,,,0,0,,
 LIFE.synthetic.genetic-circuit-design,LIFE.synthetic,Genetic circuit design,3,queued,,,23,14,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.synthetic.metabolic-engineering-and-fermentation,LIFE.synthetic,Metabolic engineering and fermentation,3,queued,,,6,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-LIFE.synthetic.cell-free-systems,LIFE.synthetic,Cell-free systems,3,queued,,,5,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+LIFE.synthetic.cell-free-systems,LIFE.synthetic,Cell-free systems,3,queued,,,8,11,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.synthetic.dna-data-storage,LIFE.synthetic,DNA data storage,3,queued,speculative,,9,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.synthetic.tissue-engineering,LIFE.synthetic,Tissue engineering,3,queued,,,4,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 LIFE.synthetic.biomanufacturing-process-control,LIFE.synthetic,Biomanufacturing process control,3,queued,,,4,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -541,8 +541,8 @@ ENG.civil.offshore-and-coastal-structures,ENG.civil,Offshore and coastal structu
 ENG.civil.building-information-modelling,ENG.civil,Building information modelling,3,queued,,,4,3,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.chemical,ENG,Chemical and process engineering,2,queued,,5,0,0,2026-11-27,value pass only: notes/ENG.chemical.value.md
 IND-08,ENG.chemical,Chemical process engineering and catalysis,3,imported,,,1,1,,"read under version 1, run 2; leads in leads/run2/IND-08.md"
-ENG.chemical.separation-processes-and-distillation,ENG.chemical,Separation processes and distillation,3,queued,,,4,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-ENG.chemical.reactor-design,ENG.chemical,Reactor design,3,queued,,,3,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+ENG.chemical.separation-processes-and-distillation,ENG.chemical,Separation processes and distillation,3,queued,,,5,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+ENG.chemical.reactor-design,ENG.chemical,Reactor design,3,queued,,,4,2,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.chemical.process-synthesis-and-flowsheet-optimisa,ENG.chemical,Process synthesis and flowsheet optimisation,3,queued,,,4,5,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.chemical.process-control-and-scheduling,ENG.chemical,Process control and scheduling,3,queued,,,4,7,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.chemical.refining-and-petrochemicals,ENG.chemical,Refining and petrochemicals,3,queued,,,2,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"

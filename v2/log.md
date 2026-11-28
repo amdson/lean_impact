@@ -164,3 +164,10 @@ One line per session, appended.
 - Yield by form: seeded wide, six patches, 19 candidates, three high; two-note, one patch, three candidates, one high; same-topic pairs, two patches, nine candidates, none high; random wide, one patch, two candidates, none high. Recorded as a ROOT remark.
 - Remarks added on RP-2095, V-1323 and V-799.
 - Wave 2 started: patches 42 to 46 (life sciences and medicine with chemistry seeds) and 47 to 51 (nanoscience, materials, electronics, fabrication, optics).
+
+## 28 November 2026: patch run, wave 2 first half (patches 42 to 46)
+
+- Worker K: 18 candidates added as L-209 to L-226. 16 searches, summaries only. Rated high: L-213 (separation by proofreading), L-216 (identical droplets that break their own symmetry by a designed signalling rule), L-219 (a catalyst driven past equilibrium: least work and best waveform). Mid-high: L-209, L-220, L-224.
+- Yield: seeded wide, three patches, ten candidates, one high; two-note, one patch, three candidates, one high; same-topic pairs, one patch, five candidates, one high.
+- The worker reports that medical, agricultural and biomedical-engineering values gave nothing under any seed, because their models are fitted, and that it set aside engineered living cells after a safety stop.
+- Wave 3 first half started: patches 52 to 56, working three veins deeper (energy spent for accuracy; behaviour fixed by structure whatever the parameters; tie-breakers) and two two-note patches.
