@@ -1616,3 +1616,93 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: Templated-ligation replication theory and experiments are active for nucleic acids (2014-2025); nothing found for synthetic two-letter polymers, but the theory may carry over. | worker's rating: mid-low; real capability gap, but partly in print and chemistry-limited
   - From: patch 61 (N-14), 28 November 2026
+- **L-270** (maybe; proposed by patch worker O (Opus), patch 62): Structure of a disordered or nanostructured material from total scattering with a certified list of all structures consistent with the data
+  - Target (`T-P140`): A stability theorem for structure from labelled pair distances, an algorithm returning every cluster within noise, and the choice of energies or isotopes maximising the injectivity margin (design of experiments for injectivity, not variance).
+  - Value leaf: `V-1052`
+  - User's comment: 
+  - Gates: search: Anomalous scattering at several energies plus reverse Monte Carlo is practised; no source states homometric ambiguity or a uniqueness condition for pair-distribution data. | worker's rating: mid; well-specified forward model and new design objective, but uniqueness only bites for finite clusters
+  - From: patch 62 (O-1), 28 November 2026
+- **L-271** (maybe; proposed by patch worker O (Opus), patch 62): Structures of small proteins (under about 50 thousand daltons) from electron cryo-microscopy, with no need to align each noisy image to the others
+  - Target (`T-P141`): A collection design plus estimator under which second-order image statistics fix the structure, with a matching algorithm; the tilt-pair route and its dose split are what remain.
+  - Value leaf: `V-1066`
+  - User's comment: 
+  - Gates: search: Mostly done for the chosen-orientation-distribution route: double moments (arXiv 2511.07438, 2025) and non-uniform second moment (2602.20590, 2026) give quadratic noise scaling; tilt pairs not found. | worker's rating: mid-low; the bold half is already published, the remainder is narrow and physics-limited
+  - From: patch 62 (O-2), 28 November 2026
+- **L-272** (maybe; proposed by patch worker O (Opus), patch 62): Identification and amounts of every compound in a complex mixture (blood, urine, food, natural extract) from one NMR spectrum, including compounds in no library
+  - Target (`T-P142`): A distinguishability theorem for spin systems plus a smallest panel of optimal-control experiments, with a decoder, that identifies any sparse library mixture despite overlap.
+  - Value leaf: `V-1080`
+  - User's comment: 
+  - Gates: search: Compound-selective optimal-control excitation is practised (2012 in-vivo, 2025 low field, a patent); nothing on distinguishability or panels. | worker's rating: low-mid; practice already covers the common cases and the library is partly fitted
+  - From: patch 62 (O-3), 28 November 2026
+- **L-273** (maybe; proposed by patch worker O (Opus), patch 63): A chemical timer, counter and leader election from a uniform well-mixed start, fast and reliable
+  - Target (`T-P143`): A chemical clock and leader driven by an imprecisely dosed trace species (a junta) instead of one leader molecule, with the admissible trace window proved and a strand-displacement compilation with error bound.
+  - Value leaf: `V-610`
+  - User's comment: 
+  - Gates: search: Junta-driven clocks exist in population-protocol theory; no chemical carry found; V-610's open question may be partly answered by Kosowski-Uznanski 2018. | worker's rating: mid; removes the single-leader requirement, but only bites in small volumes
+  - From: patch 63 (O-4), 28 November 2026
+- **L-274** (maybe; proposed by patch worker O (Opus), patch 63): A self-reproducing synthetic cell built from parts, whose life cycle is specified before it is built
+  - Target (`T-P144`): Exactly-one maintenance in compartments of hundreds to thousands of molecules, carrying loosely stabilizing leader election into chemistry, including recovery after division.
+  - Value leaf: `V-550`
+  - User's comment: 
+  - Gates: search: Loosely stabilizing leader election and phase clocks exist (arXiv 2020, 2021); no chemical construction or division model found. | worker's rating: mid; a new chemical object with a known trade-off law, mapping of states to species is the risk
+  - From: patch 63 (O-5), 28 November 2026
+- **L-275** (maybe; proposed by patch worker O (Opus), patch 63): Matter that changes shape on command, made of millions of tiny identical units with a reconfiguration plan that provably works
+  - Target (`T-P145`): Which shapes identical active particles can form from local interactions given chemistry-supplied shared resources (chiral particles, a uniform field), with interaction laws that form them.
+  - Value leaf: `V-191`
+  - User's comment: 
+  - Gates: search: Oblivious-robot pattern-formation theory is mature for idealised robots; microrobot collectives exist; no connection found. | worker's rating: low-mid; clean classification but robot model may not survive the move to particles
+  - From: patch 63 (O-6), 28 November 2026
+- **L-276** (maybe; proposed by patch worker O (Opus), patch 64): A planner that proposes reaction types nobody has recorded, working from the electronic structure of the molecules instead of from past examples
+  - Target (`T-P146`): A planner that proves why it failed (an invariant blocking every route, or a step-count lower bound) with a small checker, and names the fewest new transformations that would open a route.
+  - Value leaf: `V-1133`
+  - User's comment: 
+  - Gates: search: No work proving absence of routes or defining unreachability certificates for template planning; papers only note failures are relative to the template library. | worker's rating: mid-high; a new object that turns planner failure into a list of missing reactions, though certificates may expose library gaps more than chemistry
+  - From: patch 64 (O-7), 28 November 2026
+- **L-277** (maybe; proposed by patch worker O (Opus), patch 64): A synthesis planner that checks, for every step, a written model of which parts of the molecule each reagent will attack, so that a route is accepted only if no step damages another part of the molecule
+  - Target (`T-P147`): Compositional chemoselectivity checking for routes and telescoped lines via a frame rule, with soundness relative to a compatibility table.
+  - Value leaf: `V-1127`
+  - User's comment: 
+  - Gates: search: No search run; from memory, compatibility charts exist and no separation-logic treatment is known. | worker's rating: low-mid; clean fit, but the table is the hard part and neighbouring-group effects break the frame assumption
+  - From: patch 64 (O-8), 28 November 2026
+- **L-278** (maybe; proposed by patch worker O (Opus), patch 64): A flow recipe that transfers between reactors from different makers, because the reactor is described by a standard set of numbers (mixing, residence time distribution, heat transfer) from which results carry over
+  - Target (`T-P148`): A fixed battery of probe reactions that certifies two reactors give the same result for every recipe in a class, with probe design and error propagation.
+  - Value leaf: `V-1086`
+  - User's comment: 
+  - Gates: search: Villermaux-Dushman plus residence-time characterisation compares commercial reactors; no formal fingerprint or completeness statement found. | worker's rating: low-mid; fitted reactor model, and transfers often fail for reasons outside it
+  - From: patch 64 (O-9), 28 November 2026
+- **L-279** (maybe; proposed by patch worker O (Opus), patch 65): A design rule for fast triplet harvesting (reverse intersystem crossing) in blue thermally activated delayed fluorescence emitters
+  - Target (`T-P149`): A graph rule for inverted singlet-triplet gaps with the largest achievable inversion and its brightness trade-off, so emitters have no triplet reservoir (also serves V-1273, V-1274, V-1276).
+  - Value leaf: `V-1275`
+  - User's comment: 
+  - Gates: search: Heuristic design rules exist (2023 non-alternant screen, 2024 substituent rules, a rule-set preprint); no theorem, magnitude bound or brightness trade-off found. | worker's rating: mid-high; one design object answers three stalled emitter values, but the effect is small and correlation-sensitive
+  - From: patch 65 (O-10), 28 November 2026
+- **L-280** (maybe; proposed by patch worker O (Opus), patch 65): Quantum simulators whose errors are not tuned away device by device, with crosstalk that does not grow with system size
+  - Target (`T-P150`): Inverse design of atomically identical carbon nanostructures realising a target spin model, with defect tolerance of the spin count.
+  - Value leaf: `V-348`
+  - User's comment: 
+  - Gates: search: Forward designer-spin-model work is active (arXiv 2312.01783, 2507.23360, 2307.00991); no inverse design, realisability or defect tolerance found. | worker's rating: mid; identical-by-construction spins answer the tuning problem, but readout limits use to static physics
+  - From: patch 65 (O-11), 28 November 2026
+- **L-281** (maybe; proposed by patch worker O (Opus), patch 65): Molecular electronic circuits: combining different molecular parts in a planned order and wiring them reliably
+  - Target (`T-P151`): Interference-based single-molecule switches with on-off ratios guaranteed beyond the minimal model.
+  - Value leaf: `V-187`
+  - User's comment: 
+  - Gates: search: No search run; graphical interference rules and measured junctions exist (from memory). | worker's rating: low; the source places the obstacle in contacts and wiring, outside the model
+  - From: patch 65 (O-12), 28 November 2026
+- **L-282** (maybe; proposed by patch worker O (Opus), patch 66): A rate model for crowded, non-uniform catalyst surfaces that is provably close to exact lattice kinetics, replacing mean-field microkinetics
+  - Target (`T-P152`): Certified two-sided turnover intervals for crowded catalyst surfaces, cheap enough for screening, replacing mean-field closures that fail at high coverage.
+  - Value leaf: `V-1230`
+  - User's comment: 
+  - Gates: search: Semidefinite moment bounds exist for well-mixed chemical master equations (2017-2019, 2026 sparsity preprint); no lattice, surface or turnover application found. | worker's rating: mid to mid-high; a new certified method inside the lattice model, but the model's own energies are uncertain by orders of magnitude in rate
+  - From: patch 66 (O-13), 28 November 2026
+- **L-283** (maybe; proposed by patch worker O (Opus), patch 66): A procedure that designs a catalytic site to break the scaling relations between reaction intermediates on purpose
+  - Target (`T-P153`): Turn the scaling-relation floor into a proved bound over single sites and a classified list of escape features with a design procedure.
+  - Value leaf: `V-1224`
+  - User's comment: 
+  - Gates: search: No formal proof of the single-site floor found; escapes (dual site, shape-changing dual-atom, unconventional intermediates) reported case by case; one analysis says breaking scaling is not an infallible recipe. | worker's rating: mid; converts sporadic discovery into rules, but the site model is fitted and surfaces rebuild
+  - From: patch 66 (O-14), 28 November 2026
+- **L-284** (maybe; proposed by patch worker O (Opus), patch 66): Predicting the average activity and site population of a random multi-metal alloy surface from a limited number of calculations, with an error bound
+  - Target (`RP-296`): A finite-sample, Wasserstein-robust certificate on the expected activity of a random alloy surface, and the composition maximising it.
+  - Value leaf: `V-1229`
+  - User's comment: 
+  - Gates: search: No search run. | worker's rating: low; standard machinery on a fitted model, source names data and cost as the limit
+  - From: patch 66 (O-15), 28 November 2026

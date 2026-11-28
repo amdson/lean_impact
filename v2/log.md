@@ -193,3 +193,9 @@ One line per session, appended.
 - Yield: seeded wide with outside results, two patches, six candidates, two mid-high; seeded wide, one patch, three candidates, one mid-high; two-note, one patch, three candidates; random wide, one patch, two candidates from fourteen leaves.
 - Two starting ideas were found already published and dropped. Remarks added on V-620 and V-603.
 - Running: patches 62 to 66 and 67 to 71 (the last carries chemistry results out to other fields).
+
+## 28 November 2026: patch run, wave 4 first half (patches 62 to 66)
+
+- Worker O: 15 candidates added as L-270 to L-284. 15 searches, summaries only. None rated high; mid-high: L-276 (proofs that no synthesis route exists, step-count lower bounds, and the fewest new reactions that open a route), L-279 (a graph rule for light emitters whose lowest excited state is a singlet), L-282 (two-sided certified bounds on the rate of crowded catalyst surfaces, rated mid to mid-high).
+- Yield: seeded wide, three patches, nine candidates, one mid-high; two-note, two patches, six candidates, two mid-high.
+- Measurement design mostly ran into existing practice and recent papers. Remarks added on V-610 and L-063.

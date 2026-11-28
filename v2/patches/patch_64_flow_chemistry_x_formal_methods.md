@@ -1,0 +1,67 @@
+# Patch 64 (two-note): flow chemistry and automated synthesis against programming languages, logic and formal methods
+
+Written 28 November 2026 by patch worker O, in the form of patch 5.
+
+**Notes read in full:** `CHEM.synthesis.flow-chemistry-and-automated-synthesis.value2.md` (12 value leaves, V-1084 to V-1095, with the sources' obstacles) and `COMP.formal.result.md` (26 result leaves; that note was written almost entirely from memory, with no searches, so its leaves are the worker's knowledge, not sourced). Leaf headings only of `COMP.formal.program-synthesis.result.md` and `COMP.formal.automated-reasoning-and-proof-assistants.result.md`. Three value sections from the synthesis-planning note were read in full because associations landed there: V-1127 (a checker of which parts each reagent attacks), V-1133 (a planner that proposes unrecorded reaction types), V-1135 (a certificate that no shorter route exists). Existing links checked for overlap: L-053, L-063 (component contracts with physical quantities, which already names multistep chemistry lines), L-101 (universal plumbing fabric), L-110, L-173 (recipes that transfer by construction), L-176, L-180, L-253 to L-255 (protecting groups, kits, backup routes), and patches 32, 33 and 56.
+
+**Method:** three web searches, summaries only, no page opened. Nothing is verified. Worth statements are guesses. Statements marked "from memory" are mine.
+
+## Candidates, in my order
+
+### O-7. Proofs that no route exists: invariants and ranking functions over a reaction-rule set, giving impossibility certificates, step-count lower bounds, and the fewest new reactions that would open a route
+
+- **Where it came from:** the formal note's pattern "certificate plus small checker", its result on computing all polynomial invariants of fixed degree of a program built from polynomial assignments, the program-synthesis note's "unrealizability logic" (a proof system that shows no program in a grammar meets a specification) and polynomial-time ranking-function synthesis for linear loops. Read against the flow-chemistry value V-1093 (a self-driving laboratory that draws up its own search space, which today needs a chemist) and the planning leaves V-1133 and V-1135.
+- **Capability:** a synthesis planner that, when it fails, says why: either "no route exists from these starting materials with these reaction rules, and here is the invariant that blocks every route", or "every route needs at least k steps", plus the smallest set of new transformations whose existence would open a route. The last output turns failure into a target list for methodology chemists: it names the missing reaction.
+- **Model:** designed: the rule set (reaction templates, the graph rewrites a planner applies) and the starting-material set are explicit, so a statement about reachability under them is exact. The rules' chemical validity is fitted, but the certificate is about the model the planner actually uses.
+- **Failure:** inside the model. Planners search heuristically; a failed search proves nothing (the search found a preprint that records such cases as "no route found, tool limited", for example trimethylamine and most bile acids). Exhaustive bounded search scales badly and gives no reason. Reachability for general rewrite systems is undecidable, and for Petri-net-like abstractions it is Ackermann-complete (RP-1391), so complete methods must use certificates rather than search.
+- **Target:** (a) a certificate language: functions of a molecular graph (counts of atom environments, ring and stereocentre features, linear or polynomial combinations of them) that every rule preserves, never decreases, or changes by at most one; an invariant separating the start set from the target proves impossibility, a bounded-change potential proves a step lower bound; (b) an algorithm that, for a given rule set, computes all such invariants up to a stated degree (by linear algebra over the rules' feature changes, as for program invariants), with a small checker for the certificate; (c) the "missing reaction" problem: the fewest rules from a larger candidate pool (or the fewest abstract feature changes) whose addition destroys every blocking certificate, posed as a hitting-set over certificates with a complexity result; (d) completeness results for decidable fragments (rules that never grow the molecule, or bounded-size targets).
+- **Search result:** one search. No work found that proves the absence of a route or defines unreachability certificates for template planning; papers note only that failure reflects the template library, and that reachability is relative to templates and building blocks. Lower bounds on step count for synthesis exist only as heuristic complexity scores (from memory).
+- **Worth:** speculative. The missing-reaction output is the bold part: methodology research is now guided by intuition and by which targets fail, and a certificate would say exactly which transformation is lacking. A guess: impossibility certificates over real rule sets may be rare (rule sets are permissive), while step-count lower bounds would be common and useful for V-1135.
+- **Weak point:** real template libraries are large and noisy; most invariants a library preserves may be artefacts of its gaps rather than chemistry, which is in fact the point (it exposes the gaps) but could make outputs look trivial. Close to V-1135 (bounded optimality), which it would serve.
+- **Kin:** V-1133, V-1135, V-1093, L-253, L-254, RP-1391 (reachability complexity in reaction networks), RP-1482 (unrealizability logic).
+
+### O-8. A frame rule for molecules: a separation-logic calculus of reactive sites, in which protecting groups are ownership and telescoped leftovers are shared resources, with a soundness theorem relative to a compatibility table
+
+- **Where it came from:** separation logic and concurrent separation logic in the formal note (the frame rule: a proof about the part of memory a command touches extends to any larger memory, unchanged outside the footprint), read against V-1127 (a planner that checks which parts of the molecule each reagent will attack; the leaf asks for "a calculus of reactive sites with a soundness statement and a decidable fragment") and the flow note's complaint (S1, S3) that telescoped steps need "cross-compatibility" of leftovers.
+- **Capability:** route checking and telescoped line design with chemoselectivity built in: a route is accepted only if a compositional proof shows no step touches a group it should not, including leftovers from earlier steps that ride along in a telescoped flow line.
+- **Model:** designed: a stated table of which reagent classes attack which functional-group classes under which conditions; the calculus is exact relative to it.
+- **Failure:** inside the model. Checkers today are precedent lookups or hand rules with no compositional structure, so they cannot reason about a protecting group placed five steps earlier, or about a reagent left over in a telescoped stream reaching a later intermediate.
+- **Target:** assertions describing which groups a step owns (its footprint) and which are framed; a protecting group as transfer of ownership away from the reactive pool and back; telescoping as concurrent composition where leftover reagents are shared resources with permissions; a soundness theorem (an accepted route has no table-listed conflict) and a decidable fragment with an efficient checker; the frame rule makes checking linear in route length instead of quadratic in pairs of steps and groups.
+- **Search result:** no search run for this candidate (budget kept for the others). From memory: functional-group compatibility charts and robustness screens exist; I know of no separation-logic treatment.
+- **Worth:** speculative; modest. It is the cleanest fit between the two notes but may be a formalisation of what L-253 already does with intervals.
+- **Weak point:** the compatibility table is the hard part and is chemistry, and chemoselectivity depends on electronic effects of neighbouring groups, which breaks the "frame" assumption exactly where it matters. Undone-work risk.
+- **Kin:** V-1127, V-1131, L-253, L-180, H-5 in patch 33.
+
+### O-9. A complete test suite of probe reactions for reactors: a finite set of standard runs whose outcomes certify that two reactors will give the same result for every recipe in a stated class
+
+- **Where it came from:** the formal note's complete test suites (the W-method: for finite-state specifications, a test suite that catches every faulty implementation with at most a stated number of extra states), read against V-1086 (a flow recipe that transfers between reactors from different makers, stalled for want of a standard description) and V-208 (a chemistry language whose procedures run unchanged on different robots).
+- **Capability:** buy a reactor or move a process to another site, run a short fixed battery of probe reactions, and know that every recipe in the class transfers within a tolerance, without re-optimising.
+- **Model:** designed in part: a reduced reactor model (residence-time distribution, micromixing time, heat-transfer coefficient, light dose for photochemistry) within a stated model class; probe reactions with known kinetics chosen to be sensitive to each parameter.
+- **Failure:** inside the model, in that nobody states which probes suffice. Probe reactions exist one property at a time (the iodide-iodate Villermaux-Dushman test for micromixing, tracer pulses for residence time), and their results depend strongly on the protocol, so they are not a certificate.
+- **Target:** for a stated reactor model class and a stated recipe class (reaction networks of bounded order and rate range), the smallest set of probe reactions and operating points whose outcomes determine every recipe's outcome to a tolerance (a completeness theorem in the sense of the W-method, here an identifiability-plus-continuity statement), with the probe design and the error propagation.
+- **Search result:** one search. Villermaux-Dushman plus residence-time characterisation is used to compare commercial flow reactors and choose among them; no formal fingerprint or completeness statement found, and heat-transfer probes are not covered.
+- **Worth:** speculative; modest. Sits close to L-173 (transfer by construction), approaching the same capability from testing instead of geometry.
+- **Weak point:** the reduced model class is fitted, and recipes that fail to transfer often fail for reasons outside it (solids, gases, wall effects), which the flow note itself names.
+- **Kin:** V-1086, V-208, L-173, patch 62 O-1 (measurement design for injectivity).
+
+## Considered and not written up
+
+- **Contracts with a quotient for telescoped lines:** the quotient operation of contract algebra would compute the specification a missing purification step must meet between two fixed steps. Attractive, but L-063 already holds component contracts for multistep chemistry lines (V-207); a search found no chemistry use of assume-guarantee contracts. Recorded as a refinement of L-063.
+- **A verified safety shield (simplex architecture) for self-driving labs doing exothermic chemistry:** a guarantee added to optimisers that work, and process safety already uses conservative worst-case adiabatic-rise classes (from memory). Low.
+- **Synchronous-dataflow scheduling for multistep continuous lines (V-1088):** rate balance in a continuous line is stoichiometry; the real trouble is dynamics and disturbances, and cyclic scheduling of batch plants is mature.
+- **Automatic wiring compiler with unrealizability proofs (V-1092):** valve and layout synthesis by integer programming is an established field for flow microfluidic chips (from memory); L-101 holds the fabric.
+- **Barrier certificates for gas-liquid slug flow (V-1087):** a safety guarantee on a regime the source says is reaction-specific physics.
+- **An exact characterisation of what one repeated coupling cycle can build (V-1084), in the style of exact synthesis over a gate set:** close to H-1 and L-176.
+- **Reactive synthesis of supervisory control for flow plants:** done for batch plants under supervisory control theory (from memory).
+
+## What I noticed
+
+- The formal note is about software and control, so most associations landed on the planning side of chemistry, not on flow hardware. The flow note's own gaps are mostly engineering or fitted physics, as its author says.
+- The best idea came from a negative-result pattern (unrealizability, invariants) rather than from verification of something that works: asking a planner to prove that it failed for a reason gave the one new object here.
+- Yield: three candidates; O-7 mid to mid-high, O-8 and O-9 low-mid.
+
+## Sources for the searches
+
+- https://arxiv.org/pdf/2610.39914 , https://arxiv.org/html/2510.10645v3 , https://arxiv.org/pdf/2110.06389 , https://pubs.rsc.org/en/content/articlehtml/2026/sc/d6sc01323f (planner failures relative to template libraries)
+- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9468117/ , https://arxiv.org/pdf/1709.04986 , https://ces.eecs.umich.edu/papers/2025_STCPS_AgAlgebra.pdf (assume-guarantee contracts, no chemistry use)
+- https://hal.archives-ouvertes.fr/hal-00777226 , https://documentserver.uhasselt.be/bitstream/1942/26470/2/Author%20version.pdf , https://link.springer.com/article/10.1007/s41981-021-00158-1 (probe reactions for flow reactors)
