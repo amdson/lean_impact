@@ -36,7 +36,7 @@ MATH.numerical.computer-arithmetic-and-rounding,MATH.numerical,Computer arithmet
 MATH.numerical.approximation-and-quadrature,MATH.numerical,Approximation and quadrature,3,queued,,,4,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.numerical.uncertainty-quantification,MATH.numerical,Uncertainty quantification,3,queued,,,2,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.numerical.randomised-numerical-methods,MATH.numerical,Randomised numerical methods,3,queued,,,2,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.optim,MATH,Optimisation and mathematical programming,2,queued,,1,0,0,2026-11-27,result pass: notes/MATH.optim.result.md
+MATH.optim,MATH,Optimisation and mathematical programming,2,queued,,1,1,0,2026-11-27,result pass: notes/MATH.optim.result.md
 INF-10,MATH.optim,"Optimisation and constraint solvers (LP, MIP, SAT, SMT)",3,imported,,,6,0,,"read under version 1, run 2; leads in leads/run2/INF-10.md"
 MSC-49,MATH.optim,Calculus of variations and optimal control; optimization,3,imported,,,1,0,,"read under version 1, run 1; leads in leads/run1/MSC-49.md"
 MSC-90,MATH.optim,"Operations research, mathematical programming",3,imported,,,3,0,,"read under version 1, run 2; leads in leads/run2/MSC-90.md"
@@ -50,7 +50,7 @@ MSC-05,MATH.discrete,Combinatorics,3,imported,,,0,0,,"read under version 1, run 
 MSC-52,MATH.discrete,Convex and discrete geometry,3,imported,,,1,0,,"read under version 1, run 1; leads in leads/run1/MSC-52.md"
 MATH.discrete.graph-theory,MATH.discrete,Graph theory,3,queued,,,9,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.discrete.combinatorial-designs-and-extremal-probl,MATH.discrete,Combinatorial designs and extremal problems,3,queued,,,10,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-MATH.discrete.computational-geometry,MATH.discrete,Computational geometry,3,queued,,,6,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+MATH.discrete.computational-geometry,MATH.discrete,Computational geometry,3,queued,,,7,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.discrete.tilings-packings-and-coverings,MATH.discrete,"Tilings, packings and coverings",3,queued,,,8,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 MATH.info,MATH,Information and coding theory,2,queued,,3,0,0,2026-11-27,result pass: notes/MATH.info.result.md
 ACM-information-theory,MATH.info,Information theory,3,imported,,,2,0,,"read under version 1, run 1; leads in leads/run1/ACM-information-theory.md"
@@ -88,7 +88,7 @@ ACM-software-notations-tools,COMP.formal,Software notations and tools,3,imported
 INF-05,COMP.formal,"Compilers, code generation and program optimisation",3,imported,,,3,0,,"read under version 1, run 2; leads in leads/run2/INF-05.md"
 INF-22,COMP.formal,Equivalence checking and model checking algorithms,3,imported,,,2,1,,"read under version 1, run 3; leads in leads/run3/INF-22.md"
 INF-23,COMP.formal,Model counting and constraint programming,3,imported,,,9,0,,"read under version 1, run 3; leads in leads/run3/INF-23.md"
-COMP.formal.type-systems-and-program-semantics,COMP.formal,Type systems and program semantics,3,queued,,,6,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+COMP.formal.type-systems-and-program-semantics,COMP.formal,Type systems and program semantics,3,queued,,,7,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.formal.program-verification-and-static-analysis,COMP.formal,Program verification and static analysis,3,queued,,,12,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.formal.automated-reasoning-and-proof-assistants,COMP.formal,Automated reasoning and proof assistants,3,queued,,,4,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 COMP.formal.program-synthesis,COMP.formal,Program synthesis,3,queued,,,4,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"
@@ -496,7 +496,7 @@ MSC-93,ENG.control,Systems theory; control,3,imported,,,3,1,,"read under version
 ENG.control.model-predictive-control,ENG.control,Model predictive control,3,queued,,,4,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.control.robust-and-adaptive-control,ENG.control,Robust and adaptive control,3,queued,,,6,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.control.motion-planning,ENG.control,Motion planning,3,queued,,,2,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
-ENG.control.state-estimation-and-sensor-fusion,ENG.control,State estimation and sensor fusion,3,queued,,,2,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
+ENG.control.state-estimation-and-sensor-fusion,ENG.control,State estimation and sensor fusion,3,queued,,,3,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.control.multi-robot-systems-and-swarms,ENG.control,Multi-robot systems and swarms,3,queued,,,6,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.control.autonomous-driving,ENG.control,Autonomous driving,3,queued,,,1,1,,"added from memory by the coordinating model, 27 November 2026; not from a source"
 ENG.control.drones-and-low-altitude-air-traffic,ENG.control,Drones and low-altitude air traffic,3,queued,speculative,,1,0,,"added from memory by the coordinating model, 27 November 2026; not from a source"

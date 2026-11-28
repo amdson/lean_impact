@@ -4,15 +4,15 @@
 This subfield produces results of five kinds. (1) Threshold and overhead theorems for error correction: below some physical error rate, a quantum computation of any length can be made reliable, at a stated cost in extra qubits and time. (2) Optimal algorithms with matching lower bounds, especially for simulating quantum dynamics (qubitization, quantum signal processing) and for search, and proofs that some speedups cannot exist. (3) Capacity and rate limits for sending quantum information and entanglement, with the matching protocols. (4) Precision limits for sensing (the Heisenberg limit) and the codes that reach them. (5) Hardness and certification results: which quantum devices can be checked classically. Most are about designed systems (codes, circuits, protocols), which the project prefers. Leaves already in the tree (RP-194, RP-195, RP-073, RP-163, RP-237, RP-236, RP-238, RP-319, RP-320, T-M08, T-M09, COD-033, COD-038, COD-043) are not repeated; leaves below extend or complement them.
 
 ## Sources
-- S1 | search result summary for magic state cultivation (arXiv 2502.01743, 2509.05212, 2512.13908) | read in full: no | cultivation grows a T state inside one surface-code patch at about the cost of one lattice-surgery CNOT; a December 2025 experiment on a superconducting chip reported error reduced 40 times, fidelity 0.9999, 8 percent of attempts kept | new leaves: 1
+- S1 | search summary (arXiv 2502.01743, 2509.05212, 2512.13908) plus abstract pages https://arxiv.org/abs/2409.17595 (Gidney, Shutty, Jones) and https://arxiv.org/abs/2502.01743 (Vaknin, Jacoby, Grimsmo, Retzker) | read in full: abstract pages yes, full papers no | cultivation fits in a surface-code patch at about the gate count of a lattice-surgery CNOT; logical error 2e-9 at 1e-3 circuit noise and 4e-11 at 5e-4 (simulated); direct-on-surface-code variant improves rate over 20 times for cold-atom and trapped-ion noise; December 2025 experiment on a superconducting chip reported 40 times error reduction (summary only) | new leaves: 1
 - S2 | search result summary for decoded quantum interferometry (arXiv 2408.08292, 2411.12553, 2509.14443 and later papers) | read in full: no | superpolynomial speedup for optimal polynomial intersection; proofs of advantage on constructed instances; negative result for local decoders | new leaves: 1
-- S3 | search result summary for repeater rate limits (arXiv 2110.10168, 1905.12674, 2510.06737) | read in full: no | repeaterless bound minus log2(1 minus transmissivity); repeater chain capacity; lossy repeater stations cap the rate | new leaves: 2
-- S4 | search result summary for noisy sensing (arXiv 1706.02445, 2101.02823, 2601.05457) | read in full: no | Zhou et al. condition for Heisenberg scaling under noise by error correction; practical limits; fault-tolerant version | new leaves: 2
+- S3 | search summary plus abstract page https://arxiv.org/abs/2110.10168 (Laurenza, Walk, Eisert, Pirandola) | read in full: abstract yes, paper no | repeaterless bound minus log2(1 minus transmissivity); repeater chain capacity; lossy repeater stations cap the rate | new leaves: 2
+- S4 | search summary plus abstract page https://arxiv.org/abs/1706.02445 (Zhou, Zhang, Preskill, Jiang) | read in full: abstract yes, paper no | Zhou et al. condition for Heisenberg scaling under noise by error correction; practical limits; fault-tolerant version | new leaves: 2
 - S5 | search result summary for open problems in quantum codes (arXiv 2206.13228, 2411.03632, STOC 2025 Nguyen and Pattison, Yamasaki and Koashi 2024) | read in full: no | no low-energy trivial states proven from good codes; space-time tradeoff of constant-overhead schemes; spacetime lower bound open | new leaves: 2
 - S6 | search result summary for qubitization and quantum signal processing (arXiv 1610.06546, 1606.02685) | read in full: no | optimal query complexity for Hamiltonian simulation | new leaves: 1
-- S7 | search result summary for bosonic codes (arXiv 1908.03579, 2102.05545, 2308.02913) | read in full: no | squeezing thresholds of GKP codes about 10 dB; oscillator-to-oscillator codes lack a threshold | new leaves: 2
+- S7 | search summary plus abstract page https://arxiv.org/abs/2102.05545 (Hanggli and Koenig) | read in full: abstract yes, paper no | squeezing thresholds of GKP codes about 10 dB; oscillator-to-oscillator codes with constant squeezing and maximum likelihood decoding have no threshold | new leaves: 2
 - S8 | search result summary for quantum switch scheduling (arXiv 2206.03205, 2309.02098, 2501.05380, 2603.27812) | read in full: no | capacity region of an entanglement switch; Max-Weight stabilises it; polynomial-time scheduler for a constant fraction | new leaves: 2
-- Note: the sandbox blocked arXiv, ar5iv and Wikipedia (proxy refusal), so NO page was read in full. Every source above is a search summary only. Statements marked "own" come from memory and were not checked.
+- Note: during the first draft arXiv was blocked, so the note was written from search summaries. In the revision, five arXiv abstract pages were read via curl (the four above, all abstract only, not full papers). Full texts were not read. Statements marked "own" come from memory and were not checked.
 
 ## Result leaves
 ### R: The surface code on a square grid of qubits with minimum-weight perfect matching decoding keeps a logical qubit alive for arbitrarily long if each gate and measurement fails with probability below a constant threshold, and the logical error rate falls exponentially in the code distance.
@@ -24,10 +24,10 @@ This subfield produces results of five kinds. (1) Threshold and overhead theorem
 - mark: own
 - source: prior
 
-### R: Magic state cultivation: a T gate resource state (the non-free ingredient of a universal quantum computer) can be prepared inside one surface-code patch, using about as many physical gates as one lattice-surgery CNOT, to a logical error of order one in a million at hardware error rate one in a thousand.
+### R: Magic state cultivation: a T gate resource state (the non-free ingredient of a universal quantum computer) can be prepared inside one surface-code patch, using about as many physical gates as one lattice-surgery CNOT, to a simulated logical error of about two in a billion at hardware error rate one in a thousand.
 - topic: PHYS.quantum.quantum-error-correction-and-fault-toler
 - status: partial
-- detail: Gidney, Shutty and Jones 2024 by simulation; fold-transversal variants lower the cost further (Sahay et al. 2025); first hardware demonstration reported December 2025 with 40 times error reduction. The error rate is simulated, not proven.
+- detail: Gidney, Shutty and Jones 2024 (arXiv 2409.17595): simulated logical error 2e-9 at 1e-3 depolarizing circuit noise, 4e-11 at 5e-4, an order of magnitude fewer qubit-rounds than prior work, and they suggest further distillation may never be needed. Vaknin et al. 2025 run it directly on the surface code (rate more than 20 times higher for cold-atom and trapped-ion noise; below 1e-6 infidelity with nine erasure qubits). Fold-transversal variant (Sahay et al. 2025). First hardware demonstration reported December 2025 (summary only). Error rates are simulated, not proven.
 - type: construction with simulated guarantee
 - used: resource estimates for fault-tolerant algorithms
 - mark: in source
@@ -141,10 +141,10 @@ This subfield produces results of five kinds. (1) Threshold and overhead theorem
 - mark: own
 - source: prior
 
-### R: Oscillator-to-oscillator codes (codes that encode one continuous-variable mode in several) have no fault-tolerance threshold: under Gaussian noise the error of any such code cannot be made to fall indefinitely; a threshold needs encoding of discrete qubits into oscillators (GKP or cat codes) plus an outer qubit code.
+### R: Oscillator-to-oscillator codes (Gaussian encoding unitary with constant squeezing, plus one Gottesman-Kitaev-Preskill auxiliary state per extra mode, decoded by maximum likelihood) have no fault-tolerance threshold: the logical error probability has a lower bound that depends only on the amount of squeezing and not on the number of modes, so displacement noise cannot be converted to arbitrarily small logical noise; a threshold needs encoding of discrete qubits into oscillators (GKP or cat codes) plus an outer qubit code.
 - topic: PHYS.quantum.quantum-hardware-and-control
 - status: proven
-- detail: Title and claim of arXiv 2102.05545 (search summary; argument not read). Simulated squeezing thresholds for GKP codes with a surface code are about 10 decibels (Vuillot et al. 2019, 9.9 dB), rising to 18.6 dB with noisy circuit elements.
+- detail: Hanggli and Koenig (arXiv 2102.05545, abstract read; proof not read). The result is limited to physically implementable families with maximum likelihood decoding, not all conceivable codes. Simulated squeezing thresholds for GKP codes with a surface code are about 10 decibels (Vuillot et al. 2019, 9.9 dB), rising to 18.6 dB with noisy circuit elements.
 - type: impossibility with matching workaround
 - used: bosonic hardware roadmaps (photonic and superconducting cavities)
 - mark: in source
@@ -171,7 +171,7 @@ This subfield produces results of five kinds. (1) Threshold and overhead theorem
 ### R: For a chain of repeater stations with lossy links the end-to-end rate cannot exceed a value set by the loss of a single link no matter how many stations are added, unless the stations hold quantum memory; with memory the rate may rise above that bound; the exact rate for a chain with imperfect memories and swapping as soon as possible has been computed.
 - topic: PHYS.quantum.quantum-communication-and-networks
 - status: partial
-- detail: Laurenza, Lorenzo, Banchi, Pirandola and others 2022; Kamin, Chen, Towsley et al. on exact rates (2203.10318); global purification policy comparison (2510.06737). The best schedule for a general chain is not known (see T-M09).
+- detail: Laurenza, Walk, Eisert and Pirandola 2022 (abstract read: the rate cannot exceed a quantity set by the loss of one station; the effective channel depends on the repeater strategy, for example one-way versus two-way classical communication); Kamin, Chen, Towsley et al. on exact rates (2203.10318); global purification policy comparison (2510.06737). The best schedule for a general chain is not known (see T-M09).
 - type: rate limit
 - used: design of repeater chains
 - mark: in source
@@ -198,7 +198,7 @@ This subfield produces results of five kinds. (1) Threshold and overhead theorem
 ### R: The Heisenberg limit with error correction: for a probe under Markovian noise with a signal Hamiltonian, error-correcting codes recover precision that improves as one over time (rather than the square-root) if and only if the signal Hamiltonian is not in the span of the noise operators and their products (the Hamiltonian-not-in-Lindblad-span condition); the optimal code is found by a semidefinite program.
 - topic: PHYS.quantum.quantum-sensing-and-metrology
 - status: proven
-- detail: Zhou, Layden, Zhang, Preskill, Cappellaro and Jiang 2018; also Demkowicz-Dobrzanski, Czajkowski and Sekatski 2017 and Dur et al. 2014. Assumes fast, noiseless error-correction operations and noiseless ancillas.
+- detail: Zhou, Zhang, Preskill and Jiang 2018 (Nature Communications; arXiv 1706.02445, abstract read); also Demkowicz-Dobrzanski, Czajkowski and Sekatski 2017 and Dur et al. 2014. Assumes fast, noiseless error-correction operations and noiseless ancillas.
 - type: if and only if condition with a construction
 - used: designs for quantum sensors
 - mark: in source
@@ -271,4 +271,4 @@ This subfield produces results of five kinds. (1) Threshold and overhead theorem
 Most transferable: (a) capacity-region and Max-Weight stability results for the quantum switch look like ordinary queueing theory and may carry over to classical switching in data centres and back; (b) the Heisenberg-limit condition (signal not in the span of the noise) is a clean criterion that could be reused for any sensor using redundancy; (c) threshold-with-tailored-noise results (XZZX, cat codes) show that matching a code to the actual noise changes overhead by orders of magnitude, a general design rule. The overhead lower bound and QRAM noise statements are the best open targets: precise, machine-checkable, and tied to cost.
 
 ## Not covered
-No page was read in full because arXiv, ar5iv and Wikipedia were refused by the sandbox proxy. Seven searches were run, returning snippets only. Not covered: quantum cellular automata and classification of phases, tensor network contraction hardness, Bell-inequality device-independent protocols, Hamiltonian learning, magic-state distillation exponents in detail, decoherence-free subspaces, quantum thermodynamics. Dates and attributions marked "own" are from memory.
+Seven searches were run (snippets only). In revision, four arXiv abstract pages were read; no full paper was read, so theorem statements, assumptions and the leaves marked source S2, S5, S6 and S8 remain unchecked against the papers. Not covered: quantum cellular automata and classification of phases, tensor network contraction hardness, Bell-inequality device-independent protocols, Hamiltonian learning, magic-state distillation exponents in detail, decoherence-free subspaces, quantum thermodynamics. Dates and attributions marked "own" are from memory.

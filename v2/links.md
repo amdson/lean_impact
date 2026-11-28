@@ -482,3 +482,27 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 28 November 2026, on patch 2 as a whole: lower impact than earlier candidates but reasonable; mid-tier overall, worth including in a links list.
   - Gates: search: narrower than expected; one-bit memory classified, impossibility for simple two-dimensional rules
   - From: patch 2, 28 November 2026
+- **L-081** (maybe; proposed by coordinator, patch 3): Clay and ceramic printing without collapse, tangled paths or cracked drying
+  - Target (`T-P10`): Building with no scaffolding in an order where every stage stands, and the fewest reusable props when that is impossible. Uses the rigidity count (RP-304) and the pebble game (RP-074). Would serve robot-built trusses and vaults more than clay printing.
+  - Value leaf: `V-232`
+  - User's comment: 
+  - Gates: search: stable orders published for triangulated frames; minimum supports not found; half done
+  - From: patch 3 (wide patch trial), 28 November 2026
+- **L-082** (maybe; proposed by coordinator, patch 3): Certified sensor fusion and navigation that keeps a proved error bound when satellite navigation signal is lost
+  - Target (`T-P11`): A certified error bound for vehicles that navigate by ranging to each other when satellite navigation is lost. Uses RP-304.
+  - Value leaf: `V-086`
+  - User's comment: 
+  - Gates: search: structural theorem (fault detection iff redundantly rigid) published 2024; the quantitative bound is missing and may be undone work
+  - From: patch 3 (wide patch trial), 28 November 2026
+- **L-083** (maybe; proposed by coordinator, patch 3): Waveguide displays for glasses designed with guaranteed uniformity and efficiency
+  - Target (`T-P12`): The efficiency and uniformity a glasses waveguide can reach, as a proved frontier.
+  - Value leaf: `V-181`
+  - User's comment: 
+  - Gates: search: efficiency cap known, uniformity trade-off numerical only; optimisation already gets close
+  - From: patch 3 (wide patch trial), 28 November 2026
+- **L-084** (maybe; proposed by coordinator, patch 3): A quantum network protocol stack and scheduler for repeaters from different makers that share standards
+  - Target (`T-P13`): Repeater protocols written as one global script and split into per-device programs that cannot deadlock or hold a quantum bit too long. Uses RP-011.
+  - Value leaf: `V-355`
+  - User's comment: 
+  - Gates: search: first step published 2024; the leaf's own obstacle is standards between makers, which is coordination
+  - From: patch 3 (wide patch trial), 28 November 2026
