@@ -2612,3 +2612,43 @@ Generated from `values.csv`.
   - Obstacles: separation steps are specific to each product; modelling and experiment mixed; no obstacle statement about mathematics
   - Practice today: pilot-scale testing of each step
   - From: Hill (in source). Note: wants: fermentation product companies | math: none seen
+- **V-560. Control and computation with no electronics, built from flexing mechanical parts, for places where electronics die (the surface of Venus, inside reactors, deep wells, long-dormant safety interlocks)** (`ENG.mechanical.mechanism-and-machine-design`, Mechanism and machine design)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: tolerances, friction and loss of force build up with logic depth (a five-layer prototype for a Venus rover concept failed for this reason, per the patch worker's search); springs soften in heat
+  - Practice today: 
+  - From: prior (own)
+- **V-561. Shared freight hub networks that carry any shipper demand within a guaranteed delivery time without forecasting or central replanning** (`ECON.operations.facility-location-and-network-design`, Facility location and network design)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: shared-network proposals plan against forecast demand and depend on carriers sharing data; empty running; transfer time at hubs
+  - Practice today: 
+  - From: prior (own)
+- **V-562. Self-assembled or molecular-scale circuits that generate and distribute their own clock by local coupling, with no external clock or global wiring** (`CHEM.nano.molecular-programming-and-chemical-react`, Molecular programming and chemical reaction networks)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: chemical clocks work only in one well-mixed pot; distributed oscillators drift and keep phase defects; parts have few states, large speed spread and dead members
+  - Practice today: 
+  - From: prior (own)
+- **V-563. Analog co-processors that solve linear systems and convex problems at a fraction of digital energy, with convergence time and accuracy certified for every chip within tolerance** (`ENG.electronics.analog-and-mixed-signal-design`, Analog and mixed-signal design)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: component mismatch and noise change the intended iteration; designs are calibrated per chip; precision has historically lost to digital
+  - Practice today: 
+  - From: prior (own)
+- **V-564. Complete single-chip radio sensors with no external quartz crystal** (`ENG.comms.wireless-physical-layer-and-coding`, Wireless physical layer and coding)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: on-chip oscillators drift by up to 16,000 parts per million; handled today by calibration and compensation
+  - Practice today: 
+  - From: prior (own)
+- **V-565. Information-bearing polymers made in bulk by copying master templates with a designed, enzyme-free set of molecules that reads a template of any length, releases the copy and reuses the template** (`CHEM.nano.molecular-programming-and-chemical-react`, Molecular programming and chemical reaction networks)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: a good copy sticks to its template and never frees it; the accuracy of a released copy must be paid for wholly in fuel, and no mechanism does this for long templates (two-unit products only so far)
+  - Practice today: 
+  - From: prior (own)
+- **V-566. A superconducting qubit protected by its circuit layout, with error falling exponentially in circuit size and no measurement, decoder or per-element tuning** (`PHYS.quantum.quantum-hardware-and-control`, Quantum hardware and control)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: the known circuit loses protection when coils and capacitors are off nominal; the fully protected regime has no feasible gates
+  - Practice today: 
+  - From: prior (own)
+- **V-567. A quantum memory that holds its state with no active error correction** (`PHYS.quantum.quantum-error-correction-and-fault-toler`, Quantum error correction and fault tolerance)
+  - State: stalled. Model: designed. Worth: speculative
+  - Obstacles: the one claimed three-dimensional construction assumes exact many-body couplings; stability under perturbation and state preparation are open
+  - Practice today: 
+  - From: prior (own)

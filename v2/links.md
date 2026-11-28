@@ -548,3 +548,225 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: no search run; the survey read by the worker names the gap
   - From: patch 5 (wide patch seeded by a result type), 28 November 2026
+- **L-092** (maybe; proposed by patch worker B (Opus), patch 9): Control and computation with no electronics, built from flexing mechanical parts, for places where electronics die (the surface of Venus, inside reactors, deep wells, long-dormant safety interlocks)
+  - Target (`T-P18`): Mechanical logic from unreliable flexures with a proved error rate: gates with proved noise margins and fan-out, and a compiler from circuits to flexure networks with explicit overhead and error bound. Von Neumann's unreliable-parts question asked of mechanisms; kin of L-002.
+  - Value leaf: `V-560`
+  - User's comment: 
+  - Gates: search: mechanical logic gates exist (printed flexure gates; the Venus rover concept); nothing found on fault tolerance, restoring gain or depth limits | worker's rating: high; bottom-up hardware, failure inside the model, same kind of object as L-002
+  - From: patch 9 (P9-A), 28 November 2026
+- **L-093** (maybe; proposed by patch worker B (Opus), patch 9): Automatically designed materials and structures with extreme or targeted properties, with printability built in
+  - Target (`T-P19`): A compiler from a finite-state machine to a material of bistable elements that follows it under fabrication scatter, with a proved margin and element count.
+  - Value leaf: `V-230`
+  - User's comment: 
+  - Gates: search: a 2024 paper shows such materials behave as finite-state machines; no general compiler and no margin found | worker's rating: mid-high; new object in a designed system, but the field moves fast
+  - From: patch 9 (P9-B), 28 November 2026
+- **L-094** (maybe; proposed by patch worker B (Opus), patch 9): Morphing wings and shape-changing surfaces that are guaranteed fatigue-safe and certifiable
+  - Target (`T-P20`): A morphing wing driven by one actuator through a prescribed family of best shapes: an exact count and complete synthesis algorithm, with the fewest links for a given accuracy.
+  - Value leaf: `V-078`
+  - User's comment: 
+  - Gates: search: mostly existing engineering (up to eight profiles by optimisation, 2008 to 2012); no count or completeness result | worker's rating: low; close to a guarantee on something already shown in wind tunnels
+  - From: patch 9 (P9-C), 28 November 2026
+- **L-095** (maybe; proposed by patch worker B (Opus), patch 9): Machines made of one flexing piece (no hinges, bearings or lubricant) that are proved to last a stated number of cycles
+  - Target (`T-P21`): Either a theorem that any planar motion can be made by one flexing piece within a strain limit at a stated size, or a proof that it cannot.
+  - Value leaf: `V-431`
+  - User's comment: 
+  - Gates: search: only standard scaling rules found; no fundamental bound | worker's rating: low; may be routine beam theory once posed
+  - From: patch 9 (P9-D), 28 November 2026
+- **L-096** (maybe; proposed by patch worker B (Opus), patch 10): Architected lattices whose strength and stiffness are guaranteed for any manufacturing defect up to a stated size, so they can be certified without testing every part
+  - Target (`T-P22`): Stress at chosen points of a scanned printed part or a lattice of millions of struts, computed with no mesh and with a confidence interval, and a certified upper bound on peak stress. Also serves V-143 and V-227.
+  - Value leaf: `V-020`
+  - User's comment: 
+  - Gates: search: walk-on-spheres methods exist for heat-type problems with several boundary types (2023, 2024); no elasticity estimator found; older random-walk work on elasticity (from the worker's memory, unchecked) is the main risk; the peak-stress half was not searched | worker's rating: mid-high; a new object that sidesteps meshing, but voxel meshes of scans already work at a cost
+  - From: patch 10 (P10-A and P10-B), 28 November 2026
+- **L-097** (maybe; proposed by patch worker B (Opus), patch 10): Whole buildings designed as assemblies of components with standard interfaces and checked end to end by software before construction, as chips have been since the 1980s
+  - Target (`T-P23`): A physical answer (heat loss, stiffness) defined and computable for building or product models as drawn, holes and overlaps included, with no geometry repair.
+  - Value leaf: `V-269`
+  - User's comment: 
+  - Gates: search: not searched | worker's rating: low; in building models the obstacles are mostly missing data and adoption
+  - From: patch 10 (P10-C), 28 November 2026
+- **L-098** (maybe; proposed by patch worker B (Opus), patch 11): Gas-turbine and furnace burners that run on hydrogen or any fuel mix with no damaging pressure oscillations, by design from the first prototype
+  - Target (`T-P24`): A burner certified at its own ports, so any combustor built from certified burners cannot oscillate. The structure of L-005 carried to gas turbines. Also serves V-438.
+  - Value leaf: `V-427`
+  - User's comment: 
+  - Gates: search: the port idea is known and called ultra-conservative; no plug-in rule or design that passes it found | worker's rating: mid-high; re-homes a strong-graded structure; hydrogen flame response is partly laboratory work and a linear certificate covers only onset
+  - From: patch 11 (P11-A), 28 November 2026
+- **L-099** (maybe; proposed by patch worker B (Opus), patch 11): Passive dampers for combustors that cover a broad band of frequencies with no tuning, so fuel changes do not bring back oscillations
+  - Target (`RP-626`): A damper that reaches the causal limit of absorption against size: graded resonator arrays proved to reach it within a constant factor over any band, including a version inside a flow path.
+  - Value leaf: `V-438`
+  - User's comment: 
+  - Gates: search: the bound is used as a benchmark and optimisation approaches it; no proved construction; nothing on combustors | worker's rating: mid-low; optimisation probably gets most of the benefit
+  - From: patch 11 (P11-B), 28 November 2026
+- **L-100** (maybe; proposed by patch worker B (Opus), patch 11): Heating and cooling control for large buildings that saves 15 to 25 percent of energy and costs little engineering to install
+  - Target (`T-P25`): Commissioning-free building heating and cooling controls whose stability follows from per-device checks. Also serves V-155.
+  - Value leaf: `V-270`
+  - User's comment: 
+  - Gates: search: hunting from loop coupling is documented and cascaded control removes it in simulation; no any-building condition found | worker's rating: low; heuristics already get most of the benefit
+  - From: patch 11 (P11-C), 28 November 2026
+- **L-101** (maybe; proposed by patch worker C (Opus), patch 12): Multistep synthesis in one continuous line, assembled from reactors, separators and pumps that are checked on paper to fit together
+  - Target (`T-P26`): A universal plumbing fabric for chemistry: one fixed valve network realises any flowsheet up to a stated size and runs several at once without cross-contamination. A telephone-exchange (Clos) construction for fluids. Also serves V-100, V-099, V-091.
+  - Value leaf: `V-207`
+  - User's comment: 
+  - Gates: search: chip-scale valve arrays, contamination-free routing by integer programming and robot-reconfigured flow synthesis exist; no any-route guarantee or lower bound found | worker's rating: mid-high; new object for a stalled capability, but chemical compatibility between steps may be the binding obstacle
+  - From: patch 12 (S1), 28 November 2026
+- **L-102** (maybe; proposed by patch worker C (Opus), patch 12): Shared freight hub networks that carry any shipper demand within a guaranteed delivery time without forecasting or central replanning
+  - Target (`T-P27`): A freight network that carries any demand without planning it: fixed rotating timetables plus a two-hop rule. Carries RP-462 to freight.
+  - Value leaf: `V-561`
+  - User's comment: 
+  - Gates: search: shared freight network work covers dynamic routing and pricing; no demand-oblivious schedule found | worker's rating: low-mid; fixed line-haul networks exist and the real obstacle is coordination between carriers
+  - From: patch 12 (S2), 28 November 2026
+- **L-103** (maybe; proposed by patch worker C (Opus), patch 12): Buildings, data centres and ships that run on a direct-current bus with safe, standard protection and no alternating-current conversion stages
+  - Target (`T-P28`): Power switching fabrics for direct-current buildings and ships: fewest switches so that any k faults leave every load fed.
+  - Value leaf: `V-304`
+  - User's comment: 
+  - Gates: search: reconfiguration is done case by case; no minimum-switch theorem found | worker's rating: low; close to classical network design, and the source names standards and converter cost
+  - From: patch 12 (S3), 28 November 2026
+- **L-104** (maybe; proposed by patch worker C (Opus), patch 13): Self-assembled or molecular-scale circuits that generate and distribute their own clock by local coupling, with no external clock or global wiring
+  - Target (`T-P29`): A clock for hardware built from the bottom up: a local synchronisation rule with proved neighbour skew, recovery from any state and fault tolerance; or a proof that a class of local rules cannot remove phase defects. Builds on RP-049 and RP-048; sits beside L-001 and L-002; clockless design (L-042) is the competitor.
+  - Value leaf: `V-562`
+  - User's comment: 
+  - Gates: search: single-pot chemical and DNA clocks exist; no self-stabilising spatial clock with a skew guarantee found | worker's rating: high; the missing piece beside L-001 and L-002 for self-assembled hardware; the molecular version is laboratory-limited
+  - From: patch 13 (G1), 28 November 2026
+- **L-105** (maybe; proposed by patch worker C (Opus), patch 13): Several Wi-Fi access points acting together as one large antenna in ordinary homes and offices (joint transmission, coordinated beamforming)
+  - Target (`T-P30`): Wi-Fi access points and distributed antennas that beam jointly with a synchronisation guarantee independent of network size. Shares its mathematics (error growth over a noisy local measurement network) with L-088.
+  - Value leaf: `V-245`
+  - User's comment: 
+  - Gates: search: over-the-air synchronisation is an active line; no local size-independent bound mentioned | worker's rating: mid; a guarantee for a partly working system
+  - From: patch 13 (G2), 28 November 2026
+- **L-106** (maybe; proposed by patch worker C (Opus), patch 13): Train timetables that stay conflict-free under realistic delays, and trains running at braking-distance spacing
+  - Target (`T-P31`): Trains and vehicle strings at braking-distance spacing with a guarantee on the gap to the next vehicle, not the whole string.
+  - Value leaf: `V-390`
+  - User's comment: 
+  - Gates: search: no source draws the analogy with clock synchronisation; instability under delay is confirmed | worker's rating: low-mid; mature field, and the source puts the obstacle in signalling deployment
+  - From: patch 13 (G3), 28 November 2026
+- **L-107** (maybe; proposed by patch worker C (Opus), patch 14): Analog co-processors that solve linear systems and convex problems at a fraction of digital energy, with convergence time and accuracy certified for every chip within tolerance
+  - Target (`T-P32`): Analog solver circuits whose dynamics is an optimisation algorithm designed against the worst case over component tolerances; yields the price of each extra bit of component precision.
+  - Value leaf: `V-563`
+  - User's comment: 
+  - Gates: search: weakly checked: the one search was poorly aimed; nothing combining mismatch with worst-case algorithm design found | worker's rating: mid-high; a new hardware object, but device noise could put it outside the designed model
+  - From: patch 14 (W1), 28 November 2026
+- **L-108** (maybe; proposed by patch worker C (Opus), patch 14): Millions of home batteries, heaters and vehicle chargers coordinated as one power plant, with provable feeder limits and market rules that remain honest
+  - Target (`T-P33`): The fastest coordination algorithm for millions of home devices, provably correct under message delay.
+  - Value leaf: `V-161`
+  - User's comment: 
+  - Gates: search: worst-case analysis of decentralised and asynchronous methods exists (2022 to 2026); none designs a method by search or gives a lower bound | worker's rating: low-mid; the source names protocol, authority and customer willingness, not convergence speed
+  - From: patch 14 (W2), 28 November 2026
+- **L-109** (maybe; proposed by patch worker C (Opus), patch 14): Coupling independently written physics codes (fluid, structure, chemistry, radiation) at supercomputer scale with a stability and accuracy guarantee for the coupled scheme
+  - Target (`T-P34`): Coupling schemes for independently written simulation codes with relaxation schedules found by worst-case search. Near L-057.
+  - Value leaf: `V-255`
+  - User's comment: 
+  - Gates: search: parameters come from one-dimensional analysis and heuristics; worst-case design not applied | worker's rating: low; existing coupling methods already work in practice
+  - From: patch 14 (W3), 28 November 2026
+- **L-110** (maybe; proposed by patch worker A (Opus), patch 6): Microfluidic circuits compiled automatically from an assay protocol, with timing and mixing guaranteed
+  - Target (`T-P35`): Passive microfluidic chips sequenced correctly whatever the flow rates: the theory of clockless circuits carried to liquids in channels, with area and dead-volume bounds and the smallest timing assumption where one is unavoidable. Also fits V-265.
+  - Value leaf: `V-266`
+  - User's comment: 
+  - Gates: search: capillary circuits with retention and trigger valves exist, sequenced by designed pressures; no robustness analysis, compiler or characterisation found | worker's rating: high; designed system, fails inside its model, target is a new object, and the note says programmability is the gap
+  - From: patch 6 (A1), 28 November 2026
+- **L-111** (maybe; proposed by patch worker A (Opus), patch 6): Digital logic on flexible or printed substrates that works at useful gate counts despite defect rates that kill most conventional chips
+  - Target (`T-P36`): Printed logic that works despite a hundredfold spread in transistor speed, combined with the defect yield of L-013.
+  - Value leaf: `V-133`
+  - User's comment: 
+  - Gates: search: clockless logic has been argued for high-variability devices; no delay-insensitive printed circuits found | worker's rating: mid; printed electronics is a small market and timing may not be its main limit
+  - From: patch 6 (A2), 28 November 2026
+- **L-112** (maybe; proposed by patch worker A (Opus), patch 6): Chips with no agreed programming model (neuromorphic spiking chips) that can be programmed with a stated, checkable meaning of the program, so applications move between chips
+  - Target (`T-P37`): Spiking-chip programs whose meaning does not depend on exact spike times, so programs carry between chips.
+  - Value leaf: `V-283`
+  - User's comment: 
+  - Gates: search: an algebra of spike-time computation exists; no robustness characterisation or compiler found | worker's rating: mid-low; adoption risk is high
+  - From: patch 6 (A3), 28 November 2026
+- **L-113** (maybe; proposed by patch worker A (Opus), patch 7): Cell lineages from microscope movies with an error bar on every link, so a biologist knows which parts need checking
+  - Target (`T-P38`): A molecular recorder in cells that writes an ordered event history, designed as a code. Also fits V-540.
+  - Value leaf: `V-543`
+  - User's comment: 
+  - Gates: search: information theory exists for recorders with independent edit sites; no coding treatment of ordered recorders found | worker's rating: mid-low; laboratory editing biology limits it
+  - From: patch 7 (B1), 28 November 2026
+- **L-114** (maybe; proposed by patch worker A (Opus), patch 7): Complete single-chip radio sensors with no external quartz crystal
+  - Target (`RP-184`): Radios with no quartz crystal, made to work by codes for a drifting clock, with a low-power decoder and no frequency calibration.
+  - Value leaf: `V-564`
+  - User's comment: 
+  - Gates: search: largely covered: theory published in 2018 and calibration already brings drift to about 10 parts per million | worker's rating: low; heuristics already get most of the benefit
+  - From: patch 7 (B2), 28 November 2026
+- **L-115** (maybe; proposed by patch worker A (Opus), patch 8): Brain and body MRI scanners that work in a normal room, with no shielding, using a light low-field magnet, with image quality good enough to replace a hospital scanner for common questions
+  - Target (`T-P39`): An MRI magnet whose uneven field does the imaging, designed for provably stable recovery everywhere, removing the central blurring of the existing prototype with no gradient coils.
+  - Value leaf: `V-479`
+  - User's comment: 
+  - Gates: search: the scanner exists; it was designed for field strength and volume, not conditioning, and a thesis names central blurring as a magnet-design fix still to come | worker's rating: high; designed system, new design method, failure named in the source
+  - From: patch 8 (C1), 28 November 2026
+- **L-116** (maybe; proposed by patch worker A (Opus), patch 8): CT scans at a small fraction of the present radiation dose, using few views or low photon counts, with reconstructions that provably contain no invented structures
+  - Target (`T-P40`): CT with no rotating gantry: fixed X-ray sources placed to guarantee complete data and stable reconstruction.
+  - Value leaf: `V-480`
+  - User's comment: 
+  - Gates: search: stationary-source prototypes and simulations reporting near-complete coverage exist; no placement comes with a guarantee | worker's rating: mid; source brightness may be the real limit and classical completeness conditions may settle much of it
+  - From: patch 8 (C2), 28 November 2026
+- **L-117** (maybe; proposed by patch worker A (Opus), patch 8): Ultrasound scans of the breast that give a full 3D speed-of-sound picture, as a cheap, radiation-free screening scan
+  - Target (`RP-548`): A wearable 3D ultrasound patch with element positions from a sparse-array design: for a given channel count, an arrangement with proved side-lobe level and resolution within a stated factor of a lower bound.
+  - Value leaf: `V-481`
+  - User's comment: 
+  - Gates: search: mostly done in practice: sparse-array designs and optimised layouts exist | worker's rating: low; existing constructions and heuristics get most of the benefit
+  - From: patch 8 (C3), 28 November 2026
+- **L-118** (maybe; proposed by patch worker D (Fable), patch 15): Information-bearing polymers made in bulk by copying master templates with a designed, enzyme-free set of molecules that reads a template of any length, releases the copy and reuses the template
+  - Target (`T-P41`): A man-made molecular copier with a proved error rate per position; or a proof that the stated primitives cannot do it, naming the missing primitive. V-046 is the nearest existing value.
+  - Value leaf: `V-565`
+  - User's comment: 
+  - Gates: search: cost-of-copying theory exists (2017 to 2022) and enzyme-free copying of two-unit products is shown; no arbitrary-length construction with a proved error rate found | worker's rating: high; new bottom-up object in a designed chemistry where the stop is a missing mechanism; risk is the owner's experiment-bottlenecked grade on L-003
+  - From: patch 15 (A1), 28 November 2026
+- **L-119** (maybe; proposed by patch worker D (Fable), patch 15): Programmable multi-step self-assembly of colloidal or DNA-coated particles into prescribed finite structures with provable yield
+  - Target (`T-P42`): Staged assembly with no robot: a one-pot chemical sequencer, with a separation or equivalence against container staging. Close kin of L-085.
+  - Value leaf: `V-051`
+  - User's comment: 
+  - Gates: search: timer circuits and programmed sequential release exist in the laboratory; no formal theory of staging without mixing found | worker's rating: mid; removes the robot from L-085 but may read as similar to prior ideas
+  - From: patch 15 (A2), 28 November 2026
+- **L-120** (maybe; proposed by patch worker D (Fable), patch 15): Molecular switches and motors in solution that talk to each other and move in step, turning many small motions into a chemical gradient
+  - Target (`T-P43`): A molecular clock that meets the precision bound, to run molecular machines in step.
+  - Value leaf: `V-530`
+  - User's comment: 
+  - Gates: search: bounds established; real oscillators are an order of magnitude or more below; no designed clock meeting the bound found | worker's rating: mid; a component, and the ideal cycle is known in idealised form
+  - From: patch 15 (A3), 28 November 2026
+- **L-121** (maybe; proposed by patch worker D (Fable), patch 15): Molecular motors and walkers that follow a designed cycle without stalling, so they can carry cargo over a long track
+  - Target (`RP-393`): A walker whose run length grows exponentially with fuel per step: fall-off probability per step at most e for fuel of order log(1/e), on an intact track, with the matching lower bound.
+  - Value leaf: `V-040`
+  - User's comment: 
+  - Gates: search: no processivity theory for designed walkers found; experiments reach a few tens of steps | worker's rating: low; small worth and probably laboratory work
+  - From: patch 15 (A4), 28 November 2026
+- **L-122** (maybe; proposed by patch worker D (Fable), patch 16): Large crystals and devices built from many different self-assembling parts with high yield, by designing the assembly pathway rather than the bonds
+  - Target (`T-P44`): A man-made chaperone: one target-independent, fuel-driven repair rule that removes kinetic traps. Repair instead of prevention; also fits V-051 and V-522.
+  - Value leaf: `V-189`
+  - User's comment: 
+  - Gates: search: experiments on fuel-driven disassembly and re-formation of DNA tubes exist; no theory of a target-independent repair rule found (protein-chaperone modelling not searched) | worker's rating: high; a class of answer none of the existing assembly links uses; risk is that it reduces to weakening bonds
+  - From: patch 16 (B1), 28 November 2026
+- **L-123** (maybe; proposed by patch worker D (Fable), patch 16): Block copolymer directed self-assembly with a guide pattern that provably yields defect-free lines and holes at chip scale
+  - Target (`RP-410`): Guide patterns for block-copolymer lines under which no long-lived defect exists: every defect pair has a cancelling path below a stated barrier, and the largest multiplication factor for which this holds. Also V-032.
+  - Value leaf: `V-048`
+  - User's comment: 
+  - Gates: search: barrier calculations for particular defects exist; no guide-design rule excluding long-lived defects found | worker's rating: mid; the polymer model is partly fitted and the method stalled partly for outside reasons
+  - From: patch 16 (B2), 28 November 2026
+- **L-124** (maybe; proposed by patch worker D (Fable), patch 16): Protein building blocks that self-assemble into large specified structures with a proved low error rate
+  - Target (`T-P45`): Structures that stop growing at a chosen size from the fewest part types.
+  - Value leaf: `V-522`
+  - User's comment: 
+  - Gates: search: largely existing work; a recent paper reports an economical limit for tubes | worker's rating: low; mostly done
+  - From: patch 16 (B3), 28 November 2026
+- **L-125** (maybe; proposed by patch worker D (Fable), patch 16): A self-reproducing synthetic cell built from parts, whose life cycle is specified before it is built
+  - Target (`T-P46`): A minimal self-reproducing chemical system with proved synchrony of copying, growth and division.
+  - Value leaf: `V-550`
+  - User's comment: 
+  - Gates: search: half done: conditions for steady growth independent of kinetics published 2015; synchrony shown only in simulation | worker's rating: low; the sources blame experiments
+  - From: patch 16 (B4), 28 November 2026
+- **L-126** (maybe; proposed by patch worker D (Fable), patch 17): A superconducting qubit protected by its circuit layout, with error falling exponentially in circuit size and no measurement, decoder or per-element tuning
+  - Target (`T-P47`): A superconducting circuit whose protection grows with size despite component spread.
+  - Value leaf: `V-566`
+  - User's comment: 
+  - Gates: search: disorder analyses of one circuit and a partial realisation exist; no scaling or robustness theorem found | worker's rating: mid; an unasked question in a designed model, but coil fabrication may put the failure outside the model
+  - From: patch 17 (C1), 28 November 2026
+- **L-127** (maybe; proposed by patch worker D (Fable), patch 17): Spin qubits in silicon that behave the same from device to device with no per-device tuning
+  - Target (`T-P48`): A quantum computer with no wire to any single qubit, tolerant of frozen differences between qubits. Also V-354.
+  - Value leaf: `V-331`
+  - User's comment: 
+  - Gates: search: partly done: a 2007 threshold for global control without spread and 2025 numerical pulse designs that tolerate spread; no theorem combining them | worker's rating: mid; may be a combination of known pieces
+  - From: patch 17 (C2), 28 November 2026
+- **L-128** (maybe; proposed by patch worker D (Fable), patch 17): A quantum memory that holds its state with no active error correction
+  - Target (`T-P49`): A self-keeping quantum memory that survives imperfect couplings and uses only two-body terms.
+  - Value leaf: `V-567`
+  - User's comment: 
+  - Gates: search: existence claimed in May 2026 (unreviewed preprint, news summaries only); perturbation stability listed as open | worker's rating: low; a famous crowded problem far from any device
+  - From: patch 17 (C3), 28 November 2026

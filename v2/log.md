@@ -36,3 +36,10 @@ One line per session, appended.
 - **Patch 4** (`patches/patch_04_assembly_theory.md`): new CHEM.nano result note against the value tree; links L-085 to L-087.
 - **Patch 5** (`patches/patch_05_local_rule_seed.md`): wide patch seeded by one result type against ten values chosen by title and read in full; links L-088 to L-091.
 - **LIFE notes imported (28 November 2026).** The biology worker finished its reading step; 40 value leaves from the three LIFE notes loaded. All 24 notes of pass 3 are now in the tree.
+
+## 28 November 2026: patch swarm (patches 6 to 17)
+
+- Four patch workers at the owner's request: three on Opus (A: codes, signals and measurement against medicine and electronics; B: geometry and mechanisms against structures and machines; C: protocols and scheduling against data, operations and power) and one on Fable (D: assembly, soft matter and quantum against nanoscience and biology). Each ran three seeded wide patches, about seven minutes of run time each, 38 searches in total, summaries only; no page was opened by any of them.
+- Twelve patch files, `patches/patch_06_*` to `patch_17_*`. 37 candidates added by the coordinator as links L-092 to L-128 (two of worker B's merged into one), with 32 new result leaves (T-P18 to T-P49) and 8 new value leaves (V-560 to V-567). All graded maybe as proposals; each worker's own rating (high, mid, low) is in the link's `gates` field.
+- Rated high by their workers: L-092 mechanical logic from unreliable flexures; L-104 a local clock for bottom-up hardware; L-110 passive microfluidic chips correct whatever the flow rates; L-115 an MRI magnet designed for stable recovery; L-118 a molecular copier with a proved error rate; L-122 a fuel-driven repair rule that removes kinetic traps.
+- RP-650 (self-correcting quantum memory) changed from open to partial on a worker's report of an unreviewed 2026 preprint.
