@@ -25,6 +25,19 @@ CHEM.analytical.chemical-sensors,Screening and relaxation theory with V-969: rea
 CHEM.analytical.chemical-sensors,Structural identifiability by differential algebra with V-535: a design rule that pins down model parameters before the experiment
 CHEM.analytical.chemical-sensors,Proofreading specificity with V-607: a driven receptor mechanism for low leak in strand-displacement circuits
 CHEM.analytical.chemical-sensors,Staggered-affinity array capacity with V-035: molecular classifiers that read many concentrations with a stated error bound
+CHEM.analytical.chemometrics-and-calibration,Net analyte signal with V-574: whether an array can identify gas components under changing humidity depends on the net signal of each component.
+CHEM.analytical.chemometrics-and-calibration,Drift removal by projection with V-574: exact condition under which ageing and humidity drift can be removed without losing the analyte.
+CHEM.analytical.chemometrics-and-calibration,Drift removal by projection with V-134: cancelling drift without per-device calibration in sensors that share a drift subspace.
+CHEM.analytical.chemometrics-and-calibration,Standards needed for calibration transfer with V-570: models that transfer between instruments without recalibration; count of standards and first-order shift invariance.
+CHEM.analytical.chemometrics-and-calibration,Transfer from pellets to rocks and standard-free transfer with V-570: the open guarantee.
+CHEM.analytical.chemometrics-and-calibration,Nonnegative matrix factorisation is hard in general but easy with pure variables with V-569: resolving mixtures in spectra; separable algorithms for mass spectra of components.
+CHEM.analytical.chemometrics-and-calibration,Resolution of spectra without pure variables has no guarantee with V-568: structure from spectra needs resolution of mixtures with overlap.
+CHEM.analytical.chemometrics-and-calibration,What cross-validation estimates with V-488: a model that knows when it does not know needs intervals for the error of the fitted model.
+CHEM.analytical.chemometrics-and-calibration,No exact prediction interval for partial least squares with V-320: tracking blood pressure from signals needs honest intervals under drift.
+CHEM.analytical.chemometrics-and-calibration,Optimal singular-value truncation with V-114: recovery of low-rank structure with guarantees from noisy measurements; the spectrum case lacks the noise model.
+CHEM.analytical.chemometrics-and-calibration,"Isotope dilution is calibration-free with V-570: a path that needs no transfer, at the cost of a labelled spike."
+CHEM.analytical.chemometrics-and-calibration,Rotational ambiguity of curve resolution with V-569: bounds on error when decomposing mixed spectra.
+CHEM.analytical.chemometrics-and-calibration,Detection threshold for weak components with V-568: trace components in complex samples are below the spectral detection threshold unless many mixtures are measured.
 CHEM.analytical.chromatography-and-separations,Minimum work of separation and the isomer process open problem with V-088: a separation system with provably minimal energy
 CHEM.analytical.chromatography-and-separations,Fenske and minimum-work ceilings with V-098: heat integration and utility networks proved optimal
 CHEM.analytical.chromatography-and-separations,Directional locking theory and the beyond-dilute open problem with V-027: separators whose pore network or obstacle geometry is designed from a specification
@@ -148,6 +161,22 @@ CHEM.materials.ceramics-and-glasses,Onset of fast dissolution of waste glass wit
 CHEM.materials.ceramics-and-glasses,Regular-solution threshold for entropy-stabilised oxides with V-1255: certificate of single-phase stability.
 CHEM.materials.ceramics-and-glasses,"Nucleation and glass stability with V-1256 and V-1242 (bulk metallic glass, from the alloys note): glass-forming ability as a computed bound."
 CHEM.materials.ceramics-and-glasses,"Rigorous glassy dynamics (East model) with V-333: a rigorously analysed slow-dynamics model for disordered magnet-like problems; transfer is of method, not result."
+CHEM.materials.composites-and-structural-materials,Local load sharing bundles with V-023: a proved strength lower bound with defects needs a limit theorem beyond equal load sharing.
+CHEM.materials.composites-and-structural-materials,Avalanches in the equal-load-sharing bundle with V-024: acoustic emission and damage progression as a certification measurement.
+CHEM.materials.composites-and-structural-materials,Stacking-sequence design is bi-level and its second level is open with V-025: a certificate of global optimality for ply design.
+CHEM.materials.composites-and-structural-materials,No accepted multiaxial failure criterion with V-024 and V-401: certification by analysis needs a validated failure law.
+CHEM.materials.composites-and-structural-materials,No first-principles fatigue life with V-1272: the leaf is the capability.
+CHEM.materials.composites-and-structural-materials,Cure-induced deformation with V-1267 and V-1268: locked-in stress and first-cure tolerance.
+CHEM.materials.composites-and-structural-materials,Permeability of fibre beds with V-1271: void-bounded cure schedules from flow and gas transport.
+CHEM.materials.composites-and-structural-materials,Bonded joint load plateau and the invisible weak bond with V-1264 and V-1265: the nondestructive identification question and the crack-arrest geometry.
+CHEM.materials.composites-and-structural-materials,Stiffness limits of isotropic lattices with V-021 and V-031: lattices at the bound and the finite-size guarantee.
+CHEM.materials.composites-and-structural-materials,Maxwell-Calladine count for trusses with V-020: defect-robust lattices from states of self-stress.
+CHEM.materials.composites-and-structural-materials,Steered-fibre coverage with V-1023: the leaf is the capability.
+CHEM.materials.composites-and-structural-materials,Tension-shear chain of staggered platelets with V-1270: nacre-like structural material at part scale.
+CHEM.materials.composites-and-structural-materials,Shear lag along a fibre with V-1263: load transfer between nanotubes in a fibre.
+CHEM.materials.composites-and-structural-materials,Percolation thresholds for conductive composites with V-1263: filler network design.
+CHEM.materials.composites-and-structural-materials,Kink-band compressive strength with V-023: knockdown from fibre waviness is the missing statistical piece.
+CHEM.materials.composites-and-structural-materials,Multiple matrix cracking in ceramic matrix composites with V-1259: damage-tolerant ceramic hot structure.
 CHEM.materials.crystal-structure-prediction,"Integer programming on a grid, with the grid-to-continuum transfer bound, with V-005: a certificate that no more stable form was missed, for a stated energy model and cell."
 CHEM.materials.crystal-structure-prediction,Hardness of the removal problem and open full-hardness question with V-005 and V-028: tells how much any prediction-then-synthesis rule can promise on the search side.
 CHEM.materials.crystal-structure-prediction,"Universal optimality of E8, Leech, hexagonal lattices with V-037 and V-342: photonic and structured crystals designed as minimisers of a family of potentials, with a proof of which arrangement is best for all widths at once."
@@ -266,6 +295,18 @@ CHEM.nano.nanofabrication-beyond-lithography,Stochastic printing limit with V-19
 CHEM.nano.nanofabrication-beyond-lithography,Stochastic printing limit with V-009: patterns below lithography reach need a failure-rate limit to compare against tile assembly.
 CHEM.nano.nanofabrication-beyond-lithography,Resolution at speed (3D parallelism) with V-342: three-dimensional photonic crystals made at wafer scale.
 CHEM.nano.nanofabrication-beyond-lithography,Selectivity window with V-189: pathway-designed large devices from sequential selective steps.
+CHEM.nano.nanoparticle-synthesis,Exact transport solution and the feed-profile control problem with V-039: narrowing guarantee for nanoparticle recipes is exactly a control law for monomer supply
+CHEM.nano.nanoparticle-synthesis,"Reaction control bound (open) with V-039: composed bound joining burst nucleation, focusing and mixing"
+CHEM.nano.nanoparticle-synthesis,Small-particle chemical potential (open input) with V-039: predicting size and shape distribution without fitting
+CHEM.nano.nanoparticle-synthesis,Homometric structures with V-212: identification of what was made from a scattering pattern is limited by non-identifiability
+CHEM.nano.nanoparticle-synthesis,Homometric structures with V-580: honest error rates require knowing when patterns cannot distinguish structures
+CHEM.nano.nanoparticle-synthesis,Structure-targeted synthesis loop with V-578: a recipe that works in another laboratory needs a convergence and identifiability guarantee
+CHEM.nano.nanoparticle-synthesis,Taylor-Aris dispersion with V-205: flow reactors for solids and the residence-time requirement
+CHEM.nano.nanoparticle-synthesis,Scale-up invariance with V-207: a continuous line assembled from reactors checked on paper needs size-distribution invariance across scale
+CHEM.nano.nanoparticle-synthesis,Bayesian optimisation regret with V-211: autonomous laboratory choosing precursors and heating schedules needs sample-complexity bounds for categorical choices
+CHEM.nano.nanoparticle-synthesis,Lennard-Jones cluster certificate with V-005: the guarantee-of-no-missed-structure problem in crystal structure prediction is the large-cluster version
+CHEM.nano.nanoparticle-synthesis,Brus linewidth budget with V-039: the narrow-distribution target is set by an emission linewidth
+CHEM.nano.nanoparticle-synthesis,LSW family selection with V-012: designed particle ensembles that must not coarsen need the selection of the scaled solution
 CHEM.nano.programmable-colloids-and-patchy-particl,"Economical species count for tubules with V-522: protein or origami building blocks assembling into large specified structures with a stated yield, via a component count."
 CHEM.nano.programmable-colloids-and-patchy-particl,Economical species count with V-051: programmable assembly into prescribed finite structures with provable yield.
 CHEM.nano.programmable-colloids-and-patchy-particl,Multifarious capacity and certificate with V-360: one stock mixture from which any of many stored structures grows when its seed is added.
@@ -294,6 +335,17 @@ CHEM.nano,Motor efficiency bound with V-040: motors following a designed cycle w
 CHEM.nano,Magic angle results with V-326: prediction from structure (loosely; flat bands to superconductivity).
 CHEM.nano,Wulff and size-distribution leaves with V-039: nanoparticle recipes with guaranteed narrow distribution.
 CHEM.nano,Cheapest-route hypergraph result with V-028: deciding which predicted materials can be made.
+CHEM.nano.two-dimensional-materials,"Exact flatness beyond the chiral limit with V-326: structural lesson that exact flat bands can be engineered, relevant to superconducting transition-temperature predictors from structure"
+CHEM.nano.two-dimensional-materials,Flat-band superfluid weight bound with V-326: a design bound relating band geometry to transition temperature
+CHEM.nano.two-dimensional-materials,Topological flat-band obstruction with V-323: computer-designed devices whose intended topological state is the only state
+CHEM.nano.two-dimensional-materials,Exact flat-band classification with V-325: flat-band and Hubbard-model exactly solvable limits for simulation benchmarks
+CHEM.nano.two-dimensional-materials,Symmetry rule for unidirectional epitaxy with V-578: transferable growth recipes from a symmetry argument
+CHEM.nano.two-dimensional-materials,Synthesizability criterion (open) with V-028: a rule deciding which predicted materials can be made
+CHEM.nano.two-dimensional-materials,Single-crystal multilayer growth with V-189: crystals from many parts by designing the assembly pathway
+CHEM.nano.two-dimensional-materials,Transfer cleanliness guarantee with V-430: superlubricity at engineering size needs interface cleanliness at area
+CHEM.nano.two-dimensional-materials,Landauer contact bound with V-186: yield and logic from 2D or tube transistors needs the contact floor
+CHEM.nano.two-dimensional-materials,Mermin-Wagner and rippling with V-430: stability of flat layers and superlubric contacts
+CHEM.nano.two-dimensional-materials,Mullins-Sekerka with V-039: growth-front instability criteria are the same tool as size and shape control of nanoparticles
 CHEM.physical.computational-spectroscopy,Open error bound for computed NMR with V-203: spectra of large flexible molecules in solution that match experiment without fitting need conformer and solvent averaging with a stated error.
 CHEM.physical.computational-spectroscopy,Quantum simulation of NMR and sample-based diagonalisation with V-350: a chemistry calculation on a quantum computer with an agreed resource count; NMR spin systems are the smallest realistic test.
 CHEM.physical.computational-spectroscopy,Ground-state overlap open problem with V-350: resource counts are disputed because the overlap scaling is unknown.
@@ -410,6 +462,17 @@ CHEM.soft.polymer-physics-and-rheology,Sticky Rouse and vitrimer theory with V-5
 CHEM.soft.polymer-physics-and-rheology,Ring-polymer threading invariant with V-054: defect-line topology in liquid crystals needs the same entanglement-without-linking-number tool
 CHEM.soft.polymer-physics-and-rheology,Phantom network modulus with V-055: stiffness-from-structure rule for gels
 CHEM.soft.polymer-physics-and-rheology,Coil-stretch transition with V-089: polymer-containing flow models with controlled error
+CHEM.soft.polymer-recycling-and-degradation,Depolymerisation observability with V-056: the proof that the initial size distribution can be estimated from measured mass loss supports verification of clean depolymerisation retaining properties
+CHEM.soft.polymer-recycling-and-degradation,Surface-versus-bulk erosion criterion with V-059: the criterion is the first design equation for degradation lifetimes to a specified curve
+CHEM.soft.polymer-recycling-and-degradation,Autocatalytic hydrolysis model with V-059: lifetime curve of thick compostable parts depends on acid escape
+CHEM.soft.polymer-recycling-and-degradation,Ceiling-temperature window with V-630: which computer-designed recyclable polymers can be made and depolymerise cleanly starts from an estimator of polymerisation free energy
+CHEM.soft.polymer-recycling-and-degradation,Free-energy estimator (open) with V-836: a polymerisation planner needs reaction thermodynamics from structure
+CHEM.soft.polymer-recycling-and-degradation,Mixed-stream selectivity bound with V-057: compatibilizer designs for mixed plastic waste versus separating by selective depolymerisation
+CHEM.soft.polymer-recycling-and-degradation,Fragmentation kernel identifiability with V-089: models of separation in polymer-containing systems with controlled error
+CHEM.soft.polymer-recycling-and-degradation,Minimal trigger density with V-047: bounds on sequence or composition drift in one-pot reactions are the same type of moment-closed kinetics
+CHEM.soft.polymer-recycling-and-degradation,"Semi-crystalline enzymatic model with V-095: processing history (quench rate, nucleating additives) sets the recyclability of a part"
+CHEM.soft.polymer-recycling-and-degradation,Equilibrium step-growth with condensate with V-842: autonomous polymer synthesis needs the same chain-length-from-stoichiometry law in reverse
+CHEM.soft.polymer-recycling-and-degradation,Jacobson-Stockmayer ring-chain with V-630: macrocycle routes broaden the set of polymers recyclable without monomer recovery
 CHEM.soft,Markov chain copolymerisation with V-047: bound on sequence drift in one-pot copolymerisation.
 CHEM.soft,Truncation closure with V-046: sequence-exact polymers with a sequence-to-property map.
 CHEM.soft,Batch drift leaf with V-047: feed schedule with proved sequence control.
@@ -439,6 +502,22 @@ CHEM.synthesis.flow-chemistry-and-automated-synthesis,Tanks-in-series figure of 
 CHEM.synthesis.flow-chemistry-and-automated-synthesis,Thermal runaway limit with V-205: a maximum channel size that holds for exothermic steps with solids formation.
 CHEM.synthesis.flow-chemistry-and-automated-synthesis,Optimal temperature profile with V-213: conditions on a tube carry over to new molecules only if the optimal curve can be recomputed from measured rate data.
 CHEM.synthesis.flow-chemistry-and-automated-synthesis,Photon-limited throughput with V-206: scale-up of photochemical steps by copying needs a rule for uniform dose.
+CHEM.synthesis.green-chemistry-and-route-selection,Route-independent thermodynamic floor with V-1304: the floor half of the bracket; the ceiling is missing.
+CHEM.synthesis.green-chemistry-and-route-selection,Co-products make the footprint ambiguous with V-1303 and V-1304: the range over allocations is the honest bracket.
+CHEM.synthesis.green-chemistry-and-route-selection,Life-cycle inventory is a linear system with V-1302: a planner that scores whole routes as it searches needs the recursion with propagated errors.
+CHEM.synthesis.green-chemistry-and-route-selection,Structure-only footprint prediction has an empirical error with V-1303: the leaf is the state of the art and its gap.
+CHEM.synthesis.green-chemistry-and-route-selection,Hub chemicals depend on the impact category with V-1311: the capability is the switch of hubs; the leaf shows what the network says.
+CHEM.synthesis.green-chemistry-and-route-selection,Max-min driving force with V-1308: biocatalytic cascades designed in advance; the linear programme is a ready criterion.
+CHEM.synthesis.green-chemistry-and-route-selection,Weighted sums miss routes with V-1302: scalarised planners cannot return unsupported Pareto routes.
+CHEM.synthesis.green-chemistry-and-route-selection,Impact-complete mechanochemical reactions are linear in cumulative energy with V-1305: the benchmark for calibrating mills.
+CHEM.synthesis.green-chemistry-and-route-selection,Transfer of a mechanochemical recipe between mills has no law with V-1305: the leaf is the capability.
+CHEM.synthesis.green-chemistry-and-route-selection,Yield in an unseen solvent is not predicted with V-1309: the same gap.
+CHEM.synthesis.green-chemistry-and-route-selection,Accuracy needed to predict a solvent effect with V-1309: a required accuracy from an exact identity.
+CHEM.synthesis.green-chemistry-and-route-selection,Azeotropes limit solvent recovery with V-1309: recovery term for a joint solvent choice.
+CHEM.synthesis.green-chemistry-and-route-selection,Catalyst loss amortisation with V-1310: a loss per cycle target.
+CHEM.synthesis.green-chemistry-and-route-selection,Nitrogen reduction scaling-relation floor with V-1307: the missing idea is a way around the relation.
+CHEM.synthesis.green-chemistry-and-route-selection,Ceiling temperature of polymers with V-1269: recyclable matrices; thermodynamic trade-off.
+CHEM.synthesis.green-chemistry-and-route-selection,Floor on the E-factor with V-1305: solvent-free synthesis removes the dominant waste term.
 CHEM.synthesis.homogeneous-and-organometallic-catalysis,"DFT complexity result with V-004: computed energies accurate to 1 kilocalorie per mole for transition-metal chemistry; the theorem does not forbid it at constant accuracy, so the open item is a constant-accuracy algorithm or hardness result."
 CHEM.synthesis.homogeneous-and-organometallic-catalysis,Certified energy interval with V-004 and V-350: a classical or quantum computation of a catalyst energy with a rigorous bound would make computed selectivities and rates checkable.
 CHEM.synthesis.homogeneous-and-organometallic-catalysis,Morse check and pruning bound with V-195: mapping the complete reaction network of a new process with stated confidence needs a way to detect missing stationary points.

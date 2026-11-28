@@ -143,3 +143,10 @@ One line per session, appended.
 - Imported the value pass on polymer physics, polymer recycling, nanoparticle synthesis and block copolymers (39 leaves).
 - Worker's strongest leaves, unchecked: a certificate that a wanted block-copolymer pattern beats every competing pattern in a given guide, and a guide and anneal plan with no kinetic traps; a monomer feed schedule computed to give a chosen nanoparticle size distribution; a certificate that a scattering pattern means one atomic structure; a calculator for the temperature above which any candidate polymer falls back to monomer.
 - Two sweep lanes still running: mixed-topic results, soft-matter and nanoscience results.
+
+## 28 November 2026: chemistry sweep, wave 4 results; container restart; patch run started
+
+- The container restarted while the last two result lanes were running. Nine of their twelve notes were already on disk and complete; imported: 113 result leaves (alloys, ceramics, composites, green chemistry, calibration, polymer physics, polymer recycling, nanoparticle synthesis, two-dimensional materials). The two workers' reports were lost, so there is no summary of what they read beyond the notes' own Sources sections.
+- Relaunched one Sonnet worker for the three missing result notes (gels, polymer sequence control, liquid crystals).
+- Totals: 1,333 value leaves, 2,756 result leaves, 1,515 link hints. The chemistry sweep added about 350 value leaves and 610 result leaves.
+- Started the patch run the owner asked for: two Opus workers, waves of five patches each, all four forms (seeded wide, two-note, random wide, same-topic pairs), chemistry first. Patch numbers from 32.
