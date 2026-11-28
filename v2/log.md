@@ -73,3 +73,11 @@ One line per session, appended.
 - Added as L-142 to L-155 with the worker's own ratings in `gates`: one mid-high (L-148, a resistor network as a Laplacian preconditioner insensitive to device mismatch; close 2026 work exists and must be re-checked), seven mid, six low or low-mid.
 - The worker's own verdict: nothing clearly bolder than the earlier mid-tier patches.
 - Remarks added on L-015 and L-037.
+
+## 28 November 2026: seeded patches 18 to 22 by Opus worker E
+
+- Territory: nanoscience, soft matter, synthetic biology, chemistry. Five patches, 19 candidates, 15 web searches, summaries only; five candidates unsearched.
+- Added as L-156 to L-174 with the worker's ratings in `gates`: seven high (L-156, L-157, L-159, L-163, L-167, L-171, L-172), nine mid, three low. Every high came from carrying a mathematics leaf into the territory.
+- L-175 added by the coordinator from the worker's flag: slats with a proved error bound (RP-1338 with V-794), not searched.
+- Remarks added on RP-1683, RP-1419, RP-1325 and L-171.
+- Totals after the hour: 175 links, of which 47 were added in this run (patches 18 to 31).

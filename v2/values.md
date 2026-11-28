@@ -4932,3 +4932,13 @@ Generated from `values.csv`.
   - Obstacles: fixed tow width forces gaps and overlaps when paths follow a general stress field; thickness build-ups and resin-rich gaps
   - Practice today: 
   - From: prior (own)
+- **V-1024. Manufacturing that reaches a target precision from parts and tools that are themselves imprecise, by having them measure and correct each other, with no more precise reference available anywhere** (`CHEM.nano.atomically-precise-manufacturing`, Atomically precise manufacturing)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: Isolated workshop constructions exist (three plates rubbed in pairs become flat; a circle divides itself) but they are recipes, not a family; nothing of the kind is known at the nanometre scale, where no external reference of that precision exists; self-calibration provably cannot recover absolute size
+  - Practice today: 
+  - From: prior (own)
+- **V-1025. Genetic logic whose gates have stated noise margins and fan-out, so that circuits of many stages work at depth from the parts' specifications instead of being tuned** (`LIFE.synthetic.genetic-circuit-design`, Genetic circuit design)
+  - State: works at toy scale. Model: designed. Worth: speculative
+  - Obstacles: The programmable regulators that give many non-interfering parts bind without cooperativity, so the parts that scale do not restore logic levels; the known repair, sequestration, buys steepness stoichiometrically, so steepness, fan-out and the cell's protein budget trade against each other and no theory states the trade; practice stalls at two or three composed devices
+  - Practice today: 
+  - From: prior (own)

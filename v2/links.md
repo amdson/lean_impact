@@ -932,3 +932,123 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: not searched separately; the source lists scaling law and matching design as missing; related thickness and bandwidth bounds published (from memory, unchecked) | worker's rating: low-mid; mostly a bound unless the matching architecture is new
   - From: patch 27 (K2), 28 November 2026
+- **L-156** (maybe; proposed by patch worker E (Opus), patch 18): Manufacturing that reaches a target precision from parts and tools that are themselves imprecise, by having them measure and correct each other, with no more precise reference available anywhere
+  - Target (`T-P61`): A theory of constructions in which imprecise parts measure and correct each other: which properties can be bootstrapped, at what rate per generation, and which provably cannot (absolute scale being the known case). Von Neumann's question about computing from unreliable parts, asked of making.
+  - Value leaf: `V-1024`
+  - User's comment: 
+  - Gates: search: Nothing of this shape found; what exists is per-machine self-calibration with uncertainty analyses, plus a stated impossibility of recovering absolute size by self-calibration alone. | worker's rating: high; new object, bottom-up, designed operation set, and the precondition for any manufacturing hierarchy with nothing more precise above it
+  - From: patch 18 (E1), 28 November 2026
+- **L-157** (maybe; proposed by patch worker E (Opus), patch 18): Convergent assembly: a plan for building a macroscopic exact part from nanometre-scale tools with a proved bound on total error and time
+  - Target (`RP-1334`): For parts of stated tolerance and joints of stated registration stiffness and contact count, a bound on the position error of a part at level L of a hierarchical assembly, conditions under which it is independent of L, the fewest registration features that achieve it, and an assembly order attaining it; or a theorem that any finitely compliant joint gives error growing at least as the square root of L.
+  - Value leaf: `V-591`
+  - User's comment: 
+  - Gates: search: The claim is made empirically and already used to justify an architecture: a 2025 discrete-lattice-assembly paper and a patent say self-aligning parts make final accuracy depend on part tolerance rather than assembly tolerance; no bound, no joint condition, no impossibility result found. | worker's rating: high; a theorem here would either certify or contradict a manufacturing architecture people are currently building
+  - From: patch 18 (E2), 28 November 2026
+- **L-158** (maybe; proposed by patch worker E (Opus), patch 18): Build sequences whose per-step success is made close to certain by sensing each outcome and repairing it, so structures of thousands to billions of atoms come out right
+  - Target (`RP-1325`): An inspection-and-repair policy for atom-by-atom fabrication with a hidden, drifting tool state: expected residual error per site and total operations for an N-site pattern, the optimal inspection frequency, and a lower bound showing that no dead-reckoned schedule reaches N sites at error e.
+  - Value leaf: `V-588`
+  - User's comment: 
+  - Gates: search: No policy result found; adjacent work gives a required defect rate near 0.1 percent for atomic silicon logic, a demonstration that one wrong dangling bond can be repaired, and a quantum-computing threshold theorem for a finite density of fabrication defects. | worker's rating: mid; realistic and well specified, but a partially observed scheduling policy is a known kind of object and the tool model is fitted
+  - From: patch 18 (E3), 28 November 2026
+- **L-159** (maybe; proposed by patch worker E (Opus), patch 19): A design method that returns the particle, the recipe and the cooling protocol together, with a guarantee that the target forms in a stated time
+  - Target (`T-P62`): Inverse design with a proved assembly time: design the interaction set so the physical dynamics provably reaches the target quickly, and prove that for some targets no local kinetics can, whatever the schedule. The sampling threshold of lattice models, used as a design criterion.
+  - Value leaf: `V-813`
+  - User's comment: 
+  - Gates: search: The two halves exist separately and have not been joined: rapid mixing is proved for homogeneous reversible growth processes, and inverse design targets ground states or differentiates through simulations; no design criterion with a mixing-time guarantee and no hardness result for designed assembly. | worker's rating: high; new object in a designed model, attacks the failure (narrow window, kinetic traps) that stops the whole field, and the hardness half would stop projects
+  - From: patch 19 (F1), 28 November 2026
+- **L-160** (maybe; proposed by patch worker E (Opus), patch 19): DNA-coated micrometre particles that crystallise over a working temperature range of degrees instead of one tenth of a degree
+  - Target (`RP-1419`): Construct a spectrum of competing linkers per species whose combined bond free energy is flat to a stated tolerance across a window of width W, with a proved trade-off between W and the selectivity margin between species; and the largest number of simultaneously reversible interactions as a function of composition tolerance, with a construction and a matching impossibility bound.
+  - Value leaf: `V-812`
+  - User's comment: 
+  - Gates: search: Half published: competing-linkage designs that switch bond type with temperature are proposed and simulated (2012) and reported to widen the window; no bound on the achievable window, no trade-off against selectivity, nothing on many interactions at once under scatter. | worker's rating: mid; mechanism known and only the design theory missing, and the free-energy model is fitted
+  - From: patch 19 (F2), 28 November 2026
+- **L-161** (maybe; proposed by patch worker E (Opus), patch 19): Designs for patchy and DNA-coated particles that state how imprecise the particles may be, so that synthesis does not need to be perfect
+  - Target (`T-P63`): Designs that state their own tolerances: a proved region of particle imperfection within which the target still forms, so that precision becomes a purchasable specification rather than a wish.
+  - Value leaf: `V-814`
+  - User's comment: 
+  - Gates: search: No search of its own; the note's status is that sensitivities are computed for two-patch particles making triangles and squares only, by gradient descent through simulation, giving local sensitivities rather than a certified region. | worker's rating: mid; the self-assembly instance of a result type the tree already likes (L-014), but narrower and unsearched
+  - From: patch 19 (F3), 28 November 2026
+- **L-162** (maybe; proposed by patch worker E (Opus), patch 19): Three-dimensional diamond photonic crystals from programmed particles that work at visible or near-infrared wavelengths and form in hours, not 80 hours
+  - Target (`T-P64`): Breaking a tie the energy cannot break: cubic and hexagonal diamond have essentially equal free energy for the same local bonding, so selection must come from the growth process; prove a per-layer selection margin, or show that no local rule selects.
+  - Value leaf: `V-815`
+  - User's comment: 
+  - Gates: search: Partly done in simulation: chromatic patch colourings programme cubic or hexagonal diamond (2018), selection is attributed to the first adsorbed layer being commensurate with one crystal face, and a 1:1 mixture of identical patchy particles provably frustrates cubic selection in that account; no per-layer bound. | worker's rating: mid; large specific capability (complete photonic band gap) but close to settled in simulation, and the remaining obstacles named are materials
+  - From: patch 19 (F4), 28 November 2026
+- **L-163** (maybe; proposed by patch worker E (Opus), patch 20): Genetic logic whose gates have stated noise margins and fan-out, so that circuits of many stages work at depth from the parts' specifications instead of being tuned
+  - Target (`RP-1689`): For gates built from non-cooperative regulators plus sequestration: definitions of noise margin and fan-out for a stochastic, resource-limited cell; the sequestering amount per gate needed for a stated margin at depth d with a proof that the margin does not shrink with d; the protein and energy budget of a circuit of n gates as a lower bound and a matching construction.
+  - Value leaf: `V-1025`
+  - User's comment: 
+  - Gates: search: The search corrected my premise: bistability without cooperativity is reported and sequestration-based switches and latches are built and tuned, so the impossibility claim holds only under its own assumptions; nothing found on noise margins, fan-out, depth or a resource budget for genetic logic. | worker's rating: high; the von Neumann object asked of engineered cells, aimed at the field's own stalled milestone, though every transfer curve is fitted
+  - From: patch 20 (G1), 28 November 2026
+- **L-164** (maybe; proposed by patch worker E (Opus), patch 20): A generic add-on controller that makes any burdensome circuit evolution-resistant without redesign of its sequence and without capping its output
+  - Target (`RP-1688`): A design rule on a circuit's regulatory graph with a proof that no single loss-of-function mutation gives positive fitness (or a bound on the probability that one does) over a stated mutation class; and the frontier theorem giving the maximum steady output achievable at a given escape probability over T generations, with a construction on the frontier.
+  - Value leaf: `V-974`
+  - User's comment: 
+  - Gates: search: Nothing proved: design patterns for genetic stability and a 2025 model-based essential-gene coupling argued in simulation; reviews state that coupling caps productivity; one study finds the right design depends on the mutation type. | worker's rating: mid; the frontier (price of stability in output) is a genuinely missing statement, but rates are fitted and demonstration is laboratory work
+  - From: patch 20 (G2), 28 November 2026
+- **L-165** (maybe; proposed by patch worker E (Opus), patch 20): A predicted shelf life for an engineered strain: the number of generations before the circuit stops working, computed from its design and sequence, with error bars
+  - Target (`RP-1677`): A controller realisable inside each cell (plus optionally one broadcast signal) with a theorem that the population distribution of the controlled variable converges to, or stays near, a stated target when expression changes the division rate by a stated amount; the necessary sensing conditions; and the limit of what a per-cell controller with no communication can achieve.
+  - Value leaf: `V-973`
+  - User's comment: 
+  - Gates: search: Forward theory exists and the design problem is untouched: selection is shown to reshape expression distributions and to widen or narrow spread, and division-rate selection is isolated in a 2024 study; nothing on designing a controller against it. | worker's rating: mid; a clean new control object (per-cell control is insufficient in principle), but narrower and the growth coupling is fitted
+  - From: patch 20 (G3), 28 November 2026
+- **L-166** (maybe; proposed by patch worker E (Opus), patch 20): Gene circuits whose cell-to-cell variation (noise) is part of the specification and is met by design
+  - Target (`T-P65`): A circuit whose cell-to-cell spread is part of its specification: which distributions a network of n parts can realise, and the cheapest network realising a given one. The constructive counterpart of the known noise-suppression limit.
+  - Value leaf: `V-978`
+  - User's comment: 
+  - Gates: search: No search of its own; status rests on the notes plus my unchecked memory of a fundamental noise-suppression bound (Lestas, Vinnicombe, Paulsson). | worker's rating: low; nobody asks for it in these words, it may be close to known reaction-network computation results, and it was not searched
+  - From: patch 20 (G4), 28 November 2026
+- **L-167** (maybe; proposed by patch worker E (Opus), patch 21): A flow-reactor feed programme that produces a specified full chain-length distribution (for example two peaks), not only an average and a spread
+  - Target (`T-P66`): A feed programme for a prescribed chain-length distribution, and a characterisation of the distributions no feed programme can reach in a given mechanism; the same for the joint length-and-composition distribution of a copolymer.
+  - Value leaf: `V-839`
+  - User's comment: 
+  - Gates: search: Control engineering exists, the characterisation does not: time-optimal feed profiles were computed and tested, a 2024 method shapes the distribution through its moments while stating that the target is infinite-dimensional, and a patent approximates a required average-molecular-weight trajectory; no reachable set, no width bound, no inverse with an error bound. | worker's rating: high; the inputs are literally valve positions, the product is a distribution, and the impossibility half would redirect projects; polymers are made by the hundred million tonnes
+  - From: patch 21 (H1), 28 November 2026
+- **L-168** (maybe; proposed by patch worker E (Opus), patch 21): A director pattern in an elastomer sheet whose actuated shape is unique, stable and as sharp as predicted
+  - Target (`T-P67`): Shape selection rather than shape design: a bias designed so that one of the exponentially many compatible actuated shapes is provably chosen at every feature, with a margin against fabrication and thermal noise, and a stated sharpness.
+  - Value leaf: `V-830`
+  - User's comment: 
+  - Gates: search: Ingredients exist, theorem does not: one sheet made to take several compatible shapes under patterned illumination (2022), through-thickness grading shown to control which shape a splayed film selects (2017, one geometry), cone patterns analysed with a metric-compatibility condition; no selection theorem, margin or blunting bound. | worker's rating: mid; turns these sheets into reproducible components, but close kin of L-029 and the material response is fitted
+  - From: patch 21 (H2), 28 November 2026
+- **L-169** (maybe; proposed by patch worker E (Opus), patch 21): Block copolymer architecture and blend design for target nanostructures (including rare phases) from the chain model, without trial
+  - Target (`RP-1431`): A certificate procedure that, for a given block copolymer architecture, returns either a proof that the target morphology is the global free-energy minimiser within a stated class, with a rigorous enclosure for every candidate and a proof that the class is closed under the symmetries that can occur, plus a numerical margin, or a counterexample morphology; then the designable region of architectures whose margin exceeds a stated value.
+  - Value leaf: `V-049`
+  - User's comment: 
+  - Gates: search: Nothing of this shape: the standard theory is explicitly mean-field, numerical practice reaches local minima while the global minimum is what is wanted, and rigorous global results exist only for a simplified surrogate energy, conjecturally in some regimes. | worker's rating: mid; the closed candidate list is a missing idea, but a certificate about a mean-field model may not decide what the melt does
+  - From: patch 21 (H3), 28 November 2026
+- **L-170** (maybe; proposed by patch worker E (Opus), patch 21): Steering individual defects and flows in an active liquid crystal by feedback, to route cargo or run fluid logic in a microchannel network, with a guarantee of where the defect can and cannot be taken
+  - Target (`T-P68`): Routing topological defects in an active liquid crystal with a guarantee: which configurations are reachable under the topological bookkeeping, and geometries in which any defect can be taken to any port.
+  - Value leaf: `V-829`
+  - User's comment: 
+  - Gates: search: No search of its own; the note's source says a unified theory of classical and learned control in active matter is missing, that reachable positions depend on anchoring and geometry, and that local rules fail at junctions. | worker's rating: low; speculative application, continuum model with measured constants, and patch 16 set a neighbouring idea aside for small worth
+  - From: patch 21 (H4), 28 November 2026
+- **L-171** (maybe; proposed by patch worker E (Opus), patch 22): Experiments chosen by a design rule so that a regulatory model is guaranteed to be pinned down in few measurements
+  - Target (`T-P69`): Design the probe so the model is pinned down by construction: fewest perturbations, with a proof and a stability constant, for engineered cells, engineered neural circuits and patient heart models (V-535, V-722, V-260 ask for the same object).
+  - Value leaf: `V-535`
+  - User's comment: 
+  - Gates: search: Ground partly prepared, object missing: identifiability of network parameters decided by a maximum-flow problem with matroid structure; a linear-response design needing under a third of random perturbations; minimum-observation selection for acyclic networks; knockout heuristics and empirical causal designs. No minimum-perturbation theorem for nonlinear models and no stability constant attached to a design. | worker's rating: high; three fields ask for one object and all three fail at identifiability rather than at data, though the system studied is often not itself designed
+  - From: patch 22 (J1), 28 November 2026
+- **L-172** (maybe; proposed by patch worker E (Opus), patch 22): A chemical sensor array that identifies the components of a gas mixture reliably under changing humidity, temperature and ageing (the electronic nose that works outside the lab)
+  - Target (`T-P70`): A chemical nose designed as a code: provable unique identification of sparse mixtures with the fewest sensors, and a response design invariant to the drift and humidity directions, replacing per-unit calibration.
+  - Value leaf: `V-574`
+  - User's comment: 
+  - Gates: search: Nothing proved: sources state that a cross-sensitive response is intrinsically ambiguous, that humidity and drift are handled by calibration, and that sensor count must at least equal the number of gases, with machine learning offered as the way round; the closest formal work is mixture-alphabet design for cross-reactive receiver arrays (2025). | worker's rating: high; the array is designed, the failure (recalibration) is inside the model, and group testing has contradicted the field's sensor-count rule since the 1940s for sparse mixtures
+  - From: patch 22 (J2), 28 November 2026
+- **L-173** (maybe; proposed by patch worker E (Opus), patch 22): Scale-up of mixing-limited reactions from bench to plant by a rule that is correct by construction
+  - Target (`T-P71`): Reactors whose recipe transfers by construction: a geometry family plus a scaling map under which conversion and selectivity are provably preserved, and a scope statement saying which reactions transfer and with what error.
+  - Value leaf: `V-683`
+  - User's comment: 
+  - Gates: search: Empirical versions only: oscillatory baffled reactors keep the residence-time distribution across a tenfold volume range under geometric and dynamic similarity, with a validated correlation; millistructured plate reactors are built for easy scale-up and modelled by a dispersion correlation; stirred tanks are called unpredictable. No theorem and no scope statement. | worker's rating: mid; well grounded in the cost of scale-up campaigns, but a sceptic will call similarity analysis existing practice; the missing part is the scope statement
+  - From: patch 22 (J3), 28 November 2026
+- **L-174** (maybe; proposed by patch worker E (Opus), patch 22): Heat-treatment and processing schedules for alloys with a proved guarantee that the target phase mix is reached
+  - Target (`T-P72`): Which microstructures a heat treatment can reach, and the schedule that reaches one, with an impossibility statement for the rest.
+  - Value leaf: `V-029`
+  - User's comment: 
+  - Gates: search: No search; status rests on the note. | worker's rating: low; the model is a database fit, printing imposes a thermal history the designer does not choose, and fixed recipes may already get most of the benefit
+  - From: patch 22 (J4), 28 November 2026
+- **L-175** (maybe; proposed by coordinator, patch 18): Any program written for algorithmic tile assembly, compiled mechanically into slats so that it runs in the laboratory with the slats' resistance to unwanted starts and wrong attachments
+  - Target (`RP-1338`): A compiler from any tile-assembly program to slats with a proved error bound in the slat redundancy. The slat form of L-001. Flagged by the molecular worker in its report but not written up in a patch file.
+  - Value leaf: `V-794`
+  - User's comment: 
+  - Gates: search: not searched; a ROOT remark of 28 November says openness of tile and slat results must be re-checked at the date of any claim | worker's rating: high if still open; very close to L-001 and L-086
+  - From: patch 18 (slats), 28 November 2026
