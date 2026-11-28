@@ -1808,3 +1808,123 @@ Generated from `links.csv`. Grades are the user's unless marked provisional; the
   - User's comment: 
   - Gates: search: Free arXiv query found nothing; no web search; chain-length version held as L-167 and L-201. | worker's rating: low-mid; one statistic along from existing links, fitted reactivity ratios
   - From: patch 71 (R-17), 28 November 2026
+- **L-302** (maybe; proposed by coordinator, patch 72): Glass parts with a prescribed internal stress field, set by a heating, quenching and ion-exchange programme
+  - Target (`T-P160`): The set of residual stress fields reachable by a temperature and ion-exchange programme in a stated viscoelastic and diffusion model, the programme reaching each, and a description of the fields no programme reaches.
+  - Value leaf: `V-1383`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-1), 28 November 2026
+- **L-303** (maybe; proposed by coordinator, patch 72): Droplet microfluidic chips designed by composing standard operations, working first time
+  - Target (`T-P161`): A set of droplet operations with interface conditions (pressure and timing windows at each port) such that any series-parallel composition meeting the conditions works for all flow rates in a stated range, and a compiler from a protocol to such a chip with a size bound.
+  - Value leaf: `V-1384`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-2), 28 November 2026
+- **L-304** (maybe; proposed by coordinator, patch 72): Etch profiles specified as shapes and compiled to a recipe
+  - Target (`T-P162`): For a stated surface-evolution model with a finite set of step types (each a direction-dependent rate law), the set of profiles reachable by step sequences, a shortest-sequence algorithm, and the profiles no sequence reaches.
+  - Value leaf: `V-1385`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-3), 28 November 2026
+- **L-305** (maybe; proposed by coordinator, patch 72): Shaped light pulses that choose which bond breaks
+  - Target (`T-P163`): For a molecule model with a stated energy-redistribution rate, the reachable set of product ratios under pulses of bounded energy and bandwidth, a pulse family attaining its boundary, and a criterion on molecular structure for the set to be large.
+  - Value leaf: `V-1386`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-4), 28 November 2026
+- **L-306** (maybe; proposed by coordinator, patch 72): Knitted parts with a specified three-dimensional shape and stiffness, compiled from the specification to machine stitches
+  - Target (`T-P164`): A stitch calculus: a finite stitch set with proved relaxed geometry and stiffness for every admissible neighbourhood in a yarn model, a theorem on which surfaces and stiffness fields are reachable, and a compiler from target to stitch program with an error bound.
+  - Value leaf: `V-1387`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-5), 28 November 2026
+- **L-307** (maybe; proposed by coordinator, patch 72): Many small objects moved independently by one sound or light field
+  - Target (`T-P165`): For N sources and a stated field model, the largest number of particles that can follow independent paths with a guaranteed trap stiffness, a schedule achieving a constant fraction of it, and a rearrangement algorithm with proved step count and no trap merging.
+  - Value leaf: `V-1388`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-6), 28 November 2026
+- **L-308** (maybe; proposed by coordinator, patch 72): Crystallisation recipes that give the same crystal form and size distribution at any vessel size
+  - Target (`T-P166`): A recipe class written in supersaturation-feedback terms with a theorem that the final form and size distribution depend only on the recipe, for every vessel whose mixing time is below a stated bound, with the residual error stated.
+  - Value leaf: `V-1389`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-7), 28 November 2026
+- **L-309** (maybe; proposed by coordinator, patch 72): Man-made chain molecules that fold to a designed shape from a small alphabet of units
+  - Target (`T-P167`): For a backbone model with a finite alphabet and stated local angle preferences, an alphabet and a compiler from a target curve to a sequence whose target fold is the unique minimum with a stated margin, with the smallest alphabet for which this holds for all curves in a class.
+  - Value leaf: `V-1390`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-8), 28 November 2026
+- **L-310** (maybe; proposed by coordinator, patch 72): Self-assembling modules designed separately that still work when mixed in one pot
+  - Target (`T-P168`): An orthogonality budget: a rule for assigning interaction sequences or shapes from a shared code such that any set of modules each obeying its budget assembles with yield loss bounded by the sum of budgets, and the largest number of modules the code supports.
+  - Value leaf: `V-1391`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-9), 28 November 2026
+- **L-311** (maybe; proposed by coordinator, patch 72): Magnetic resonance and quantum control experiments built from library blocks with a guaranteed total error
+  - Target (`T-P169`): An error type for pulse blocks (a bound on the error generator in a stated basis) and a composition theorem giving the total error of any sequence, plus a rule for inserting the fewest compensating elements so the total grows as the square root of length or slower.
+  - Value leaf: `V-1392`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-10), 28 November 2026
+- **L-312** (maybe; proposed by coordinator, patch 72): DNA strand circuits built from modules with no unplanned reactions between modules, by construction
+  - Target (`T-P170`): A typing rule on domain-level designs and a sequence code such that any composition of well-typed modules has leak rate bounded by a stated function of code distance, independent of circuit size, with the code size available at each length.
+  - Value leaf: `V-1393`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-11), 28 November 2026
+- **L-313** (maybe; proposed by coordinator, patch 72): Analogue circuits assembled from blocks that keep their specification when connected
+  - Target (`T-P171`): An interface type for analogue blocks (impedance ranges, bias window, noise and distortion budgets) with a composition theorem giving the type of a connected circuit, tight within a stated factor, and a decision procedure for whether a target specification is reachable from a block library.
+  - Value leaf: `V-1394`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-12), 28 November 2026
+- **L-314** (maybe; proposed by coordinator, patch 72): Graded materials designed cell by cell from a library, with no surprises where different cells meet
+  - Target (`T-P172`): A cell library with interface compatibility conditions such that the effective property of any arrangement obeying them is within a stated bound of the cell-wise prediction, and the range of properties such a library can span.
+  - Value leaf: `V-1395`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-13), 28 November 2026
+- **L-315** (maybe; proposed by coordinator, patch 72): Welded structures that come out straight, by ordering and sizing the welds
+  - Target (`T-P173`): For an inherent-strain model of each weld, the weld order and bead split minimising worst-case final distortion over a stated scatter in shrinkage, with a bound, and a characterisation of joint layouts for which distortion can be cancelled exactly.
+  - Value leaf: `V-1396`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-14), 28 November 2026
+- **L-316** (maybe; proposed by coordinator, patch 72): Fired ceramic and sintered metal parts that come out to shape with no trial firings
+  - Target (`T-P174`): For a stated sintering model, an inverse map from target shape to unfired shape and density field with a proved error bound, the target shapes for which no unfired shape exists, and the schedule minimising sensitivity to density scatter.
+  - Value leaf: `V-1397`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-15), 28 November 2026
+- **L-317** (maybe; proposed by coordinator, patch 72): Plastic parts whose fibre or crystal orientation field is specified and then produced by the flow
+  - Target (`T-P175`): For a stated orientation-evolution model, the set of orientation fields reachable by gate placement and a filling schedule, the design reaching each, and a bound on how far a reachable field can be from a wanted one.
+  - Value leaf: `V-1398`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-16), 28 November 2026
+- **L-318** (maybe; proposed by coordinator, patch 72): Metal plating that fills deep, narrow features without voids by a current programme, with fewer additives
+  - Target (`T-P176`): For a stated transport and additive-kinetics model, a condition on feature shape and a current waveform under which the deposition front never closes over a void, with the largest aspect ratio fillable by waveform alone and the additive property needed beyond it.
+  - Value leaf: `V-1399`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-17), 28 November 2026
+- **L-319** (maybe; proposed by coordinator, patch 72): Part feeders that orient any three-dimensional part with no sensors, designed automatically from the part's shape
+  - Target (`T-P177`): A complete algorithm that, from a polyhedral part, outputs a sequence of passive track features bringing every stable starting pose to one pose, or proves that the part's symmetries or stable-pose graph make it impossible, with a bound on the sequence length. The planar case is known.
+  - Value leaf: `V-1400`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-18), 28 November 2026
+- **L-320** (maybe; proposed by coordinator, patch 72): Volumetric printing of any shape by projecting light from many directions
+  - Target (`T-P178`): A characterisation of the target shapes printable by non-negative projections (optionally with a second inhibiting wavelength) at a stated contrast margin, an algorithm returning projections or a certificate of impossibility, and the gain from each added wavelength.
+  - Value leaf: `V-1401`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-19), 28 November 2026
+- **L-321** (maybe; proposed by coordinator, patch 72): Soft machines with many actuators sequenced from one pressure line
+  - Target (`T-P179`): The class of actuation sequences realisable by a passive network of flow resistors, chambers and snap-through valves driven by one pressure waveform, a compiler from a sequence to a network with the fewest elements, and a timing margin that holds under a stated scatter in element values.
+  - Value leaf: `V-1402`
+  - User's comment: 
+  - Gates: search: none run; written from memory | worker's rating: unrated; no search run
+  - From: patch 72 (U-20), 28 November 2026

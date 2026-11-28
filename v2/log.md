@@ -215,3 +215,7 @@ One line per session, appended.
 The owner asked for the links organised by the type of mathematical result each needs. Added a `result_type` column to `links.csv` (backup taken) and `result_types.csv` with 12 types and 33 subtypes, each with the shape of its theorem. `make_views.py` now writes `links_by_type.md`. The coordinator assigned all 301 links from their target text, one type each; nothing was re-read in the patch files and no searches were run.
 
 Counts: reliability from unreliable parts holds 45 links, 3 of the 7 strong grades and 11 of the 22 proposals rated high. Certified computation holds 22 links and 9 of the 15 graded no. All seven strong grades fall in four subtypes: redundancy in space (3), port conditions (1), rules for many agents (1), complete geometric algorithms (2). The last has only 10 links in total. The high count under proofreading (6 of 14) is partly an effect of seeding several patches on that idea.
+
+## 2026-11-28: patch 72, twenty unsearched candidates on the owner's seed
+
+The owner offered a generalisation of the reliability finding: media whose programming language is too poor for people to use effectively. They asked for anything that came to mind to go into the link set for later review. Patch 72 adds 20 candidates (L-302 to L-321), each with a new value leaf and a T-P result leaf. No search was run for any of them and none is rated; the write-up says so. Types: nine on what global knobs can reach, five on contracts that compose, the rest spread.

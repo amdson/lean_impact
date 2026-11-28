@@ -6727,3 +6727,103 @@ Generated from `values.csv`.
   - Obstacles: absolute codes are order-sensitive and need an array of detectors to read the window
   - Practice today: 
   - From: prior (own)
+- **V-1383. Glass parts with a prescribed internal stress field, set by a heating, quenching and ion-exchange programme** (`CHEM.materials.ceramics-and-glasses`, Ceramics and glasses)
+  - State: Tempering and ion exchange give one or two standard stress profiles; a chosen field (for controlled fracture, bending strength where needed, or built-in lensing) is not designable.. Model: designed. Worth: speculative
+  - Obstacles: The only instructions are furnace temperature, bath composition and time, all acting on the whole part; the map from programme to stress field is known forward but nobody inverts it.
+  - Practice today: 
+  - From: prior (own)
+- **V-1384. Droplet microfluidic chips designed by composing standard operations, working first time** (`ENG.biomedical.microfluidics-and-lab-on-chip`, Microfluidics and lab-on-chip)
+  - State: Each merge, split, sort and store unit works alone; chained units interact through shared pressure and need hand tuning for every new chip.. Model: designed. Worth: speculative
+  - Obstacles: Every channel is coupled to every other through the flow network, so a unit's behaviour depends on what is downstream.
+  - Practice today: 
+  - From: prior (own)
+- **V-1385. Etch profiles specified as shapes and compiled to a recipe** (`PHYS.plasma.low-temperature-plasmas-and-processing`, Low-temperature plasmas and processing)
+  - State: Recipes for deep or shaped features are found by weeks of trial per feature; a new profile means a new search.. Model: designed. Worth: speculative
+  - Obstacles: The instructions are gas mix, power and time steps, each changing rate and direction of etching everywhere at once.
+  - Practice today: 
+  - From: prior (own)
+- **V-1386. Shaped light pulses that choose which bond breaks** (`CHEM.physical.photochemistry`, Photochemistry)
+  - State: Bond-selective chemistry by shaped pulses works in a few small molecules in the gas phase and has stalled in solution.. Model: designed. Worth: speculative
+  - Obstacles: The pulse is a rich instruction but energy spreads through the molecule faster than it can be steered, and there is no theory of what is reachable once that spreading is included.
+  - Practice today: 
+  - From: prior (own)
+- **V-1387. Knitted parts with a specified three-dimensional shape and stiffness, compiled from the specification to machine stitches** (`ENG.mechanical.mechanism-and-machine-design`, Mechanism and machine design)
+  - State: Industrial knitting machines can make almost any stitch pattern, but shaped technical parts are programmed by specialists by trial.. Model: designed. Worth: speculative
+  - Obstacles: A stitch's shape depends on its neighbours and on yarn tension; no stitch-level rule predicts the relaxed shape.
+  - Practice today: 
+  - From: prior (own)
+- **V-1388. Many small objects moved independently by one sound or light field** (`ENG.mechanical.acoustics-and-vibration`, Acoustics and vibration)
+  - State: Acoustic and holographic tweezers move a few tens of particles; moving thousands along arbitrary paths without collisions or lost particles is not available.. Model: designed. Worth: speculative
+  - Obstacles: One field acts on every particle; traps interfere with each other and the number of independent motions is limited by the source count in an unknown way.
+  - Practice today: 
+  - From: prior (own)
+- **V-1389. Crystallisation recipes that give the same crystal form and size distribution at any vessel size** (`MED.pharma.drug-manufacturing-and-quality-control`, Drug manufacturing and quality control)
+  - State: Each scale-up of a drug crystallisation is redeveloped, because mixing and cooling change with vessel size.. Model: designed. Worth: speculative
+  - Obstacles: The recipe is written in vessel-dependent quantities (stir speed, jacket temperature), not in quantities that fix the outcome.
+  - Practice today: 
+  - From: prior (own)
+- **V-1390. Man-made chain molecules that fold to a designed shape from a small alphabet of units** (`CHEM.soft.polymer-synthesis-and-sequence-control`, Polymer synthesis and sequence control)
+  - State: Foldamers with non-biological backbones give helices and a few sheets; arbitrary designed folds are not available, and each new backbone restarts from nothing.. Model: designed. Worth: speculative
+  - Obstacles: There is no sequence-to-shape code: local preferences are known but their composition into a unique global fold is not.
+  - Practice today: 
+  - From: prior (own)
+- **V-1391. Self-assembling modules designed separately that still work when mixed in one pot** (`CHEM.nano.programmable-colloids-and-patchy-particl`, Programmable colloids and patchy particles)
+  - State: Each multi-part assembly is designed as a whole; adding a second structure to the pot means redesigning both.. Model: designed. Worth: speculative
+  - Obstacles: Every bond type interacts weakly with every other, and the damage grows with the number of types present.
+  - Practice today: 
+  - From: prior (own)
+- **V-1392. Magnetic resonance and quantum control experiments built from library blocks with a guaranteed total error** (`CHEM.analytical.nuclear-magnetic-resonance-spectroscopy`, Nuclear magnetic resonance spectroscopy)
+  - State: Pulse blocks are each robust alone, but a long sequence of them can fail because their errors add in phase; experts fix this by hand with phase cycles.. Model: designed. Worth: speculative
+  - Obstacles: Errors of pulse blocks are rotations that compose coherently, so a block's quality number says little about a sequence.
+  - Practice today: 
+  - From: prior (own)
+- **V-1393. DNA strand circuits built from modules with no unplanned reactions between modules, by construction** (`CHEM.nano.molecular-programming-and-chemical-react`, Molecular programming and chemical reaction networks)
+  - State: Large strand-displacement circuits fail from leak and cross-talk between parts that were each tested alone.. Model: designed. Worth: speculative
+  - Obstacles: Sequence design is done globally by heuristic search; there is no rule a module can satisfy locally that rules out interference with modules not yet designed.
+  - Practice today: 
+  - From: prior (own)
+- **V-1394. Analogue circuits assembled from blocks that keep their specification when connected** (`ENG.electronics.analog-and-mixed-signal-design`, Analog and mixed-signal design)
+  - State: Analogue blocks are redesigned for each context because loading, headroom and noise interact.. Model: designed. Worth: speculative
+  - Obstacles: A block's behaviour depends on the impedances and bias it sees; there is no interface description under which composition is predictable.
+  - Practice today: 
+  - From: prior (own)
+- **V-1395. Graded materials designed cell by cell from a library, with no surprises where different cells meet** (`PHYS.optics.metamaterials-and-inverse-design`, Metamaterials and inverse design)
+  - State: Unit cells are characterised in an infinite periodic array; in a graded design neighbours differ and the predicted property is wrong at every junction.. Model: designed. Worth: speculative
+  - Obstacles: The property of a cell is defined only with identical neighbours.
+  - Practice today: 
+  - From: prior (own)
+- **V-1396. Welded structures that come out straight, by ordering and sizing the welds** (`ENG.mechanical.metal-forming-and-casting`, Metal forming and casting)
+  - State: Weld distortion is corrected after the fact by straightening, or avoided by heavy fixtures and trial sequences.. Model: designed. Worth: speculative
+  - Obstacles: Each weld shrinks and bends the whole structure, and the effect depends on what was welded before.
+  - Practice today: 
+  - From: prior (own)
+- **V-1397. Fired ceramic and sintered metal parts that come out to shape with no trial firings** (`CHEM.materials.ceramics-and-glasses`, Ceramics and glasses)
+  - State: Printed and pressed parts shrink and sag unevenly in the furnace; the unfired shape is corrected by repeated trials.. Model: designed. Worth: speculative
+  - Obstacles: The furnace schedule is one global instruction, and shrinkage depends on local density and gravity load.
+  - Practice today: 
+  - From: prior (own)
+- **V-1398. Plastic parts whose fibre or crystal orientation field is specified and then produced by the flow** (`ENG.chemical.polymer-processing`, Polymer processing)
+  - State: Orientation in moulded and extruded parts is a by-product of the flow; it is predicted but not designed.. Model: designed. Worth: speculative
+  - Obstacles: The only instructions are gate positions, flow rates and temperatures, which set the whole flow field at once.
+  - Practice today: 
+  - From: prior (own)
+- **V-1399. Metal plating that fills deep, narrow features without voids by a current programme, with fewer additives** (`CHEM.physical.electrochemistry`, Electrochemistry)
+  - State: Void-free filling relies on additive mixtures found by trial and tuned for each feature size.. Model: designed. Worth: speculative
+  - Obstacles: Deposition is fastest where the feature closes first; additives and current waveform both act everywhere.
+  - Practice today: 
+  - From: prior (own)
+- **V-1400. Part feeders that orient any three-dimensional part with no sensors, designed automatically from the part's shape** (`ENG.mechanical.assembly-and-factory-layout`, Assembly and factory layout)
+  - State: Vibratory bowl feeders are built by craftsmen by trial for each part; a new part costs weeks.. Model: designed. Worth: speculative
+  - Obstacles: The part tumbles under simple pushes and drops; the sequence of passive features that brings every starting pose to one final pose is found by hand.
+  - Practice today: 
+  - From: prior (own)
+- **V-1401. Volumetric printing of any shape by projecting light from many directions** (`CHEM.physical.photochemistry`, Photochemistry)
+  - State: Tomographic printing gives blurred or over-cured regions for shapes with enclosed voids or fine detail, because light dose cannot be negative.. Model: designed. Worth: speculative
+  - Obstacles: The instruction set is non-negative projections only; which dose fields they can produce to within the resin's threshold margin is not characterised.
+  - Practice today: 
+  - From: prior (own)
+- **V-1402. Soft machines with many actuators sequenced from one pressure line** (`ENG.mechanical.mechanism-and-machine-design`, Mechanism and machine design)
+  - State: Soft robots need one valve and tube per actuator; passive sequencing by built-in delays works for a handful.. Model: designed. Worth: speculative
+  - Obstacles: One input must address many actuators; passive fluidic elements are imprecise and their timing errors accumulate.
+  - Practice today: 
+  - From: prior (own)
